@@ -1,6 +1,6 @@
 {
   "version": "1.1",
-  "updated": "2026-11-27",
+  "updated": "2026-11-28",
   "channels": [
     {
       "id": "allthingslegal",
@@ -15,7 +15,7 @@
         "law"
       ],
       "active": true,
-      "signal_ratio": 0.5,
+      "signal_ratio": 0.67,
       "notes": "LegalTech: новости права и технологий",
       "source_folder": "Lawyer"
     },
@@ -46,7 +46,7 @@
         "ai"
       ],
       "active": true,
-      "signal_ratio": 0.33,
+      "signal_ratio": 0.0,
       "notes": "Импортирован из папки «Ai»",
       "source_folder": "Ai"
     },
@@ -60,7 +60,7 @@
         "ai"
       ],
       "active": true,
-      "signal_ratio": 0.33,
+      "signal_ratio": 0.0,
       "notes": "Импортирован из папки «Ai»",
       "source_folder": "Ai"
     },
@@ -74,7 +74,7 @@
         "ai"
       ],
       "active": true,
-      "signal_ratio": 0.0,
+      "signal_ratio": null,
       "notes": "Импортирован из папки «Ai»",
       "source_folder": "Ai"
     },
@@ -88,7 +88,7 @@
         "ai"
       ],
       "active": true,
-      "signal_ratio": 0.78,
+      "signal_ratio": 0.43,
       "notes": "Импортирован из папки «Ai»",
       "source_folder": "Ai"
     },
@@ -116,7 +116,7 @@
         "ai"
       ],
       "active": true,
-      "signal_ratio": 1.0,
+      "signal_ratio": 0.0,
       "notes": "Импортирован из папки «Ai»",
       "source_folder": "Ai"
     },
@@ -130,7 +130,7 @@
         "ai"
       ],
       "active": true,
-      "signal_ratio": 1.0,
+      "signal_ratio": null,
       "notes": "Импортирован из папки «Ai»",
       "source_folder": "Ai"
     },
@@ -158,7 +158,7 @@
         "ai"
       ],
       "active": true,
-      "signal_ratio": 0.5,
+      "signal_ratio": null,
       "notes": "Импортирован из папки «Ai»",
       "source_folder": "Ai"
     },
@@ -172,7 +172,7 @@
         "ai"
       ],
       "active": true,
-      "signal_ratio": null,
+      "signal_ratio": 0.0,
       "notes": "Импортирован из папки «Ai»",
       "source_folder": "Ai"
     },
@@ -186,7 +186,7 @@
         "ai"
       ],
       "active": true,
-      "signal_ratio": 1.0,
+      "signal_ratio": null,
       "notes": "Импортирован из папки «Ai»",
       "source_folder": "Ai"
     },
@@ -200,7 +200,7 @@
         "ai"
       ],
       "active": true,
-      "signal_ratio": null,
+      "signal_ratio": 1.0,
       "notes": "Импортирован из папки «Ai»",
       "source_folder": "Ai"
     },
@@ -319,7 +319,7 @@
         "ai"
       ],
       "active": true,
-      "signal_ratio": null,
+      "signal_ratio": 0.25,
       "notes": "Импортирован из папки «Ai»",
       "source_folder": "Ai"
     },
@@ -333,7 +333,7 @@
         "ai"
       ],
       "active": true,
-      "signal_ratio": 0.1,
+      "signal_ratio": 0.17,
       "notes": "Импортирован из папки «Ai» [пропал из папки «Ai», деактивирован 2026-11-11] [подключен и закреплен вручную 2026-11-12]",
       "source_folder": "Ai",
       "pinned_active": true
@@ -348,7 +348,7 @@
         "ai"
       ],
       "active": true,
-      "signal_ratio": 0.0,
+      "signal_ratio": 0.11,
       "notes": "Импортирован из папки «Ai»",
       "source_folder": "Ai"
     },
@@ -362,7 +362,7 @@
         "lawyer"
       ],
       "active": true,
-      "signal_ratio": 0.5,
+      "signal_ratio": 1.0,
       "notes": "Импортирован из папки «Lawyer»",
       "source_folder": "Lawyer"
     },
@@ -418,7 +418,7 @@
         "lawyer"
       ],
       "active": true,
-      "signal_ratio": 0.67,
+      "signal_ratio": null,
       "notes": "Импортирован из папки «Lawyer»",
       "source_folder": "Lawyer"
     },
@@ -488,7 +488,7 @@
         "lawyer"
       ],
       "active": true,
-      "signal_ratio": 0.5,
+      "signal_ratio": 0.67,
       "notes": "Импортирован из папки «Lawyer»",
       "source_folder": "Lawyer"
     },
@@ -502,7 +502,7 @@
         "lawyer"
       ],
       "active": true,
-      "signal_ratio": 1.0,
+      "signal_ratio": null,
       "notes": "Импортирован из папки «Lawyer»",
       "source_folder": "Lawyer"
     },
@@ -544,7 +544,7 @@
         "lawyer"
       ],
       "active": true,
-      "signal_ratio": 1.0,
+      "signal_ratio": null,
       "notes": "Импортирован из папки «Lawyer»",
       "source_folder": "Lawyer"
     },
@@ -572,7 +572,7 @@
         "lawyer"
       ],
       "active": true,
-      "signal_ratio": null,
+      "signal_ratio": 0.0,
       "notes": "Импортирован из папки «Lawyer»",
       "source_folder": "Lawyer"
     },
@@ -586,7 +586,7 @@
         "lawyer"
       ],
       "active": true,
-      "signal_ratio": 1.0,
+      "signal_ratio": null,
       "notes": "Импортирован из папки «Lawyer»",
       "source_folder": "Lawyer"
     },
@@ -614,7 +614,7 @@
         "lawyer"
       ],
       "active": true,
-      "signal_ratio": 0.67,
+      "signal_ratio": 1.0,
       "notes": "Импортирован из папки «Lawyer»",
       "source_folder": "Lawyer"
     },
@@ -628,7 +628,7 @@
         "lawyer"
       ],
       "active": true,
-      "signal_ratio": 0.5,
+      "signal_ratio": 0.0,
       "notes": "Импортирован из папки «Lawyer»",
       "source_folder": "Lawyer"
     },
@@ -642,7 +642,7 @@
         "lawyer"
       ],
       "active": true,
-      "signal_ratio": 0.0,
+      "signal_ratio": null,
       "notes": "Импортирован из папки «Lawyer»",
       "source_folder": "Lawyer"
     },
@@ -698,7 +698,7 @@
         "lawyer"
       ],
       "active": true,
-      "signal_ratio": 0.0,
+      "signal_ratio": null,
       "notes": "Импортирован из папки «Lawyer»",
       "source_folder": "Lawyer"
     },
@@ -740,7 +740,7 @@
         "lawyer"
       ],
       "active": true,
-      "signal_ratio": 1.0,
+      "signal_ratio": null,
       "notes": "Импортирован из папки «Lawyer»",
       "source_folder": "Lawyer"
     },
@@ -796,7 +796,7 @@
         "lawyer"
       ],
       "active": true,
-      "signal_ratio": 1.0,
+      "signal_ratio": null,
       "notes": "Импортирован из папки «Lawyer»",
       "source_folder": "Lawyer"
     },
@@ -810,7 +810,7 @@
         "lawyer"
       ],
       "active": true,
-      "signal_ratio": 0.67,
+      "signal_ratio": 1.0,
       "notes": "Импортирован из папки «Lawyer»",
       "source_folder": "Lawyer"
     },
@@ -866,7 +866,7 @@
         "lawyer"
       ],
       "active": true,
-      "signal_ratio": 0.67,
+      "signal_ratio": null,
       "notes": "Импортирован из папки «Lawyer»",
       "source_folder": "Lawyer"
     },
@@ -908,7 +908,7 @@
         "lawyer"
       ],
       "active": true,
-      "signal_ratio": 0.0,
+      "signal_ratio": null,
       "notes": "Импортирован из папки «Lawyer»",
       "source_folder": "Lawyer"
     },
@@ -936,7 +936,7 @@
         "lawyer"
       ],
       "active": true,
-      "signal_ratio": 0.0,
+      "signal_ratio": null,
       "notes": "Импортирован из папки «Lawyer»",
       "source_folder": "Lawyer"
     },
@@ -978,7 +978,7 @@
         "lawyer"
       ],
       "active": true,
-      "signal_ratio": 1.0,
+      "signal_ratio": null,
       "notes": "Импортирован из папки «Lawyer»",
       "source_folder": "Lawyer"
     },
@@ -1006,7 +1006,7 @@
         "lawyer"
       ],
       "active": true,
-      "signal_ratio": 1.0,
+      "signal_ratio": null,
       "notes": "Импортирован из папки «Lawyer»",
       "source_folder": "Lawyer"
     },
@@ -1062,7 +1062,7 @@
         "lawyer"
       ],
       "active": true,
-      "signal_ratio": 0.0,
+      "signal_ratio": null,
       "notes": "Импортирован из папки «Lawyer»",
       "source_folder": "Lawyer"
     },
@@ -1090,7 +1090,7 @@
         "lawyer"
       ],
       "active": true,
-      "signal_ratio": null,
+      "signal_ratio": 1.0,
       "notes": "Импортирован из папки «Lawyer»",
       "source_folder": "Lawyer"
     },
@@ -1160,7 +1160,7 @@
         "lawyer"
       ],
       "active": true,
-      "signal_ratio": null,
+      "signal_ratio": 1.0,
       "source_folder": "Lawyer",
       "notes": "Импортирован из папки «Lawyer» (sync)"
     },
@@ -1188,7 +1188,7 @@
         "lawyer"
       ],
       "active": true,
-      "signal_ratio": 0.0,
+      "signal_ratio": 1.0,
       "source_folder": "Lawyer",
       "notes": "Импортирован из папки «Lawyer» (sync)"
     },
@@ -1230,7 +1230,7 @@
         "ai"
       ],
       "active": true,
-      "signal_ratio": 0.67,
+      "signal_ratio": null,
       "source_folder": "Ai",
       "notes": "Импортирован из папки «Ai» (sync)"
     },
@@ -1272,7 +1272,7 @@
         "здорфинансы"
       ],
       "active": true,
-      "signal_ratio": 0.09,
+      "signal_ratio": 0.1,
       "source_folder": "Здор+Финансы",
       "notes": "Импортирован из папки «Здор+Финансы» (sync)"
     },
@@ -1314,7 +1314,7 @@
         "здорфинансы"
       ],
       "active": true,
-      "signal_ratio": 1.0,
+      "signal_ratio": null,
       "source_folder": "Здор+Финансы",
       "notes": "Импортирован из папки «Здор+Финансы» (sync)"
     },
@@ -1328,7 +1328,7 @@
         "здорфинансы"
       ],
       "active": true,
-      "signal_ratio": 0.4,
+      "signal_ratio": 0.83,
       "source_folder": "Здор+Финансы",
       "notes": "Импортирован из папки «Здор+Финансы» (sync)"
     },
@@ -1384,7 +1384,7 @@
         "здорфинансы"
       ],
       "active": true,
-      "signal_ratio": 0.67,
+      "signal_ratio": 1.0,
       "source_folder": "Здор+Финансы",
       "notes": "Импортирован из папки «Здор+Финансы» (sync)"
     },
@@ -1412,7 +1412,7 @@
         "здорфинансы"
       ],
       "active": true,
-      "signal_ratio": 0.1,
+      "signal_ratio": 0.62,
       "source_folder": "Здор+Финансы",
       "notes": "Импортирован из папки «Здор+Финансы» (sync)"
     },
@@ -1426,7 +1426,7 @@
         "здорфинансы"
       ],
       "active": true,
-      "signal_ratio": 0.0,
+      "signal_ratio": 0.2,
       "source_folder": "Здор+Финансы",
       "notes": "Импортирован из папки «Здор+Финансы» (sync)"
     },
@@ -1524,7 +1524,7 @@
         "здорфинансы"
       ],
       "active": true,
-      "signal_ratio": 0.25,
+      "signal_ratio": 0.0,
       "source_folder": "Здор+Финансы",
       "notes": "Импортирован из папки «Здор+Финансы» (sync)"
     },
@@ -1538,7 +1538,7 @@
         "здорфинансы"
       ],
       "active": true,
-      "signal_ratio": 0.5,
+      "signal_ratio": 0.0,
       "source_folder": "Здор+Финансы",
       "notes": "Импортирован из папки «Здор+Финансы» (sync)"
     },
@@ -1580,7 +1580,7 @@
         "lawyer"
       ],
       "active": true,
-      "signal_ratio": 1.0,
+      "signal_ratio": null,
       "source_folder": "Lawyer",
       "notes": "Импортирован из папки «Lawyer» (sync)"
     },
@@ -1594,7 +1594,7 @@
         "ai"
       ],
       "active": true,
-      "signal_ratio": null,
+      "signal_ratio": 0.0,
       "source_folder": "Ai",
       "notes": "Импортирован из папки «Ai» (sync)"
     },

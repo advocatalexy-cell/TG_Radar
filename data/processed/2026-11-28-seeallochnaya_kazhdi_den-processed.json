@@ -1,0 +1,22 @@
+[
+  {
+    "id": 78,
+    "channel_id": "seeallochnaya_kazhdi_den",
+    "date": "2026-11-28T15:27:42+00:00",
+    "text": "Илон-строитель канеш раскрылся на полную в buildout'е",
+    "views": 2459,
+    "forwards": 76,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.1,
+      "category": "other",
+      "summary": "Пост содержит лишь неясное разговорное замечание об Илоне и buildout'е, без конкретной новости или данных.",
+      "keywords": [
+        "Илон Маск",
+        "buildout",
+        "разговорное замечание"
+      ]
+    }
+  }
+]
