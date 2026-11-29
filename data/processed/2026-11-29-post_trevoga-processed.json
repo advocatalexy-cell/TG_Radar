@@ -1,0 +1,22 @@
+[
+  {
+    "id": 2632,
+    "channel_id": "post_trevoga",
+    "date": "2026-11-29T09:11:03+00:00",
+    "text": "#мемы ну",
+    "views": 871,
+    "forwards": 18,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост содержит только хэштег «мемы» и не сообщает новостей или значимых сведений.",
+      "keywords": [
+        "мемы",
+        "хэштег",
+        "шум"
+      ]
+    }
+  }
+]
