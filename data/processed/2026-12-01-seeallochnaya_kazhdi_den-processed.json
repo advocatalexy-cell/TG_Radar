@@ -1,0 +1,46 @@
+[
+  {
+    "id": 81,
+    "channel_id": "seeallochnaya_kazhdi_den",
+    "date": "2026-12-01T16:46:31+00:00",
+    "text": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+    "views": 1950,
+    "forwards": 16,
+    "has_media": true,
+    "classification": {
+      "signal": true,
+      "score": 0.82,
+      "category": "ai",
+      "summary": "Британский институт AISI сообщает, что GPT-6 Astra и GPT-6.2 Astra решили задачу Zero Energy в своей самой сложной на сегодня киберсимуляции.",
+      "keywords": [
+        "GPT-6 Astra",
+        "GPT-6.2 Astra",
+        "кибербезопасность",
+        "Zero Energy",
+        "AISI"
+      ]
+    }
+  },
+  {
+    "id": 80,
+    "channel_id": "seeallochnaya_kazhdi_den",
+    "date": "2026-12-01T12:54:46+00:00",
+    "text": "Клод кодеры и твиттерские, оправдывайтесь\n\nColleague-bench evaluates six core collaboration skills:\n\n- Whether to ask\n- Who to ask\n- Where and how to communicate\n- When to communicate\n- Following through\n- Closing the loop",
+    "views": 2873,
+    "forwards": 44,
+    "has_media": true,
+    "classification": {
+      "signal": true,
+      "score": 0.65,
+      "category": "ai",
+      "summary": "Colleague-bench оценивает ИИ-агентов по шести навыкам совместной работы, включая выбор собеседника, своевременную коммуникацию и завершение задач.",
+      "keywords": [
+        "Colleague-bench",
+        "ИИ-агенты",
+        "совместная работа",
+        "коммуникация",
+        "бенчмарк"
+      ]
+    }
+  }
+]
