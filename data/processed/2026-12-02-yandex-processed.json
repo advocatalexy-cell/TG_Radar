@@ -1,0 +1,46 @@
+[
+  {
+    "id": 6123,
+    "channel_id": "yandex",
+    "date": "2026-12-02T16:56:19+00:00",
+    "text": "❤️ **Что показали на **[**YaC Live 2026**](https://yandex.ru/yac)**?** Прямой эфир завершился, а мы подводим итоги: какие новинки представили на YaC.\n\nЕсли не успели прийти на эфир, смотрите полную запись YaC Live на всех площадках: [на Twitch](https://www.twitch.tv/yandex), [Кинопоиске](https://hd.kinopoisk.ru/sport/event/40293/?utm_referrer=organic.kinopoisk.ru), [в VK Видео](https://vkvideo.ru/video-11283947_456242642?access_key=bb9ef293b3592a70ab). А лучшие моменты стрима покажем вам завтра.\n\nПодписывайтесь 〰️ @yandex",
+    "views": 9840,
+    "forwards": 82,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.12,
+      "category": "tech",
+      "summary": "Анонсирована запись эфира YaC Live 2026 и подборка его лучших моментов, но новинки в посте не перечислены.",
+      "keywords": [
+        "YaC Live 2026",
+        "Яндекс",
+        "эфир",
+        "запись",
+        "новинки"
+      ]
+    }
+  },
+  {
+    "id": 6116,
+    "channel_id": "yandex",
+    "date": "2026-12-02T10:04:36+00:00",
+    "text": "🔴 **Что вас ждёт на YaC Live?** Встречаемся в 15:00 по Москве — в прямом эфире\n\nДержите расписание: Лавка, Такси, Автономный транспорт, Алиса AI и ещё много сервисов и технологий Яндекса. Смотрите всё подряд или только то, что интересно вам.\n\n**Задавайте свои вопросы в чате на **[**Twitch**](https://www.twitch.tv/yandex?erid=CQH36pWzJqVHsFUF2iWZ9EKndYDhLM3Vth3hEM97Gntv21)**, смотрите на **[**yandex.ru/yac**](https://yandex.ru/yac)**, **[**на Кинопоиске**](https://hd.kinopoisk.ru/sport/event/40293/?utm_referrer=organic.kinopoisk.ru)** и **[**в VK Видео**](https://vkvideo.ru/video-11283947_456242642?access_key=bb9ef293b3592a70ab)**.  **\n\nНе успеваете к началу? Полная запись YaC Live появится сразу после эфира на всех площадках, а лучшие моменты стрима выложим на следующий день. \n\nПодписывайтесь 〰️ @yandex",
+    "views": 498580,
+    "forwards": 561,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.18,
+      "category": "tech",
+      "summary": "Яндекс анонсирует прямой эфир YaC Live о своих сервисах и технологиях.",
+      "keywords": [
+        "Яндекс",
+        "YaC Live",
+        "прямой эфир",
+        "сервисы",
+        "технологии"
+      ]
+    }
+  }
+]

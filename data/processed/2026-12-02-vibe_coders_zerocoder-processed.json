@@ -1,0 +1,391 @@
+[
+  {
+    "id": 4151,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-02T15:46:34+00:00",
+    "text": "Включила палп)",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.02,
+      "category": "other",
+      "summary": "Короткое сообщение о включении чего-то, без достаточного контекста для определения события.",
+      "keywords": [
+        "включение",
+        "неясный контекст",
+        "сообщение"
+      ]
+    }
+  },
+  {
+    "id": 4150,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-02T15:01:04+00:00",
+    "text": "Кстати кто-то знает почему гугл jio подписки откатывает ?",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.12,
+      "category": "other",
+      "summary": "Автор спрашивает, почему Google откатывает подписки Jio.",
+      "keywords": [
+        "Google",
+        "Jio",
+        "подписки",
+        "откат"
+      ]
+    }
+  },
+  {
+    "id": 4149,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-02T15:00:27+00:00",
+    "text": "DS использую",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Краткое сообщение о том, что автор использует DS, без дополнительного контекста.",
+      "keywords": [
+        "DS",
+        "использование",
+        "контекст"
+      ]
+    }
+  },
+  {
+    "id": 4148,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-02T13:21:06+00:00",
+    "text": "Это уже считается плохим тоном",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Пост выражает субъективное мнение о том, что считается плохим тоном.",
+      "keywords": [
+        "этикет",
+        "мнение",
+        "плохой тон"
+      ]
+    }
+  },
+  {
+    "id": 4147,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-02T12:53:11+00:00",
+    "text": "Можете пожалуйста протестить сайт\n\nhttps://macroniy.pages.dev\n\nНадо зарегестрироваться, сделать тестовую заявку и посмотреть открываются ли проекты по ссылкам(5 мин времени)",
+    "views": null,
+    "forwards": null,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.02,
+      "category": "other",
+      "summary": "Просьба протестировать сайт, зарегистрироваться и проверить тестовую заявку и ссылки на проекты.",
+      "keywords": [
+        "тестирование сайта",
+        "регистрация",
+        "тестовая заявка",
+        "проверка ссылок"
+      ]
+    }
+  },
+  {
+    "id": 4133,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-02T09:12:37+00:00",
+    "text": "По доброте душевной больше никто не делает?",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Пост содержит риторический вопрос без новостной или аналитической информации.",
+      "keywords": [
+        "риторический вопрос",
+        "мнение",
+        "без контекста"
+      ]
+    }
+  },
+  {
+    "id": 4132,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-02T09:11:20+00:00",
+    "text": "Имею немецкое Внж\nРазблокирую на свою личность\nСтоимость 50 долларов\nВ рублях или криптовалюте",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.02,
+      "category": "other",
+      "summary": "Рекламное предложение по разблокировке аккаунта за плату.",
+      "keywords": [
+        "реклама",
+        "разблокировка",
+        "ВНЖ",
+        "оплата"
+      ]
+    }
+  },
+  {
+    "id": 4131,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-02T09:10:14+00:00",
+    "text": "поделитесь как и сколько стоит",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Краткая просьба поделиться информацией о способе и стоимости.",
+      "keywords": [
+        "вопрос",
+        "стоимость",
+        "информация"
+      ]
+    }
+  },
+  {
+    "id": 4130,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-02T08:56:22+00:00",
+    "text": "Помогаю с разблокировкой Cloude",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Краткое рекламное предложение помощи с разблокировкой Claude.",
+      "keywords": [
+        "Claude",
+        "разблокировка",
+        "помощь"
+      ]
+    }
+  },
+  {
+    "id": 4123,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-02T08:16:27+00:00",
+    "text": "Всем привет! Может кто то есть из СНГ кто может поделиться аккаунтом Claude, если у тебя есть, или создать его. Я готов оплачивать подписку вашу и ежемесячно 50 долларов сверх стоимости за то что поделились. Таким образом, я буду покрывать вашу подписку, а вы сможете этот же использовать Claude бесплатно и получать ежемесячно 50$. Пользоваться буду аккаунтом на сервер откуда и аккаунт Claude. Спасибо.",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.08,
+      "category": "other",
+      "summary": "Автор ищет человека, готового поделиться аккаунтом Claude за оплату подписки и ежемесячное вознаграждение.",
+      "keywords": [
+        "Claude",
+        "аккаунт",
+        "подписка",
+        "объявление"
+      ]
+    }
+  },
+  {
+    "id": 4119,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-02T07:54:42+00:00",
+    "text": "ну все равно это все через КВН, антигравити и так не поддерживается в РФ и РБ",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.18,
+      "category": "tech",
+      "summary": "Автор отмечает, что сервис Antigravity не поддерживается в России и Беларуси и доступен лишь через КВН.",
+      "keywords": [
+        "Antigravity",
+        "доступность",
+        "Россия",
+        "Беларусь"
+      ]
+    }
+  },
+  {
+    "id": 4118,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-02T07:53:36+00:00",
+    "text": "вот как раз пишут, что Google тоже начала ограничивать доступ россиянам",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": true,
+      "score": 0.72,
+      "category": "tech",
+      "summary": "Сообщается, что Google начала ограничивать доступ пользователям из России.",
+      "keywords": [
+        "Google",
+        "Россия",
+        "ограничение доступа",
+        "сервисы"
+      ]
+    }
+  },
+  {
+    "id": 4117,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-02T07:52:06+00:00",
+    "text": "На Gemini 4 Hydrogen, большой разницы не заметил в сравнении с 5 Опусом, даже лучше в плане экономии токенов, на одинаковых задачах клод быстрее упирался в лимиты",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": true,
+      "score": 0.55,
+      "category": "ai",
+      "summary": "Автор сравнил Gemini 4 Hydrogen с Claude Opus 5 и отметил сопоставимое качество, меньший расход токенов и более редкое достижение лимитов.",
+      "keywords": [
+        "Gemini 4 Hydrogen",
+        "Claude Opus 5",
+        "сравнение моделей",
+        "экономия токенов",
+        "лимиты"
+      ]
+    }
+  },
+  {
+    "id": 4116,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-02T07:49:20+00:00",
+    "text": "как вам первая? если сравнивать с клодом",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Автор просит сравнить первую версию с Claude.",
+      "keywords": [
+        "сравнение",
+        "Claude",
+        "мнение"
+      ]
+    }
+  },
+  {
+    "id": 4115,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-02T07:41:47+00:00",
+    "text": "Две подписки Google AI Pro в Antigravity и Claude Pro (до недавнего времени)",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.15,
+      "category": "ai",
+      "summary": "Упоминаются подписки Google AI Pro в Antigravity и Claude Pro без дополнительного контекста.",
+      "keywords": [
+        "Google AI Pro",
+        "Antigravity",
+        "Claude Pro"
+      ]
+    }
+  },
+  {
+    "id": 4114,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-02T07:36:41+00:00",
+    "text": "Ну что ж, закончившиеся токены печалят больше всего, это правда 😞\n\nДелитесь, как решаете эту проблему 👇",
+    "views": null,
+    "forwards": null,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Автор жалуется на быстро заканчивающиеся токены и просит подписчиков поделиться способами решения.",
+      "keywords": [
+        "токены",
+        "лимиты",
+        "обсуждение"
+      ]
+    }
+  },
+  {
+    "id": 4111,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-02T05:31:52+00:00",
+    "text": "Всем здравствуйте)\n\n#обомне\n\nЯ новенький, занимаюсь вайбкодингом недолго, но с прогрессом.\nУ меня есть компания Macroniy (о ней можете посмотреть в @macroniyposter)\n\nУ меня уже достаточно много проектов, включая наш [сайт-портфолио](https://macroniy.pages.dev/)\n\nНа этом сайте можете увидеть наши проекты и много чего интересного о нас.\n\nНас пока 2 человека, и если кто то хочет быть в нашей дружелюбной команде, мы очень рады.\n\nМожете писать мне прямо в лс",
+    "views": null,
+    "forwards": null,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.08,
+      "category": "other",
+      "summary": "Автор рассказывает о своей компании и проектах, приглашая желающих присоединиться к команде.",
+      "keywords": [
+        "самопрезентация",
+        "компания",
+        "проекты",
+        "команда"
+      ]
+    }
+  },
+  {
+    "id": 4100,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-01T22:11:25+00:00",
+    "text": "сможете оценить сайт? я только начал этим заниматься,делал не сложный сайт,без анимаций и подобного,для маленлкой кафешки",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.1,
+      "category": "other",
+      "summary": "Автор просит оценить простой сайт, созданный для небольшой кофейни.",
+      "keywords": [
+        "сайт",
+        "оценка",
+        "кофейня"
+      ]
+    }
+  },
+  {
+    "id": 4099,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-01T22:06:21+00:00",
+    "text": "приветсвую",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост содержит только приветствие и не сообщает новостей или значимой информации.",
+      "keywords": [
+        "приветствие",
+        "общение",
+        "прочее"
+      ]
+    }
+  }
+]

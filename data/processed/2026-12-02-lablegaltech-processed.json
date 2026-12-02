@@ -1,0 +1,23 @@
+[
+  {
+    "id": 19,
+    "channel_id": "lablegaltech",
+    "date": "2026-12-02T06:01:05+00:00",
+    "text": "**Как считать эффективность обучения юристов с помощью симуляторов**\n\nПомните, что мы делали симулятор для обучения юристов практическим навыкам? Так вот подготовили статью:\n• как вообще посчитать, что с помощью симулятора юристы будут работать быстрее или качественнее,\n• какие метрики собрать, чтобы обосновать деньги на симулятор (а на самом деле и на любое другое решение для обучения сотрудников)\n• почему нет смысла замерять для такого обучения NPS.\n\n**Читайте статью** [**здесь**](https://lablegal.tech/blog/kak-schitat-effektivnost-obucheniya-yuristov-s-pomoshyu-simulyatorov?utm_source=telegram&utm_medium=social&utm_campaign=kak-schitat-effektivnost-obucheniya-yuristov-s-pomoshyu-simulyatorov) и отправляйте коллегам, которые интересуются темой обучения сотрудников.\n\nВсе статьи про legal tech и legal ops [в нашем блоге](https://lablegal.tech/blog).\n\n☑ Тг-канал: [lablegal.tech](http://t.me/lablegaltech)\n\n💻 Сайт: lablegal.tech",
+    "views": 27,
+    "forwards": 0,
+    "has_media": true,
+    "classification": {
+      "signal": true,
+      "score": 0.64,
+      "category": "business",
+      "summary": "Статья объясняет, как оценивать эффективность симуляторов для обучения юристов и обосновывать инвестиции в обучение сотрудников.",
+      "keywords": [
+        "обучение юристов",
+        "симуляторы",
+        "метрики эффективности",
+        "legal tech"
+      ]
+    }
+  }
+]

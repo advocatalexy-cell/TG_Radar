@@ -1,0 +1,4684 @@
+[
+  {
+    "id": 103586,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T19:54:37+00:00",
+    "text": "Агонь",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост не содержит новостной информации или значимого содержания.",
+      "keywords": [
+        "шум",
+        "без содержания",
+        "прочее"
+      ]
+    }
+  },
+  {
+    "id": 103585,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T19:54:23+00:00",
+    "text": "Я гитару возьму!)))",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.01,
+      "category": "other",
+      "summary": "Автор шутливо сообщает, что возьмёт гитару.",
+      "keywords": [
+        "гитара",
+        "шутка",
+        "разговор"
+      ]
+    }
+  },
+  {
+    "id": 103584,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T19:38:18+00:00",
+    "text": "Ого, круто!\nНадо самоорганизовываться!",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.02,
+      "category": "other",
+      "summary": "Короткий эмоциональный призыв к самоорганизации без конкретной новости или содержательной информации.",
+      "keywords": [
+        "самоорганизация",
+        "призыв",
+        "эмоция"
+      ]
+    }
+  },
+  {
+    "id": 103583,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T19:28:05+00:00",
+    "text": "Я год назад предлагал Павлу провести у нас в музее офлайн мероприятие по ИИ у нас в [музее](https://yandex.ru/maps/org/muzey_slavyanskoy_kultury_imeni_konstantina_vasilyeva/1696541605?si=94fmacgajeqra5a6b6xbyw343w), но в итоге так ни у кого не дошли руки занятся организацией.\nСходку организовать куда проще)\nТак что если наберутся желающие и согласуется дата, то с удовольствием бесплатно предоставим помещение и территорию.\nМожно и с шашлыками 😎",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.12,
+      "category": "other",
+      "summary": "Автор предлагает бесплатно предоставить площадку для встречи по ИИ, если найдутся желающие и согласуется дата.",
+      "keywords": [
+        "встреча",
+        "ИИ",
+        "музей",
+        "площадка"
+      ]
+    }
+  },
+  {
+    "id": 103582,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T19:13:31+00:00",
+    "text": "Изи)",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Короткое разговорное сообщение без новостной или аналитической информации.",
+      "keywords": [
+        "разговорное сообщение",
+        "нет данных",
+        "нет события"
+      ]
+    }
+  },
+  {
+    "id": 103581,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T19:03:45+00:00",
+    "text": "Если только с шашлыками",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Короткая фраза без новостной или аналитической информации.",
+      "keywords": [
+        "шашлыки",
+        "еда",
+        "отдых"
+      ]
+    }
+  },
+  {
+    "id": 103580,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T19:03:26+00:00",
+    "text": "К тебе на дачу?",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Короткий вопрос без новостного или аналитического содержания.",
+      "keywords": [
+        "вопрос",
+        "дача",
+        "приглашение"
+      ]
+    }
+  },
+  {
+    "id": 103579,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T18:43:13+00:00",
+    "text": "Есть ощущение пора сделать неформальную офлайн сходку)",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.08,
+      "category": "other",
+      "summary": "Автор предлагает организовать неформальную офлайн-встречу.",
+      "keywords": [
+        "встреча",
+        "офлайн",
+        "сходка"
+      ]
+    }
+  },
+  {
+    "id": 103577,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T18:40:16+00:00",
+    "text": "Крайне недурно!",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост содержит лишь краткую оценочную реплику без новостного содержания.",
+      "keywords": [
+        "оценка",
+        "мнение",
+        "без контекста"
+      ]
+    }
+  },
+  {
+    "id": 103576,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T18:38:45+00:00",
+    "text": "Недурно!",
+    "views": null,
+    "forwards": null,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Краткая эмоциональная реакция без содержательной информации.",
+      "keywords": [
+        "реакция",
+        "оценка",
+        "без контекста"
+      ]
+    }
+  },
+  {
+    "id": 103575,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T18:38:28+00:00",
+    "text": "Просто поздний Паша Техник он стал заложником своего образа, а так он настоящий боец андерграунда, не продался, отсидел за наркотики, умер молодым. Что еще нужно?",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.15,
+      "category": "other",
+      "summary": "Автор выражает уважение Паше Технику, называя его бойцом андерграунда, который не отказался от своего образа.",
+      "keywords": [
+        "Паша Техник",
+        "андеграунд",
+        "образ",
+        "наркотики"
+      ]
+    }
+  },
+  {
+    "id": 103574,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T18:34:10+00:00",
+    "text": "К большому счастью, думаю, никому из нас здесь не привелось узнать его как человека, подозреваю, что это удовольствие на большого любителя. \nНо как поэт и музыкант - это величина.",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.18,
+      "category": "other",
+      "summary": "Автор высоко оценивает человека как поэта и музыканта, но не сообщает конкретных новостей или фактов.",
+      "keywords": [
+        "поэт",
+        "музыкант",
+        "оценка"
+      ]
+    }
+  },
+  {
+    "id": 103573,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T18:32:13+00:00",
+    "text": "не хочу никого задеть, но Техник вызывает один сплошной негатив у меня. Прям органическое отторжение. \nВозможно я плохо знаю его, как человека. \nНо прям до бррр.",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Автор делится личным негативным отношением к Технику.",
+      "keywords": [
+        "личное мнение",
+        "Техник",
+        "негатив"
+      ]
+    }
+  },
+  {
+    "id": 103572,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T18:31:41+00:00",
+    "text": "Повелся на провокацию! Паша тоже молодец, пусть ему там нормально тусуется",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.02,
+      "category": "other",
+      "summary": "Эмоциональный комментарий без новостного содержания.",
+      "keywords": [
+        "провокация",
+        "комментарий",
+        "эмоции"
+      ]
+    }
+  },
+  {
+    "id": 103571,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T18:27:34+00:00",
+    "text": "Первые альбомы Контейнера топ. Он гораздо круче, чем плагиатор Виктор Цой",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.08,
+      "category": "other",
+      "summary": "Автор выражает субъективное мнение о ранних альбомах группы «Контейнер» и сравнивает её с Виктором Цоем.",
+      "keywords": [
+        "Контейнер",
+        "Виктор Цой",
+        "альбомы",
+        "музыка"
+      ]
+    }
+  },
+  {
+    "id": 103570,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T18:27:13+00:00",
+    "text": "Я не пью, я ем :)",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост содержит короткую шутку о еде и алкоголе.",
+      "keywords": [
+        "шутка",
+        "еда",
+        "алкоголь"
+      ]
+    }
+  },
+  {
+    "id": 103569,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T18:26:59+00:00",
+    "text": "\"и можно выпить\". Сегодня пересматривал сериал гангстерленд. Там как раз серия про поминки у другого ганстера",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Автор упоминает сцену из сериала «Гангстерленд» про поминки.",
+      "keywords": [
+        "сериал",
+        "Гангстерленд",
+        "поминки"
+      ]
+    }
+  },
+  {
+    "id": 103568,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T18:26:16+00:00",
+    "text": "А с виду приличные все люди в чате собрались... 😁\nПриятно встретить человека высокой культуры 🤝",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.02,
+      "category": "other",
+      "summary": "Короткий шутливый комментарий без новостного содержания.",
+      "keywords": [
+        "юмор",
+        "общение",
+        "чат"
+      ]
+    }
+  },
+  {
+    "id": 103567,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T18:26:01+00:00",
+    "text": "Вы собрались помирать? На поминки зовите, там всегда много вкусного",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.02,
+      "category": "other",
+      "summary": "Шутливое замечание о поминках и угощениях.",
+      "keywords": [
+        "шутка",
+        "поминки",
+        "угощение"
+      ]
+    }
+  },
+  {
+    "id": 103566,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T18:24:46+00:00",
+    "text": "доживем ли, Максим?",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Короткий вопрос без новостного или аналитического содержания.",
+      "keywords": [
+        "вопрос",
+        "обращение",
+        "без контекста"
+      ]
+    }
+  },
+  {
+    "id": 103565,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T18:21:11+00:00",
+    "text": "Тут звездные войны выходят новые в след мае. Судя по трейлеру, будет просто агонь",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": true,
+      "score": 0.55,
+      "category": "other",
+      "summary": "В мае выйдет новый проект по «Звёздным войнам», и трейлер вызвал положительную реакцию.",
+      "keywords": [
+        "Звёздные войны",
+        "трейлер",
+        "премьера",
+        "май"
+      ]
+    }
+  },
+  {
+    "id": 103564,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T18:17:37+00:00",
+    "text": "Графика шикарная, игру не посрамили",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.12,
+      "category": "other",
+      "summary": "Короткая положительная оценка графики и качества игры без конкретных новостных сведений.",
+      "keywords": [
+        "игра",
+        "графика",
+        "оценка"
+      ]
+    }
+  },
+  {
+    "id": 103563,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T18:17:28+00:00",
+    "text": "Ну даешь… Пашок новатор и визионер, помимо публичного образа, сотен мемов и афоризмов, абсурдного и самобытного контейнера у него остались еще и кучи малоизвестных, но очень классных саундклауд проектов. \nТехник мужик!",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.08,
+      "category": "other",
+      "summary": "Автор эмоционально хвалит Пашка и упоминает его малоизвестные проекты на SoundCloud.",
+      "keywords": [
+        "Пашок",
+        "SoundCloud",
+        "музыка"
+      ]
+    }
+  },
+  {
+    "id": 103562,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T18:17:21+00:00",
+    "text": "Зачётный сериал, особенно первый",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Автор положительно отзывается о сериале, особенно о первом сезоне.",
+      "keywords": [
+        "сериал",
+        "первый сезон",
+        "отзыв"
+      ]
+    }
+  },
+  {
+    "id": 103561,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T18:16:21+00:00",
+    "text": "в игру не играл, но сериал ждал",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Автор сообщает, что не играл в игру, но ждал сериал.",
+      "keywords": [
+        "игра",
+        "сериал",
+        "ожидание"
+      ]
+    }
+  },
+  {
+    "id": 103560,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T18:16:04+00:00",
+    "text": "Там все закончилось просто, нечего больше снимать. Сюжет игры ее особо длинный",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.12,
+      "category": "other",
+      "summary": "Автор считает, что история игры короткая и материала для новых съёмок больше нет.",
+      "keywords": [
+        "игра",
+        "сюжет",
+        "съёмки"
+      ]
+    }
+  },
+  {
+    "id": 103559,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T18:16:03+00:00",
+    "text": "да, но нет 3го",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.02,
+      "category": "other",
+      "summary": "Краткая фраза без контекста и проверяемой информации.",
+      "keywords": [
+        "нет контекста",
+        "неполное сообщение",
+        "неясный смысл"
+      ]
+    }
+  },
+  {
+    "id": 103558,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T18:15:46+00:00",
+    "text": "А есть же второй.",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Фраза без контекста не содержит проверяемой новости или значимой информации.",
+      "keywords": [
+        "второй",
+        "неполный контекст",
+        "вопрос"
+      ]
+    }
+  },
+  {
+    "id": 103557,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T18:14:17+00:00",
+    "text": "Ого какие технологии из будущего",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост содержит только эмоциональную реакцию без конкретной информации.",
+      "keywords": [
+        "реакция",
+        "технологии",
+        "без деталей"
+      ]
+    }
+  },
+  {
+    "id": 103556,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T18:13:39+00:00",
+    "text": "Не надо. У меня очень похоже умный домофон на подъезде выглядит (мини-копия). Пугает каждый раз.",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Автор замечает сходство объекта с умным домофоном и говорит, что он его пугает.",
+      "keywords": [
+        "умный домофон",
+        "подъезд",
+        "сходство",
+        "страх"
+      ]
+    }
+  },
+  {
+    "id": 103555,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T18:13:34+00:00",
+    "text": "Альт каннингем что ли себе сделать!",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Короткая фраза без понятного новостного или аналитического содержания.",
+      "keywords": [
+        "неясный смысл",
+        "разговорная фраза",
+        "без новости"
+      ]
+    }
+  },
+  {
+    "id": 103554,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T18:12:16+00:00",
+    "text": "Обязательно. Но уже терзают смутные сомнения. Он там что-то всё ещё химичит",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Автор выражает сомнения и говорит, что кто-то продолжает чем-то заниматься, не уточняя деталей.",
+      "keywords": [
+        "сомнения",
+        "неясность",
+        "без контекста"
+      ]
+    }
+  },
+  {
+    "id": 103553,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T18:12:03+00:00",
+    "text": "Хороший был сериал, Halo... Я так 2й (или 3й) ждал...",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.08,
+      "category": "other",
+      "summary": "Автор вспоминает сериал Halo и сожалеет, что ждал его продолжения.",
+      "keywords": [
+        "Halo",
+        "сериал",
+        "продолжение"
+      ]
+    }
+  },
+  {
+    "id": 103552,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T18:11:07+00:00",
+    "text": "явите миру сие чудо, когда будет готово?",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост содержит просьбу показать неизвестное чудо и не сообщает конкретных новостей или фактов.",
+      "keywords": [
+        "просьба",
+        "чудо",
+        "показать"
+      ]
+    }
+  },
+  {
+    "id": 103551,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T18:10:40+00:00",
+    "text": "Правильнее хала из космической одиссеи",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Короткая фраза без новостного или аналитического содержания.",
+      "keywords": [
+        "хала",
+        "космическая одиссея",
+        "уточнение"
+      ]
+    }
+  },
+  {
+    "id": 103550,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T18:09:50+00:00",
+    "text": "Ну хоть какие-то плюсы есть",
+    "views": null,
+    "forwards": null,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост не содержит новостного или аналитического содержания.",
+      "keywords": [
+        "мнение",
+        "оценка",
+        "без контекста"
+      ]
+    }
+  },
+  {
+    "id": 103549,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T18:07:54+00:00",
+    "text": "Еще был Паша Техник\n\nЕго похвалить не за что…",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.02,
+      "category": "other",
+      "summary": "Краткое субъективное замечание о Паше Технике без новостного содержания.",
+      "keywords": [
+        "Паша Техник",
+        "мнение",
+        "оценка"
+      ]
+    }
+  },
+  {
+    "id": 103548,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T18:03:54+00:00",
+    "text": "И Дуров, и Мищенко",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост содержит только имена Дурова и Мищенко без контекста или содержательной информации.",
+      "keywords": [
+        "Дуров",
+        "Мищенко",
+        "имена"
+      ]
+    }
+  },
+  {
+    "id": 103547,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T18:03:51+00:00",
+    "text": "Ещё и напоминает RSS-читалки из середины нулевых)",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Короткая оценка внешнего сходства с RSS-читалками без новостной информации.",
+      "keywords": [
+        "RSS",
+        "читалки",
+        "дизайн"
+      ]
+    }
+  },
+  {
+    "id": 103546,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T18:03:45+00:00",
+    "text": "Паша молодец!",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост содержит только похвалу без новостного или аналитического содержания.",
+      "keywords": [
+        "похвала",
+        "Паша",
+        "оценка"
+      ]
+    }
+  },
+  {
+    "id": 103545,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T18:03:41+00:00",
+    "text": "Извините, хитренькое настроение",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост не содержит новостной или аналитической информации.",
+      "keywords": [
+        "извинение",
+        "настроение",
+        "личное"
+      ]
+    }
+  },
+  {
+    "id": 103544,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T18:03:33+00:00",
+    "text": "Особенно пересадки не берутся из ниоткуда",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Краткое замечание о том, что пересадки имеют причину.",
+      "keywords": [
+        "пересадки",
+        "причина",
+        "контекст"
+      ]
+    }
+  },
+  {
+    "id": 103543,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T18:03:20+00:00",
+    "text": "Да ладно, не переживайте, в банк же ничего не отправлял.🤣 Чёрное Зеркало, конечно, в полный рост...",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.08,
+      "category": "other",
+      "summary": "Шутливый комментарий о ситуации с банком и ассоциации с сериалом «Чёрное зеркало».",
+      "keywords": [
+        "банк",
+        "Чёрное зеркало",
+        "шутка"
+      ]
+    }
+  },
+  {
+    "id": 103542,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T18:03:19+00:00",
+    "text": "Коротко о том как подпихнуть рекламу в премиум",
+    "views": null,
+    "forwards": null,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.08,
+      "category": "other",
+      "summary": "Короткий анонс о способах внедрения рекламы в премиум-сервис без содержательных деталей.",
+      "keywords": [
+        "реклама",
+        "премиум",
+        "монетизация"
+      ]
+    }
+  },
+  {
+    "id": 103541,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T17:59:57+00:00",
+    "text": "Чисто помойка",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост не содержит новостной или аналитической информации.",
+      "keywords": [
+        "оценка",
+        "негатив",
+        "мнение"
+      ]
+    }
+  },
+  {
+    "id": 103539,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T17:59:18+00:00",
+    "text": "а я отключил этот электровеник после того, как он залез в мой календарь и прислал мне это:",
+    "views": null,
+    "forwards": null,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Автор отключил инструмент после того, как тот получил доступ к календарю и прислал сообщение.",
+      "keywords": [
+        "электровеник",
+        "календарь",
+        "доступ",
+        "отключение"
+      ]
+    }
+  },
+  {
+    "id": 103538,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T17:58:37+00:00",
+    "text": "Вот и новости подъехали",
+    "views": null,
+    "forwards": null,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост не содержит новостей или значимой информации.",
+      "keywords": [
+        "новости",
+        "без содержания",
+        "шум"
+      ]
+    }
+  },
+  {
+    "id": 103537,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T17:56:15+00:00",
+    "text": "- Ты еще и тикток смотреть за меня будешь?\n- Ага!",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Короткий шутливый диалог о просмотре TikTok.",
+      "keywords": [
+        "TikTok",
+        "шутка",
+        "диалог"
+      ]
+    }
+  },
+  {
+    "id": 103536,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T17:55:08+00:00",
+    "text": "🙄",
+    "views": null,
+    "forwards": null,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост содержит только эмодзи и не несёт содержательной информации.",
+      "keywords": [
+        "эмодзи",
+        "шум",
+        "нет информации"
+      ]
+    }
+  },
+  {
+    "id": 103535,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T17:52:48+00:00",
+    "text": "Не очень понял идею его. Это оно предлагает мне всё время следить за тем, что у меня в приложении происходит? Как мило",
+    "views": null,
+    "forwards": null,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.08,
+      "category": "other",
+      "summary": "Автор иронично реагирует на непонятную идею приложения, но не сообщает конкретных фактов или новостей.",
+      "keywords": [
+        "приложение",
+        "идея",
+        "наблюдение"
+      ]
+    }
+  },
+  {
+    "id": 103534,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T17:51:31+00:00",
+    "text": "О, появился. Белок глазуньи",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Короткое сообщение о появлении белка глазуньи без новостного или аналитического контекста.",
+      "keywords": [
+        "белок",
+        "глазунья",
+        "появление"
+      ]
+    }
+  },
+  {
+    "id": 103533,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T17:50:47+00:00",
+    "text": "В кодексе",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост содержит только фразу «В кодексе» и не сообщает новостей или фактов.",
+      "keywords": []
+    }
+  },
+  {
+    "id": 103532,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T17:49:08+00:00",
+    "text": "Появился в мобильно✊🏻",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Сообщение не содержит понятной новости или значимой информации.",
+      "keywords": [
+        "мобильный",
+        "неполный текст",
+        "без контекста"
+      ]
+    }
+  },
+  {
+    "id": 103531,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T17:45:33+00:00",
+    "text": "У вас в Кодексе или в мобильном приложении?\nУ меня нет ни там, ни там",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Автор спрашивает, где находится собеседник, и сообщает, что у него нет ни Кодекса, ни мобильного приложения.",
+      "keywords": [
+        "Кодекс",
+        "мобильное приложение",
+        "вопрос"
+      ]
+    }
+  },
+  {
+    "id": 103530,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T17:43:45+00:00",
+    "text": "Ну как есть...",
+    "views": null,
+    "forwards": null,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост не содержит значимой информации.",
+      "keywords": [
+        "нет содержания",
+        "неопределённость",
+        "прочее"
+      ]
+    }
+  },
+  {
+    "id": 103528,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T17:36:10+00:00",
+    "text": "А Дипсик через Zcode справился... Что за...",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.2,
+      "category": "ai",
+      "summary": "Автор кратко отмечает, что DeepSeek справился с задачей через Zcode, но не уточняет, с какой именно.",
+      "keywords": [
+        "DeepSeek",
+        "Zcode",
+        "ИИ"
+      ]
+    }
+  },
+  {
+    "id": 103527,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T17:34:22+00:00",
+    "text": "Сходите к ним на сайт и установите себе его",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Пост призывает посетить сайт и установить его, но не содержит новостной или аналитической информации.",
+      "keywords": [
+        "сайт",
+        "установка",
+        "призыв"
+      ]
+    }
+  },
+  {
+    "id": 103526,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T17:34:12+00:00",
+    "text": "Нет",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост не содержит содержательной информации.",
+      "keywords": [
+        "нет"
+      ]
+    }
+  },
+  {
+    "id": 103525,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T17:34:03+00:00",
+    "text": "Я так понимаю, это какая-то облачная история?",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пользователь задаёт уточняющий вопрос о том, относится ли обсуждаемая тема к облачным сервисам.",
+      "keywords": [
+        "облако",
+        "уточнение",
+        "вопрос"
+      ]
+    }
+  },
+  {
+    "id": 103524,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T17:33:42+00:00",
+    "text": "У обсидиан же отличный mcp есть",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.1,
+      "category": "tech",
+      "summary": "Короткий вопрос о наличии MCP для Obsidian без конкретной новости или аналитики.",
+      "keywords": [
+        "Obsidian",
+        "MCP",
+        "инструменты"
+      ]
+    }
+  },
+  {
+    "id": 103523,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T17:33:18+00:00",
+    "text": "**Anthropic выпустила Claude для Apple Watch** 🎧\n\nТеперь с часами можно взаимодействовать с Claude прямо с запястья:\n\n> Общаться с моделью голосом.\n> Возвращаться к недавним диалогам.\n> Подтверждать или отклонять вызовы инструментов.\n> Разрешать доступ к геолокации, календарю и напоминаниям.\n\nПричём iPhone необязательно должен быть рядом. Достаточно, чтобы сами часы были подключены к Wi-Fi или сотовой сети.\n\nhttps://support.claude.com/en/articles/18637277-use-claude-for-apple-watch",
+    "views": 13158,
+    "forwards": 315,
+    "has_media": true,
+    "classification": {
+      "signal": true,
+      "score": 0.82,
+      "category": "ai",
+      "summary": "Anthropic запустила Claude для Apple Watch с голосовым общением, доступом к недавним диалогам и подтверждением вызовов инструментов без необходимости держать iPhone рядом.",
+      "keywords": [
+        "Anthropic",
+        "Claude",
+        "Apple Watch",
+        "голосовой ИИ",
+        "интеграция"
+      ]
+    }
+  },
+  {
+    "id": 103522,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T17:33:18+00:00",
+    "text": "Людям не из прокаженных юрисдикций становится все удобнее работать с ии",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.18,
+      "category": "ai",
+      "summary": "Автор отмечает, что людям вне ограниченных юрисдикций становится удобнее работать с ИИ, но не приводит подробностей.",
+      "keywords": [
+        "ИИ",
+        "юрисдикции",
+        "доступ",
+        "удобство"
+      ]
+    }
+  },
+  {
+    "id": 103521,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T17:32:11+00:00",
+    "text": "Ладно, Дуров это хорошо, а я вот сижу бодаюсь с ГПТ, который внезапно отказался в Work'е, который был создан внутри проекта, вносить изменения в заметку Obsidiаn, При том, что все необходимые разрешения у него имеются, и доступ к папке с базой Обсидиан в этом проекте указан, и раньше всё прекрасно работало...",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.16,
+      "category": "other",
+      "summary": "Автор жалуется, что GPT перестал редактировать заметку Obsidian в рамках проекта, несмотря на выданные разрешения.",
+      "keywords": [
+        "GPT",
+        "Obsidian",
+        "сбой",
+        "разрешения",
+        "проект"
+      ]
+    }
+  },
+  {
+    "id": 103520,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T17:15:25+00:00",
+    "text": "Чужие, насколько я знаю, не пересаживают. Только наращивают. Может и наращивает кстати, для густоты",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.08,
+      "category": "other",
+      "summary": "Бытовое предположение о том, что речь может идти о наращивании волос для густоты, а не о пересадке.",
+      "keywords": [
+        "наращивание",
+        "пересадка",
+        "густота"
+      ]
+    }
+  },
+  {
+    "id": 103519,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T17:14:45+00:00",
+    "text": "А у него и своих было много, у него просто залысины, он их закрывал. Не «остров невезения»",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Фрагмент бытового разговора о залысинах и причёске.",
+      "keywords": [
+        "залысины",
+        "волосы",
+        "разговор"
+      ]
+    }
+  },
+  {
+    "id": 103518,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T17:11:57+00:00",
+    "text": "Даже с пересадкой волос всех превзошёл. Вроде на такой чуб их из головы не хватит! Откуда недостающие интересный вопрос )",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.08,
+      "category": "other",
+      "summary": "Шутливое замечание о пересадке волос без значимой новости или аналитики.",
+      "keywords": [
+        "пересадка волос",
+        "чуб",
+        "шутка"
+      ]
+    }
+  },
+  {
+    "id": 103516,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T17:06:27+00:00",
+    "text": "Ну да, она из простых, училась в школе у меня на районе. Также как и Настя Ивлиева. Та вообще областная. Девчонки сделали себя сами. Выиграли в русскую мечту)))",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.12,
+      "category": "other",
+      "summary": "Автор хвалит девушек, добившихся успеха самостоятельно.",
+      "keywords": [
+        "успех",
+        "самостоятельность",
+        "девушки"
+      ]
+    }
+  },
+  {
+    "id": 103515,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T17:02:23+00:00",
+    "text": "Впахивает она дай бог каждому",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост не содержит проверяемой новости или содержательного утверждения.",
+      "keywords": [
+        "неясный контекст",
+        "оценка",
+        "без новостного сигнала"
+      ]
+    }
+  },
+  {
+    "id": 103514,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T17:01:58+00:00",
+    "text": "Надо сказать, Бузова великая трудяшка, я ее за это очень уважаю. Не имея никаких приличных данных поиметь практически все — красотка",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.08,
+      "category": "other",
+      "summary": "Автор выражает уважение Ольге Бузовой за трудолюбие и успех.",
+      "keywords": [
+        "Ольга Бузова",
+        "трудолюбие",
+        "успех"
+      ]
+    }
+  },
+  {
+    "id": 103513,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T17:00:52+00:00",
+    "text": "Мне тоже, но эмоция сменилась одобрением) \n\nЖизнь одна, кайфуйте, аааа - как говорит адепт вечного кринжа О. Бузова и я с ней согласен",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Автор в шутливой форме поддерживает идею наслаждаться жизнью.",
+      "keywords": [
+        "эмоции",
+        "одобрение",
+        "Бузова"
+      ]
+    }
+  },
+  {
+    "id": 103512,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T17:00:08+00:00",
+    "text": "У нас у каждого их не меньше. Просто столько денег и упорства нет, как у Дурова. Из дрыща с залысинами стать сегодняшним Дуровым - великих трудов и немаленьких денег стоит. Да, там стероиды, пластика и пересадки. Но они тоже из ниоткуда по щелчку не берутся",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.08,
+      "category": "other",
+      "summary": "Автор рассуждает о деньгах, усилиях и процедурах, которые, по его мнению, помогли Дурову изменить внешность.",
+      "keywords": [
+        "Дуров",
+        "внешность",
+        "стероиды",
+        "пластика",
+        "пересадка волос"
+      ]
+    }
+  },
+  {
+    "id": 103511,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T16:58:45+00:00",
+    "text": "О чем и речь. Это выгодно отличало Телеграм",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "tech",
+      "summary": "Фрагмент утверждает, что некая особенность выгодно отличала Telegram, но не раскрывает контекст.",
+      "keywords": [
+        "Telegram",
+        "особенность",
+        "сравнение"
+      ]
+    }
+  },
+  {
+    "id": 103510,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T16:58:07+00:00",
+    "text": "Мне пока не достает мудрости пройти мимо гиперкомпенсаций, настолько явленных населению",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.08,
+      "category": "other",
+      "summary": "Автор признаётся, что пока не может не замечать демонстративные гиперкомпенсации.",
+      "keywords": [
+        "гиперкомпенсация",
+        "наблюдение",
+        "реакция"
+      ]
+    }
+  },
+  {
+    "id": 103509,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T16:55:32+00:00",
+    "text": "Во, у меня кажется Опенкод скушал 15-20 гигов на системном диске. Я как-то не навел порядок сразу, он в Temp насохранял кучу всего, плюс почему-то в папку Public (общая учетка) сохранял, хз куда он ещё мог сохранить. Надо будет ему дать задание разгрести всё.",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.08,
+      "category": "tech",
+      "summary": "Автор жалуется, что OpenCode занял много места на системном диске, и планирует поручить ему очистку файлов.",
+      "keywords": [
+        "OpenCode",
+        "диск",
+        "Temp",
+        "файлы",
+        "очистка"
+      ]
+    }
+  },
+  {
+    "id": 103508,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T16:53:47+00:00",
+    "text": "У меня для всех каналов и так всегда была отдельная папка подписки, в которую я вручную добавляю каждый канал, на который я подписался. Так что, видимо, для меня это обновление, ничего не изменит.",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.08,
+      "category": "tech",
+      "summary": "Автор отмечает, что обновление не повлияет на его привычный способ организации каналов.",
+      "keywords": [
+        "обновление",
+        "каналы",
+        "подписки"
+      ]
+    }
+  },
+  {
+    "id": 103507,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T16:53:28+00:00",
+    "text": "Вам повезло что я так скромно об этом пишу",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Пост не содержит конкретной новости, анализа или значимого события.",
+      "keywords": [
+        "личное высказывание",
+        "самоирония",
+        "без контекста"
+      ]
+    }
+  },
+  {
+    "id": 103506,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T16:46:20+00:00",
+    "text": "В лучшую сторону?)",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост содержит лишь короткий вопрос без контекста и фактической информации.",
+      "keywords": [
+        "вопрос",
+        "без контекста",
+        "неопределённость"
+      ]
+    }
+  },
+  {
+    "id": 103505,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T16:46:09+00:00",
+    "text": "Его тело - его дело!!!",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост выражает личное мнение о праве человека распоряжаться собственным телом.",
+      "keywords": [
+        "личное мнение",
+        "право на тело",
+        "свобода"
+      ]
+    }
+  },
+  {
+    "id": 103504,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T16:43:49+00:00",
+    "text": "Да просто она нафиг не нужна эта лента)",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Автор считает ленту ненужной.",
+      "keywords": [
+        "лента",
+        "мнение",
+        "критика"
+      ]
+    }
+  },
+  {
+    "id": 103503,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T16:43:35+00:00",
+    "text": "У меня к нему отношение изменилось, когда стало известно, что он всем подряд пытается втюхать свое семя.",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.08,
+      "category": "other",
+      "summary": "Автор негативно отзывается о человеке, который, по его словам, навязывает своё семя.",
+      "keywords": [
+        "личное мнение",
+        "критика",
+        "отношение"
+      ]
+    }
+  },
+  {
+    "id": 103502,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T16:35:54+00:00",
+    "text": "Квази-лента... Эрзац лента...",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.02,
+      "category": "other",
+      "summary": "Пост содержит лишь фразу «Квази-лента... Эрзац лента...» без новостной информации.",
+      "keywords": [
+        "квази-лента",
+        "эрзац-лента",
+        "шум"
+      ]
+    }
+  },
+  {
+    "id": 103501,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T16:27:28+00:00",
+    "text": "Раньше был отличный парень, а теперь вдруг стал качок. Но меня он не запарил, он остался дурачок (с) ЗОЖ 😂",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.02,
+      "category": "other",
+      "summary": "Шуточная фраза о переменах во внешности и ЗОЖ.",
+      "keywords": [
+        "ЗОЖ",
+        "шутка",
+        "качок"
+      ]
+    }
+  },
+  {
+    "id": 103500,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T16:26:47+00:00",
+    "text": "Он талантливый",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Краткая оценка без новостного содержания.",
+      "keywords": [
+        "оценка",
+        "человек",
+        "талант"
+      ]
+    }
+  },
+  {
+    "id": 103499,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T16:17:35+00:00",
+    "text": "поразительно, что дуров умудрился убить стену дважды",
+    "views": 8175,
+    "forwards": 127,
+    "has_media": false,
+    "classification": {
+      "signal": true,
+      "score": 0.62,
+      "category": "tech",
+      "summary": "Автор иронично отмечает, что Дуров дважды уничтожил функцию «Стена», вероятно имея в виду её повторное закрытие или провал.",
+      "keywords": [
+        "Дуров",
+        "Стена",
+        "социальная сеть",
+        "закрытие"
+      ]
+    }
+  },
+  {
+    "id": 103498,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T16:11:39+00:00",
+    "text": "Падлы)",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост не содержит новости или значимой информации.",
+      "keywords": [
+        "шум",
+        "оскорбление",
+        "без содержания"
+      ]
+    }
+  },
+  {
+    "id": 103497,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T16:11:08+00:00",
+    "text": "Учитывая, что паблики мотаются сами по себе когда заканчиваются посты в одном открывается другой, то вполне себе лента...",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.12,
+      "category": "other",
+      "summary": "Замечание о том, что паблики автоматически переключаются на следующий пост, формируя непрерывную ленту.",
+      "keywords": [
+        "паблики",
+        "посты",
+        "лента"
+      ]
+    }
+  },
+  {
+    "id": 103496,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T16:10:52+00:00",
+    "text": "В редакции у Собчак, получается, ни у кого нет премиума",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Ироничное замечание о том, что у сотрудников редакции Собчак нет премиум-подписки.",
+      "keywords": [
+        "Собчак",
+        "редакция",
+        "премиум"
+      ]
+    }
+  },
+  {
+    "id": 103495,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T16:09:43+00:00",
+    "text": "Тем не менее, это не лента. Будет как других соцсетях + не только подписки, но и предложенные посты.",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.12,
+      "category": "tech",
+      "summary": "В посте без контекста утверждается, что сервис будет показывать предложенные посты наряду с публикациями подписок.",
+      "keywords": [
+        "соцсети",
+        "лента",
+        "подписки",
+        "предложенные посты"
+      ]
+    }
+  },
+  {
+    "id": 103494,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T16:01:03+00:00",
+    "text": "Вы вот мне ответили и чатик выскочил)",
+    "views": null,
+    "forwards": null,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.02,
+      "category": "other",
+      "summary": "Автор сообщает, что чат появился после ответа.",
+      "keywords": [
+        "ответ",
+        "чат"
+      ]
+    }
+  },
+  {
+    "id": 103493,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T15:59:52+00:00",
+    "text": "Просто в отдельной папке все паблики... А так они заархивированы, и на первой странице \"все чаты\" только избранное, закрепленные, и если кто-то пишет в личку или отмечает он появляется на первой странице... Также отдельная папка для чатов, для ботов, чтобы глаза не мазолили",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.08,
+      "category": "other",
+      "summary": "Описана организация папок и чатов в Telegram для удобства.",
+      "keywords": [
+        "Telegram",
+        "папки",
+        "чаты",
+        "архив"
+      ]
+    }
+  },
+  {
+    "id": 103492,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T15:55:40+00:00",
+    "text": "Где это?",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "В сообщении задан вопрос о местоположении, но контекста недостаточно.",
+      "keywords": [
+        "вопрос",
+        "местоположение",
+        "контекст"
+      ]
+    }
+  },
+  {
+    "id": 103491,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T15:54:20+00:00",
+    "text": "А что если у меня и так отдельно \"лента новостей\"... Изобрели велосипед?",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Автор задаёт риторический вопрос о том, не дублирует ли предложение уже существующую ленту новостей.",
+      "keywords": [
+        "лента новостей",
+        "дублирование",
+        "вопрос"
+      ]
+    }
+  },
+  {
+    "id": 103490,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T15:52:29+00:00",
+    "text": "Беда... Прощай тг, получается.\n\nИ - привет тг. Новый игрок на рынке соцсетей в борьбе за внимание, ещё и с теплой аудиторией твоих контактов, мм.",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.18,
+      "category": "tech",
+      "summary": "Автор иронично намекает на появление нового игрока на рынке соцсетей, но не приводит конкретных фактов.",
+      "keywords": [
+        "соцсети",
+        "Telegram",
+        "новый игрок",
+        "аудитория"
+      ]
+    }
+  },
+  {
+    "id": 103487,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T15:44:48+00:00",
+    "text": "**Дуров в обтягивающей майке представил алгоритмическую ленту новостей Telegram. **\n\n**Ее запустят уже через час.**\n\nВо время презентации на Blockchain Life Павел Дуров рассказал, что новая лента будет отдавать приоритет образовательному и оригинальному контенту. По его словам, она создана для того, чтобы «возвышать людей», а не вызывать привыкание и заставлять проводить юзеров в приложении по пять часов.\n\n«Если бы я был человеком из Кремниевой долины, меня бы уволили. Но мы не в Кремниевой долине, а Telegram это не Facebook (запрещено в РФ) поэтому делаем всё по-другому», — заявил Дуров.\n\nНовая функция, по словам Дурова, освободит личные сообщения от лишних уведомлений: **теперь каналы, на которые подписан пользователь, будут автоматически добавляться в отдельную ленту новостей. **Туда же попадут каналы, на которые человек не подписан, их будет советовать сам Telegram. При этом Дуров говорит, что такое масштабное изменение приложения не снизит скорость работы – работа соцсети будет в 3-4 раза быстрее (загрузка видео, чатов и и старых диалогов). \n\nПо словам Дурова, **для пользователей с Premium новая функция станет доступна уже через час — для большинства стран (будет ли там РФ информации нет)**. На сцену Дуров вышел под свои ИИ-треки, которые он начал писать в этом году под псевдонимом \"дурикович\".\n\nАлгоритмическую ленту [обнаружили](https://t.me/ostorozhno_novosti/57426) в бета-версии приложения неделю назад. Тогда юзеры сообщили, что в ней будут два раздела: «Добавленные», где пользователи смогут собирать посты из выбранных каналов, и «Для вас» с рекомендациями на основе интересов.",
+    "views": 129405,
+    "forwards": 1800,
+    "has_media": true,
+    "classification": {
+      "signal": true,
+      "score": 0.89,
+      "category": "tech",
+      "summary": "Telegram запускает алгоритмическую ленту новостей с рекомендациями каналов и отдельной вкладкой для подписок.",
+      "keywords": [
+        "Telegram",
+        "алгоритмическая лента",
+        "рекомендации",
+        "Павел Дуров",
+        "Premium"
+      ]
+    }
+  },
+  {
+    "id": 103486,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T15:44:47+00:00",
+    "text": "Во первых нас хотят возвысить, во вторых ну что за кринжулькинс",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Эмоциональный комментарий без конкретной новости или содержательного утверждения.",
+      "keywords": [
+        "мнение",
+        "эмоции",
+        "кринж"
+      ]
+    }
+  },
+  {
+    "id": 103478,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T15:31:56+00:00",
+    "text": "again",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост содержит только слово «again» и не сообщает значимых новостей или аналитики.",
+      "keywords": [
+        "again",
+        "нет контекста",
+        "нет сигнала"
+      ]
+    }
+  },
+  {
+    "id": 103476,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T15:30:47+00:00",
+    "text": "В гпт снова сброс будет до 11 мск завтра",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": true,
+      "score": 0.72,
+      "category": "ai",
+      "summary": "По сообщению, завтра до 11:00 мск в GPT снова произойдёт сброс.",
+      "keywords": [
+        "GPT",
+        "сброс",
+        "завтра",
+        "11:00 МСК"
+      ]
+    }
+  },
+  {
+    "id": 103475,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T15:27:28+00:00",
+    "text": "Вот я и прислал в чат - все могут поставить тут!)",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Автор сообщает, что отправил что-то в чат и предлагает всем установить это.",
+      "keywords": [
+        "чат",
+        "установка",
+        "сообщение"
+      ]
+    }
+  },
+  {
+    "id": 103473,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T15:26:13+00:00",
+    "text": "Тебе нельзя ставить лайки в канале, ты в курсе?",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Вопрос о запрете ставить лайки в канале.",
+      "keywords": [
+        "лайки",
+        "канал",
+        "запрет"
+      ]
+    }
+  },
+  {
+    "id": 103472,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T15:25:21+00:00",
+    "text": "хей хей. ⬆️⬆️\nЭто шутка господин майор. Компьютер в безопасности.",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.02,
+      "category": "other",
+      "summary": "Ироничная фраза о безопасности компьютера без новостного содержания.",
+      "keywords": [
+        "шутка",
+        "компьютер",
+        "безопасность"
+      ]
+    }
+  },
+  {
+    "id": 103471,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T15:18:00+00:00",
+    "text": "Эту область видимо взломали и оккупировали украинские хакеры. :-)",
+    "views": null,
+    "forwards": null,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.08,
+      "category": "other",
+      "summary": "Шутливое предположение о взломе и захвате области украинскими хакерами без подтверждающих деталей.",
+      "keywords": [
+        "область",
+        "хакеры",
+        "взлом",
+        "оккупация"
+      ]
+    }
+  },
+  {
+    "id": 103470,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T15:17:55+00:00",
+    "text": "о dots завезли в ес и на плюсы походу",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.12,
+      "category": "other",
+      "summary": "Пост без контекста намекает на появление DOT в ЕС и возможные преимущества.",
+      "keywords": [
+        "DOT",
+        "ЕС",
+        "появление",
+        "преимущества"
+      ]
+    }
+  },
+  {
+    "id": 103469,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T15:02:35+00:00",
+    "text": "Да, так и делаю, но это одна сессия была с линками внутри, а тесты использовались потом, короче беда, но это эдж кейс в конкретном случае, не правило)",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.08,
+      "category": "other",
+      "summary": "Автор уточняет, что описанная проблема возникла в единичном случае и не является правилом.",
+      "keywords": [
+        "единичный случай",
+        "сессия",
+        "тесты"
+      ]
+    }
+  },
+  {
+    "id": 103468,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T15:01:01+00:00",
+    "text": "Попросите ии создать правило: «поработал - убери за собой». Они по умолчанию ничего не удаляют и жрут место как не в себя",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.15,
+      "category": "ai",
+      "summary": "Шутливый совет попросить ИИ удалять за собой временные файлы, чтобы не занимать место.",
+      "keywords": [
+        "ИИ",
+        "удаление файлов",
+        "дисковое пространство"
+      ]
+    }
+  },
+  {
+    "id": 103467,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T14:59:53+00:00",
+    "text": "Вот специально сюда переслал поэтому))",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост не содержит новостной или аналитической информации.",
+      "keywords": [
+        "пересылка",
+        "личное сообщение",
+        "контекст"
+      ]
+    }
+  },
+  {
+    "id": 103466,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T14:59:35+00:00",
+    "text": "хочешь лайков, а не поставить 😏😉",
+    "views": null,
+    "forwards": null,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Короткая фраза с призывом поставить лайк.",
+      "keywords": [
+        "лайки",
+        "призыв",
+        "соцсети"
+      ]
+    }
+  },
+  {
+    "id": 103464,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T14:58:22+00:00",
+    "text": "Вот на этом ЦОДы и поднимутся)",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.08,
+      "category": "other",
+      "summary": "Краткий комментарий без контекста о возможном росте ЦОДов.",
+      "keywords": [
+        "ЦОДы",
+        "рост",
+        "комментарий"
+      ]
+    }
+  },
+  {
+    "id": 103463,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T14:56:07+00:00",
+    "text": "это ладно. \nА вот когда периодически меняешь туда сюда окружение pytorch, перекидываешь модельки туда сюда, тестируешь разные ветки и разные бэкэнды llama.cpp и так далее - вот там действительно место улетает моментом.\nПлохо еще когда у тебя только 512 ssd 😁 \nИ периодически туда сюда гоняешь с HDD в диск или прям в RAM диск) \nА там еще бывает забудешь и по умолчанию модельки с hf в кэш системного кладутся а не на диск HDD качаются тоже весело) \n\nВ итоге только визуальный осмотр и выручает.",
+    "views": null,
+    "forwards": null,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.18,
+      "category": "tech",
+      "summary": "Автор делится бытовым опытом управления дисковым пространством при экспериментах с PyTorch, моделями и llama.cpp.",
+      "keywords": [
+        "PyTorch",
+        "llama.cpp",
+        "модели",
+        "диск",
+        "кэш Hugging Face"
+      ]
+    }
+  },
+  {
+    "id": 103462,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T14:52:53+00:00",
+    "text": "Не, это все тесты, модели, промежуточные сборки и тп)",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Автор уточняет, что речь идёт о тестах, моделях и промежуточных сборках.",
+      "keywords": [
+        "тесты",
+        "модели",
+        "сборки"
+      ]
+    }
+  },
+  {
+    "id": 103461,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T14:50:05+00:00",
+    "text": "Спасибо))",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Краткая благодарность без новостной или аналитической информации.",
+      "keywords": [
+        "благодарность",
+        "общение",
+        "реакция"
+      ]
+    }
+  },
+  {
+    "id": 103460,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T14:50:02+00:00",
+    "text": "Пойдёт?",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "В сообщении нет содержательной новости или аналитики.",
+      "keywords": [
+        "вопрос",
+        "оценка",
+        "без контекста"
+      ]
+    }
+  },
+  {
+    "id": 103459,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T14:49:43+00:00",
+    "text": "Я тоже лайков хочу!)",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Автор просит поставить ему лайки.",
+      "keywords": [
+        "лайки",
+        "просьба",
+        "соцсети"
+      ]
+    }
+  },
+  {
+    "id": 103458,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T14:49:05+00:00",
+    "text": "Не видео генерировали?))",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Короткий вопрос без контекста о том, генерировали ли видео.",
+      "keywords": [
+        "видео",
+        "генерация",
+        "вопрос"
+      ]
+    }
+  },
+  {
+    "id": 103457,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T14:49:02+00:00",
+    "text": "Думаю, я не один такой, у кого после начала использования десктопных ИИ-сервисов память компьютера (да и своя) стала забиваться крайне стремительно. \n\nПонятно, что теперь нужно выкачать и проанализировать всё, что есть у человечества. Но ещё сервисы оставляют море технических, промежуточных и незавершённых файлов при решении задач. \n\nНапример, при последней чистке нашлось 3 Гб недокачанных моделей транскрибации. Столько же промежуточных PNG файлов от распознавания PDF (зачем?). И ещё Гб кэша. \n\nПоэтому иногда надо попросить сам сервис поискать, что там накопилось ненужного и поудалять это. Удалять, конечно, самим и включая голову о том, что мы удаляем.\n\nЖаль, что из своей памяти так мусор пока удалять нельзя.",
+    "views": 424,
+    "forwards": 1,
+    "has_media": false,
+    "classification": {
+      "signal": true,
+      "score": 0.64,
+      "category": "tech",
+      "summary": "Десктопные ИИ-сервисы могут накапливать на компьютере гигабайты временных файлов, незавершённых загрузок и кэша, поэтому автор советует периодически проверять и удалять ненужное.",
+      "keywords": [
+        "десктопные ИИ-сервисы",
+        "временные файлы",
+        "кэш",
+        "очистка диска",
+        "распознавание PDF"
+      ]
+    }
+  },
+  {
+    "id": 103456,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T14:48:51+00:00",
+    "text": "Ого",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост не содержит значимой информации.",
+      "keywords": [
+        "реакция",
+        "междометие",
+        "нет данных"
+      ]
+    }
+  },
+  {
+    "id": 103455,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T14:46:03+00:00",
+    "text": "Меня больше опенкод иногда пугает, буквально за пять дней одной непрерывной сессии 50гб создал)",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": true,
+      "score": 0.55,
+      "category": "tech",
+      "summary": "OpenCode за пять дней непрерывной работы создал 50 ГБ данных, что вызывает опасения по поводу расхода дискового пространства.",
+      "keywords": [
+        "OpenCode",
+        "50 ГБ",
+        "дисковое пространство",
+        "непрерывная сессия"
+      ]
+    }
+  },
+  {
+    "id": 103454,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T14:43:53+00:00",
+    "text": "Своевременно. \nГПТ:",
+    "views": null,
+    "forwards": null,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Пост не содержит новости или содержательной информации.",
+      "keywords": [
+        "ГПТ",
+        "своевременно",
+        "короткое сообщение"
+      ]
+    }
+  },
+  {
+    "id": 103453,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T14:39:52+00:00",
+    "text": "**А убирать кто будет?**\n\nПри работе с агентным ИИ (например, Codex от ChatGPT или Claude Cowork) на компьютере могут накапливаться файлы, о существовании которых вы даже не подозреваете.\nНапример, как описано [в посте Михаила](https://t.me/tevschannel/728).\n\nВ процессе выполнения задачи агент может, например, создавать промежуточные версии документов или сохранять результаты распознавания текста. Всё это необходимо ему для работы, но после выполнения задачи часть этих файлов становится ненужной. А если вы регулярно работаете с объёмными задачами, счёт может идти на десятки гигабайт. \n\n**В нашем чате как раз была пара советов, что с этим делать: **\n\n➀ Предусматривать уборку на этапе постановки задачи.\n\nНапример, попросить агента сохранять промежуточные файлы в отдельной папке, а после завершения работы удалять те, которые больше не нужны.\n\n**➁** Прописать правила в глобальной инструкции. \n\nЭто общая инструкция, которую агент учитывает при выполнении разных задач. В зависимости от сервиса она задаётся в настройках приложения или хранится в специальном файле на компьютере. В ней можно закрепить правила, которые позволят избежать накопления ненужных файлов: где хранить временные файлы и при каких условиях их удалять.\n\n➂ Периодически проводить ревизию файлов с помощью ИИ.\n\nЕсли ненужные файлы уже накопились, можно поручить агенту провести уборку рабочих папок. А чтобы каждый раз не составлять промпт для такой задачи, можно создать отдельный скилл.\n\n⚠ Основная сложность — правильно определить, какие файлы действительно больше не нужны. Например, результаты распознавания материалов судебного дела могут пригодиться при подготовке следующего процессуального документа. А их удаление приведёт к тому, что агенту придётся повторно выполнять эту работу (и [расходовать ваши лимиты](https://t.me/docsllm_channel/336)).\n\nКандидатами на удаление могут быть, например, дубликаты файлов или устаревшие черновики. \n\nМожно вместе с нейросетью изучить уже накопившиеся файлы и определить признаки, по которым агент в дальнейшем будет выявлять ненужные. А перед удалением лучше просить его сформировать список таких файлов с пояснениями, почему их можно удалить. И только после этого приступать к их удалению. \n\n___________________________________\nСообщество юристов, которые покоряют нейросети \n[**Канал**](https://t.me/docsllm_channel) | [**Курс**](https://runetlex-academy.ru/)",
+    "views": 723,
+    "forwards": 21,
+    "has_media": true,
+    "classification": {
+      "signal": true,
+      "score": 0.76,
+      "category": "ai",
+      "summary": "Пост описывает, как управлять временными файлами, создаваемыми агентным ИИ, и безопасно удалять ненужные данные.",
+      "keywords": [
+        "агентный ИИ",
+        "временные файлы",
+        "очистка",
+        "инструкции",
+        "безопасное удаление"
+      ]
+    }
+  },
+  {
+    "id": 103452,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T14:19:59+00:00",
+    "text": "Купите ESIM самый дешевый ESIM и дело с концом",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.02,
+      "category": "other",
+      "summary": "Краткий совет купить самую дешёвую eSIM без дополнительных пояснений.",
+      "keywords": [
+        "eSIM",
+        "покупка",
+        "совет"
+      ]
+    }
+  },
+  {
+    "id": 103450,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T14:09:26+00:00",
+    "text": "С разных локаций пробовал - всегда срабатывало",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.08,
+      "category": "other",
+      "summary": "Автор сообщает, что проверял это в разных локациях и результат всегда был одинаковым, но не уточняет, что именно проверял.",
+      "keywords": [
+        "проверка",
+        "локации",
+        "результат"
+      ]
+    }
+  },
+  {
+    "id": 103449,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T14:08:45+00:00",
+    "text": "Какой страны ВПН?",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Короткий вопрос без новостного содержания: пользователь спрашивает, к какой стране относится VPN.",
+      "keywords": [
+        "VPN",
+        "страна",
+        "вопрос"
+      ]
+    }
+  },
+  {
+    "id": 103448,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T14:04:09+00:00",
+    "text": "Я так делаю. \n1) включаю ВПН на телефоне\n2) регистрирую новый аккаунт строго через приложение Gmail\n\nВ этом случае гугл не требует подтверждения номера",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.08,
+      "category": "other",
+      "summary": "Автор делится способом зарегистрировать аккаунт Google без подтверждения номера телефона.",
+      "keywords": [
+        "Google",
+        "регистрация",
+        "VPN",
+        "Gmail"
+      ]
+    }
+  },
+  {
+    "id": 103447,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T14:02:51+00:00",
+    "text": "Казахский для него ка русский, по крайней мере так было год назад\nКак и для intel\n\nps в плане у самих казахстанцев были проблемы в гугл и в других компаниях из-за +7",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": true,
+      "score": 0.63,
+      "category": "tech",
+      "summary": "В посте отмечается, что Google и Intel могли воспринимать казахский язык как русский, а казахстанцы сталкивались с проблемами из-за телефонного кода +7.",
+      "keywords": [
+        "казахский язык",
+        "Google",
+        "Intel",
+        "+7",
+        "локализация"
+      ]
+    }
+  },
+  {
+    "id": 103446,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T14:00:15+00:00",
+    "text": "Коллеги, помогите, пожалуйста, советом.\n\nНе получается зарегистрировать новый аккаунт Гугла, чтобы не рисковать своим основным, для Gemini. Всё стопорится на этапе подтверждения номера телефона (казахского):\n\nПерепробовал:\n\n- свой настоящий казахский номер, на физической СИМ-карте, купленной мной в Казахстане;\n- порядка 20 арендованных казахских номеров в упоминавшемся Яном HeroSMS.\n\nИтог всегда одинаков - \"по этому номеру телефона подтвердить не получится\".\n\nИногда вместо запроса номера выскакивает окно с QR-кодом, с просьбой навести камеру телефона и пройти некую идентификацию. Не делал, потому что геолокацию в телефоне никто не отменял.\n\nЧто я делаю не так? Буду благодарен, если направите меня в нужное русло.",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.08,
+      "category": "other",
+      "summary": "Автор просит совет по регистрации отдельного аккаунта Google для Gemini и прохождению телефонной проверки.",
+      "keywords": [
+        "Google",
+        "Gemini",
+        "регистрация",
+        "подтверждение номера"
+      ]
+    }
+  },
+  {
+    "id": 103445,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T13:59:17+00:00",
+    "text": "Дуров, верни стену, нехороший человек!",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Эмоциональный призыв к Павлу Дурову без фактической информации или новостного содержания.",
+      "keywords": [
+        "Дуров",
+        "стена",
+        "призыв"
+      ]
+    }
+  },
+  {
+    "id": 103443,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T13:38:28+00:00",
+    "text": "**Обновление Telegram полностью изменило принцип подписки на каналы. **\n\n**Это меняет принцип работы, который существует с появления мессенджера.**\n\nКак обнаружили «Осторожно, новости», теперь когда юзер заходит в канал, на который ранее не был подписан, и решает к нему присоединиться, этот канал во всех чатах не отображается — он попадает только во вкладку «Добавленные» в папке «Новости». То есть вы видите канал не в чатах, где можно почитать всю его ленту, а в отдельной вкладке, где вам показывает его вперемешку с другими ресурсами.\n\nНовая функция полностью меняет принцип подписки, который существовал с момента запуска Telegram. Чтобы увидеть новый канал в привычной для вас папке «Чаты», нужно после подписки внизу ещё раз нажать «Добавить в чаты».",
+    "views": 144974,
+    "forwards": 2131,
+    "has_media": true,
+    "classification": {
+      "signal": true,
+      "score": 0.78,
+      "category": "tech",
+      "summary": "Обновление Telegram изменило отображение новых подписок: каналы теперь попадают во вкладку «Добавленные», а для их отображения в чатах нужно выполнить дополнительное действие.",
+      "keywords": [
+        "Telegram",
+        "обновление",
+        "подписки на каналы",
+        "интерфейс",
+        "чаты"
+      ]
+    }
+  },
+  {
+    "id": 103442,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T13:38:28+00:00",
+    "text": "Мдэээээ",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост не содержит содержательной информации или сигнала.",
+      "keywords": [
+        "шум",
+        "нет информации",
+        "эмоция"
+      ]
+    }
+  },
+  {
+    "id": 103439,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T13:17:42+00:00",
+    "text": "Интересное решение предложено от Isaacus \n\nhttps://isaacus.com/docs/models/introduction\n\nКонтекстное окно маленькое, но это решение может быть полезно в запросах по частям.",
+    "views": null,
+    "forwards": null,
+    "has_media": true,
+    "classification": {
+      "signal": true,
+      "score": 0.63,
+      "category": "ai",
+      "summary": "Isaacus предлагает модели с небольшим контекстным окном, которые могут быть полезны для обработки запросов по частям.",
+      "keywords": [
+        "Isaacus",
+        "модели ИИ",
+        "контекстное окно",
+        "обработка по частям"
+      ]
+    }
+  },
+  {
+    "id": 103438,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T12:20:19+00:00",
+    "text": "Антропик посмотрели на мои настройки Клода и решили расшарить их всем. \n\nТеперь автокомпакт по умолчанию — на 400 тыс. токенах контекста\n\nhttps://fixupx.com/lydiahallie/status/2127937350835806672?a=GB1g1GGIpbyAG5RJ6Co&s=46",
+    "views": null,
+    "forwards": null,
+    "has_media": true,
+    "classification": {
+      "signal": true,
+      "score": 0.78,
+      "category": "ai",
+      "summary": "Anthropic установила автоматическую компактизацию контекста Claude по умолчанию на отметке в 400 тысяч токенов.",
+      "keywords": [
+        "Anthropic",
+        "Claude",
+        "автокомпакт",
+        "контекст",
+        "400 тыс. токенов"
+      ]
+    }
+  },
+  {
+    "id": 103437,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T12:02:19+00:00",
+    "text": "В WarThunder?",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Сообщение содержит только упоминание War Thunder без новостного содержания.",
+      "keywords": [
+        "War Thunder",
+        "игры",
+        "видеоигры"
+      ]
+    }
+  },
+  {
+    "id": 103436,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T12:01:36+00:00",
+    "text": "А знаешь, где есть проверка контрагента, где с тебя спишут 1 запрос?))",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Уточняется, где можно проверить контрагента за один запрос.",
+      "keywords": [
+        "проверка контрагента",
+        "запрос",
+        "сервис"
+      ]
+    }
+  },
+  {
+    "id": 103435,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T12:00:31+00:00",
+    "text": "За одну проверку контрагента 40 запросов списали, корчмарь)",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.12,
+      "category": "business",
+      "summary": "Автор иронично жалуется, что за одну проверку контрагента списали 40 запросов.",
+      "keywords": [
+        "проверка контрагента",
+        "списание запросов",
+        "стоимость",
+        "жалоба"
+      ]
+    }
+  },
+  {
+    "id": 103434,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T11:59:11+00:00",
+    "text": "Тамаглючи",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост не содержит понятной новости или значимой информации.",
+      "keywords": [
+        "непонятный текст",
+        "нет контекста",
+        "нет данных"
+      ]
+    }
+  },
+  {
+    "id": 103432,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T11:54:32+00:00",
+    "text": "Да кокой-то хреносинт, получается))",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.02,
+      "category": "other",
+      "summary": "Пост содержит бессодержательный разговорный комментарий.",
+      "keywords": [
+        "разговорный комментарий",
+        "без контекста",
+        "шум"
+      ]
+    }
+  },
+  {
+    "id": 103431,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T11:54:08+00:00",
+    "text": "осинт!",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост не содержит содержательной информации.",
+      "keywords": [
+        "шум",
+        "нет данных",
+        "неясный текст"
+      ]
+    }
+  },
+  {
+    "id": 103430,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T11:53:36+00:00",
+    "text": "Причём по запросу на проверку контрагента агент за каким-то бесом искал в законодательстве статью 30 закона об ООО",
+    "views": null,
+    "forwards": null,
+    "has_media": true,
+    "classification": {
+      "signal": true,
+      "score": 0.58,
+      "category": "tech",
+      "summary": "Агент при проверке контрагента ошибочно искал статью 30 закона об ООО.",
+      "keywords": [
+        "агент",
+        "проверка контрагента",
+        "закон об ООО",
+        "ошибка"
+      ]
+    }
+  },
+  {
+    "id": 103428,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T11:48:43+00:00",
+    "text": "Подозреваю, Айнур не сопоставлял просто, а как он сам сказал «Сразу вышел»",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Автор предполагает, что Айнур сразу вышел, но контекст не раскрыт.",
+      "keywords": [
+        "Айнур",
+        "вышел",
+        "предположение"
+      ]
+    }
+  },
+  {
+    "id": 103427,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T11:48:15+00:00",
+    "text": "Недавно хотел сумничать что ИИ агенты - это современный тамагочи. А тут вот оно )",
+    "views": null,
+    "forwards": null,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.12,
+      "category": "ai",
+      "summary": "Автор сравнивает ИИ-агентов с современным тамагочи, не приводя новостей или содержательных деталей.",
+      "keywords": [
+        "ИИ-агенты",
+        "тамагочи",
+        "сравнение"
+      ]
+    }
+  },
+  {
+    "id": 103426,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T11:47:48+00:00",
+    "text": "Посмотрел историю в вебе этого MCP: то, как описали — действительно невозможно. В истории у них показывается только сам текст запросов, которые агент отправлял к сервису. В рамках одного промпта вон у меня нейронка искала ИНН в одной базе, ИНН в другой, ФИО руководителя, инфу по залогам и так далее",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": true,
+      "score": 0.72,
+      "category": "tech",
+      "summary": "Автор критикует описание истории MCP: там видны только запросы агента, хотя в рамках одного промпта он может выполнять множество разных поисков.",
+      "keywords": [
+        "MCP",
+        "история запросов",
+        "агент",
+        "поиск данных"
+      ]
+    }
+  },
+  {
+    "id": 103425,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T11:22:30+00:00",
+    "text": "Вполне, после поступления перебирал тулы и отправлял запросы в рамках сессии. Но самый главный вопрос — у нас нет представления, о чём собственно речь, по словесному описанию без предоставления деталей это такое себе занятие",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.08,
+      "category": "other",
+      "summary": "Автор отмечает, что без деталей словесного описания недостаточно, чтобы понять предмет обсуждения.",
+      "keywords": [
+        "нехватка деталей",
+        "описание",
+        "понимание",
+        "обсуждение"
+      ]
+    }
+  },
+  {
+    "id": 103424,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T11:20:24+00:00",
+    "text": "Это невозможно.  И ни единого пруфа так никто и не предоставил про \"все запросы\". И лимиты бы улетели за секунды тогда. \nВообщем не вижу смысла обсуждать, то чего не было.\nЕсли будут скриншоты, тогда другое дело",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.12,
+      "category": "other",
+      "summary": "Автор отвергает неподтверждённое утверждение о массовых запросах и требует скриншоты как доказательство.",
+      "keywords": [
+        "пруфы",
+        "запросы",
+        "лимиты",
+        "скриншоты"
+      ]
+    }
+  },
+  {
+    "id": 103423,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T11:19:47+00:00",
+    "text": "И сколько миллионов рублей это стоило?",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост задаёт вопрос о стоимости, но не содержит контекста или фактической информации.",
+      "keywords": [
+        "вопрос",
+        "стоимость",
+        "рубли"
+      ]
+    }
+  },
+  {
+    "id": 103422,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T11:10:46+00:00",
+    "text": "Возможно ли, что ChatGPT перенаправлял все диалоги в MCP? И поэтому сохранилось лишнее 🤔️️️️️️\n\nВообще с MCP-серверами проблема в том, что у разных моделей ИИ разные способности tool_calling; при большом наборе скиллов и подключенных MCP серверов могут быть ошибочные вызовы",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": true,
+      "score": 0.69,
+      "category": "ai",
+      "summary": "Пост обсуждает возможное перенаправление диалогов ChatGPT в MCP и отмечает риск ошибочных вызовов инструментов при большом числе подключённых серверов и навыков.",
+      "keywords": [
+        "ChatGPT",
+        "MCP",
+        "tool calling",
+        "ошибочные вызовы"
+      ]
+    }
+  },
+  {
+    "id": 103421,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T11:06:36+00:00",
+    "text": "cli в орке",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Короткий запрос без контекста и содержательной новости.",
+      "keywords": [
+        "CLI",
+        "орк",
+        "запрос"
+      ]
+    }
+  },
+  {
+    "id": 103420,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T11:06:24+00:00",
+    "text": "а там cli и ли gui?",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Вопрос о том, доступен ли интерфейс командной строки или графический интерфейс.",
+      "keywords": [
+        "CLI",
+        "GUI",
+        "интерфейс"
+      ]
+    }
+  },
+  {
+    "id": 103419,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T11:06:17+00:00",
+    "text": "Вы в этом разделе увидели свои запросы?",
+    "views": null,
+    "forwards": null,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Вопрос о том, отображаются ли здесь запросы пользователя.",
+      "keywords": [
+        "вопрос",
+        "запросы",
+        "раздел"
+      ]
+    }
+  },
+  {
+    "id": 103418,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T11:05:24+00:00",
+    "text": "Там чуть другой танец с бубном для ПК, но я все равно от греха подальше на ВПС гоняю",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.12,
+      "category": "tech",
+      "summary": "Автор предпочитает запускать задачу на VPS из-за сложностей с настройкой на ПК.",
+      "keywords": [
+        "ПК",
+        "VPS",
+        "настройка"
+      ]
+    }
+  },
+  {
+    "id": 103417,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T11:02:45+00:00",
+    "text": "Он нормально через обычный впн работает?",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Вопрос о работе сервиса через обычный VPN без указания контекста.",
+      "keywords": [
+        "VPN",
+        "работа",
+        "сервис"
+      ]
+    }
+  },
+  {
+    "id": 103416,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T10:46:57+00:00",
+    "text": "Странно такое публично писать без единого доказательтва, ну это Ваше дело.",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Автор выражает сомнение в публичном утверждении, не приводя содержательной информации.",
+      "keywords": [
+        "сомнение",
+        "утверждение",
+        "доказательства"
+      ]
+    }
+  },
+  {
+    "id": 103414,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T10:11:22+00:00",
+    "text": "К сожалению уже не смогу дать скриншоты, вышел и как то снова не тянет(, но я на 99,9999 % уверен, что мне это не показалось - в личном кабинете вашего сервиса я увидел все запросы в ChatGPT. Может это единичный глюк, не знаю",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": true,
+      "score": 0.68,
+      "category": "tech",
+      "summary": "Пользователь сообщает о возможной утечке или отображении истории запросов ChatGPT в личном кабинете стороннего сервиса.",
+      "keywords": [
+        "ChatGPT",
+        "приватность",
+        "утечка данных",
+        "личный кабинет"
+      ]
+    }
+  },
+  {
+    "id": 103413,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T09:57:36+00:00",
+    "text": "Кстати про клод и впс\n\nСделал на Маке отдельный браузер, который выходит в интернет через SSH-туннель на мой впс. \n\nВ этом браузере я открываю веб-версию клод кода и через ремоут контрол управляю сеансом на сервере. \n\nПолучается пишу задачи в браузере, файлы между маком и сервером синхронятся через синксинг,   опыт максимально приближен к тому как я работал полностью локально. Никакие гермесы не нужны",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.25,
+      "category": "tech",
+      "summary": "Автор описывает личную схему удалённой работы с Claude Code через браузер, SSH-туннель и синхронизацию файлов.",
+      "keywords": [
+        "Claude Code",
+        "SSH-туннель",
+        "VPS",
+        "Syncthing"
+      ]
+    }
+  },
+  {
+    "id": 103412,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T09:56:54+00:00",
+    "text": "похвастаюсь: за неделю на фейбле по апи ни разу не ждали сброса лимитов. с подпиской такое даже не снилось",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.12,
+      "category": "other",
+      "summary": "Автор хвастается, что за неделю использования Fable по API не столкнулся с ожиданием сброса лимитов, в отличие от подписки.",
+      "keywords": [
+        "Fable",
+        "API",
+        "лимиты",
+        "подписка"
+      ]
+    }
+  },
+  {
+    "id": 103411,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T09:56:45+00:00",
+    "text": "я прошу прощения. я слепошара. И не понял о чем речь.\nЯ еще не использовал 🤷‍♂️",
+    "views": null,
+    "forwards": null,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.02,
+      "category": "other",
+      "summary": "Автор извиняется и поясняет, что ещё не использовал упомянутую вещь.",
+      "keywords": [
+        "извинение",
+        "не понял",
+        "не использовал"
+      ]
+    }
+  },
+  {
+    "id": 103410,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T09:51:58+00:00",
+    "text": "Да, но теперь смысла не вижу, гугл нравится новый",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Автор сообщает, что ему теперь нравится новый Google, и не видит смысла в прежнем варианте.",
+      "keywords": [
+        "Google",
+        "мнение",
+        "новый"
+      ]
+    }
+  },
+  {
+    "id": 103407,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T09:30:10+00:00",
+    "text": "У вас кстати получается через впс пользоваться Клодом?",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Автор спрашивает, удаётся ли пользоваться Claude через VPS.",
+      "keywords": [
+        "Claude",
+        "VPS",
+        "вопрос",
+        "доступ"
+      ]
+    }
+  },
+  {
+    "id": 103406,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T09:29:43+00:00",
+    "text": "у них это какое-то промо",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Пост, вероятно, носит рекламный характер.",
+      "keywords": [
+        "промо",
+        "реклама",
+        "оценка"
+      ]
+    }
+  },
+  {
+    "id": 103405,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T09:29:43+00:00",
+    "text": "ну 5 раз просто спросить получится",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Короткая разговорная реплика без новостной или аналитической информации.",
+      "keywords": [
+        "разговор",
+        "вопрос",
+        "повтор"
+      ]
+    }
+  },
+  {
+    "id": 103404,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T09:19:05+00:00",
+    "text": "Это в каком котле?",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Короткий вопрос без контекста и содержательной новости.",
+      "keywords": [
+        "вопрос",
+        "контекст",
+        "котёл"
+      ]
+    }
+  },
+  {
+    "id": 103402,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T09:07:11+00:00",
+    "text": "А на большой подписке за сто баксов? Такую хочу брать.",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Автор спрашивает о большой подписке стоимостью 100 долларов и выражает желание её оформить.",
+      "keywords": [
+        "подписка",
+        "100 долларов",
+        "покупка"
+      ]
+    }
+  },
+  {
+    "id": 103401,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T09:07:05+00:00",
+    "text": "Опуса на антигравити считай нет (по крайней мере на прошке), я попросил одно небольшое ревью, он сделал половину, а потом отказаться работать со ссылкой на истечение лимитов и сожрал половину недельного лимита.",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": true,
+      "score": 0.65,
+      "category": "tech",
+      "summary": "Автор жалуется, что Opus в Antigravity на версии Pro не завершил небольшое ревью, сославшись на лимиты и израсходовав значительную часть недельной квоты.",
+      "keywords": [
+        "Opus",
+        "Antigravity",
+        "Pro",
+        "лимиты",
+        "ревью"
+      ]
+    }
+  },
+  {
+    "id": 103400,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T09:06:43+00:00",
+    "text": "фиг знает, лимиты там были уровня \"мне только спросить\".",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Автор неопределённо упоминает, что лимиты были минимальными.",
+      "keywords": [
+        "лимиты",
+        "ограничения",
+        "неопределённость"
+      ]
+    }
+  },
+  {
+    "id": 103399,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T09:05:59+00:00",
+    "text": "Раньше, когда boost запускал - там было распределение между агентами. Хотя скорее \"матрешка\". В zcode он прям спавнит 3-5 агентов.\n\nВ плане еще не успел потестить нормально.",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.28,
+      "category": "tech",
+      "summary": "Автор сравнивает запуск boost и zcode по распределению задач между агентами, но полноценное тестирование еще не провел.",
+      "keywords": [
+        "boost",
+        "zcode",
+        "агенты",
+        "тестирование"
+      ]
+    }
+  },
+  {
+    "id": 103398,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T09:04:01+00:00",
+    "text": "у них на серверах перестановка была.  скорее всего с этим и был затуп",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.15,
+      "category": "tech",
+      "summary": "Автор предполагает, что сбой был связан с перестановкой оборудования на серверах.",
+      "keywords": [
+        "серверы",
+        "сбой",
+        "перестановка"
+      ]
+    }
+  },
+  {
+    "id": 103397,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T09:04:00+00:00",
+    "text": "Буду сегодня вечером тестировать американский подтвержденный акк сообщу по результатам.\n\nКак кстати Опус на антигравити, сопоставим с оригой?",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.12,
+      "category": "other",
+      "summary": "Автор планирует протестировать американский подтверждённый аккаунт и спрашивает о сравнении Opus на Antigravity с оригиналом.",
+      "keywords": [
+        "тестирование",
+        "аккаунт",
+        "Opus",
+        "Antigravity"
+      ]
+    }
+  },
+  {
+    "id": 103396,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T09:03:36+00:00",
+    "text": "да, он всегда был РУ, и вот была черная пятница и взял туда подписку на год (не ру карта).",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.08,
+      "category": "other",
+      "summary": "Автор сообщает, что оформил годовую подписку во время чёрной пятницы, оплатив её не российской картой.",
+      "keywords": [
+        "подписка",
+        "чёрная пятница",
+        "оплата"
+      ]
+    }
+  },
+  {
+    "id": 103395,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T09:02:50+00:00",
+    "text": "а вы как-нибудь проверяли, что оркестратор не сам все делает, а действительно, задачи распределяет?",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.2,
+      "category": "tech",
+      "summary": "Задан вопрос о том, проверяли ли, что оркестратор действительно распределяет задачи между компонентами.",
+      "keywords": [
+        "оркестратор",
+        "распределение задач",
+        "проверка"
+      ]
+    }
+  },
+  {
+    "id": 103394,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T09:01:23+00:00",
+    "text": "А на акк Россия можно купить подписку без смены региона?",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Вопрос о покупке подписки на российский аккаунт без смены региона.",
+      "keywords": [
+        "подписка",
+        "аккаунт",
+        "Россия",
+        "регион"
+      ]
+    }
+  },
+  {
+    "id": 103393,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T09:01:04+00:00",
+    "text": "у меня вчера антигравити завис на задаче, решал ее всю ночь. Ну или просто завис, не делая ничего. Токены живы, но в самом окне была отметка, что выполняется задача. Пришлось его останавливать, запускать снова.",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": true,
+      "score": 0.55,
+      "category": "tech",
+      "summary": "Пользователь сообщает о зависании Antigravity во время задачи: интерфейс показывал выполнение, но активность отсутствовала.",
+      "keywords": [
+        "Antigravity",
+        "зависание",
+        "задача",
+        "интерфейс"
+      ]
+    }
+  },
+  {
+    "id": 103392,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T09:00:22+00:00",
+    "text": "Не говорите это слово, я с адептами этой секты судился 😂",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Автор шутливо упоминает судебный спор с представителями некой группы.",
+      "keywords": [
+        "суд",
+        "шутка",
+        "группа"
+      ]
+    }
+  },
+  {
+    "id": 103391,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T08:56:33+00:00",
+    "text": "Держу в курсе по Antigravity\nможет кому будет полезно. \n\n\nJio акк отслужился, но он был в Нью-Йорке.\nВторой акк на котором $99 подписка PRO - пока Россия.\n\nДобавил в российскую семью тот, который был Нью-Йорком. \nИ .. оно работает 😁",
+    "views": null,
+    "forwards": null,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.28,
+      "category": "tech",
+      "summary": "Автор сообщает, что добавление аккаунта Antigravity, ранее зарегистрированного в Нью-Йорке, в российскую семейную группу позволило сервису работать.",
+      "keywords": [
+        "Antigravity",
+        "аккаунт",
+        "Россия",
+        "семейная группа"
+      ]
+    }
+  },
+  {
+    "id": 103390,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T08:54:48+00:00",
+    "text": "По крайней мере я немнооо офигел когда она описывала весь стек иишный",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.08,
+      "category": "other",
+      "summary": "Автор удивлён тем, как подробно собеседница описала весь стек искусственного интеллекта.",
+      "keywords": [
+        "ИИ",
+        "технологии",
+        "стек",
+        "удивление"
+      ]
+    }
+  },
+  {
+    "id": 103389,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T08:54:18+00:00",
+    "text": "По архитектуре там реально имхо по 8 часов работы в день может набраться",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.12,
+      "category": "other",
+      "summary": "Автор предполагает, что по архитектуре может набраться около восьми часов работы в день.",
+      "keywords": [
+        "архитектура",
+        "работа",
+        "8 часов"
+      ]
+    }
+  },
+  {
+    "id": 103388,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T08:43:26+00:00",
+    "text": "\"В одном котле смешаны нейросети (ChatGPT), системно-векторная психология (которую научное сообщество считает псевдонаукой и сектантством) и православная философия (Максим Исповедник). Это признак так называемого «магического мышления» или эклектики, которая часто встречается у людей, ищущих смысл жизни в очень разных, противоречивых источниках\".",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": true,
+      "score": 0.55,
+      "category": "other",
+      "summary": "Пост критикует сочетание нейросетей, псевдонаучной психологии и православной философии как проявление магического мышления и эклектики.",
+      "keywords": [
+        "магическое мышление",
+        "эклектика",
+        "нейросети",
+        "псевдонаука",
+        "православная философия"
+      ]
+    }
+  },
+  {
+    "id": 103387,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T08:34:04+00:00",
+    "text": "Не знаю. После историй про людей, дообщавшихся с ИИ до осознания его Высшим Разумом, а себя - Его мессией, тут вполне рядовой случай",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.18,
+      "category": "ai",
+      "summary": "Автор называет рядовым случаем историю человека, уверовавшего в сверхразумность ИИ и собственную миссию.",
+      "keywords": [
+        "ИИ",
+        "Высший Разум",
+        "мессия",
+        "психологические последствия"
+      ]
+    }
+  },
+  {
+    "id": 103386,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T08:34:00+00:00",
+    "text": "а у нее есть уже... и может быть больше и не надо",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Фрагмент не содержит достаточно контекста, чтобы понять, о чём идёт речь.",
+      "keywords": [
+        "фрагмент",
+        "неполный контекст",
+        "неясность"
+      ]
+    }
+  },
+  {
+    "id": 103385,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T08:33:28+00:00",
+    "text": "Максима собирали 11 месяцев... Ребенка можно было собрать бы быстрее.\n(простите)",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.03,
+      "category": "other",
+      "summary": "Пост содержит короткую шутку без новостной или аналитической информации.",
+      "keywords": [
+        "шутка",
+        "Максим",
+        "ребенок"
+      ]
+    }
+  },
+  {
+    "id": 103384,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T08:31:11+00:00",
+    "text": "да, подход продуманный! здравые мозги не в то русло потекли",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Короткая оценка чьего-то подхода без конкретики или новостного содержания.",
+      "keywords": [
+        "мнение",
+        "подход",
+        "оценка"
+      ]
+    }
+  },
+  {
+    "id": 103383,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T08:29:56+00:00",
+    "text": "Шедевр контекстинжиниринга и архитектуры по факту, но немного крипово конечно. Согласен с Яном.",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.08,
+      "category": "other",
+      "summary": "Автор соглашается с Яном, называя неуточнённый проект шедевром контекстной инженерии и архитектуры, но слегка жутким.",
+      "keywords": [
+        "контекстная инженерия",
+        "архитектура",
+        "оценка",
+        "согласие"
+      ]
+    }
+  },
+  {
+    "id": 103382,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T08:28:06+00:00",
+    "text": "Допустим. Но лимиты гпт-то мы потратим на Астру, в этом идея",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.08,
+      "category": "other",
+      "summary": "Автор поясняет, что лимиты GPT планируют направить на Астру.",
+      "keywords": [
+        "GPT",
+        "лимиты",
+        "Астра"
+      ]
+    }
+  },
+  {
+    "id": 103381,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T08:26:08+00:00",
+    "text": "Это зависть гуманитария, не обращайте внимания😔",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.02,
+      "category": "other",
+      "summary": "Короткая личная реплика без содержательной новости или аналитики.",
+      "keywords": [
+        "личное мнение",
+        "эмоция",
+        "без новостей"
+      ]
+    }
+  },
+  {
+    "id": 103380,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T08:25:21+00:00",
+    "text": "обидели сейчас всех tech girls",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Эмоциональное высказывание без конкретной новости или содержательного контекста.",
+      "keywords": [
+        "tech girls",
+        "эмоции",
+        "без контекста"
+      ]
+    }
+  },
+  {
+    "id": 103379,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T08:24:34+00:00",
+    "text": "А мне вот понятно. Почему у неё мужа нет.\nНепонятно, как появился ребенок только",
+    "views": null,
+    "forwards": null,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.02,
+      "category": "other",
+      "summary": "Пост содержит личный комментарий без новостной или аналитической информации.",
+      "keywords": [
+        "личный комментарий",
+        "ребёнок",
+        "семья"
+      ]
+    }
+  },
+  {
+    "id": 103378,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T08:24:09+00:00",
+    "text": "ето текст репоста, написанный автором канала, с которого репост!",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Текст сообщает лишь, что репост написан автором канала, без новостного содержания.",
+      "keywords": [
+        "репост",
+        "автор канала",
+        "нет содержания"
+      ]
+    }
+  },
+  {
+    "id": 103377,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T08:23:49+00:00",
+    "text": "А вам-то почему страшно?",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост содержит лишь вопрос без контекста или новостной информации.",
+      "keywords": [
+        "вопрос",
+        "страх",
+        "контекст"
+      ]
+    }
+  },
+  {
+    "id": 103376,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T08:22:32+00:00",
+    "text": "комментарии там уморительные",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост содержит только краткую субъективную оценку комментариев, без значимой новости или аналитики.",
+      "keywords": [
+        "комментарии",
+        "юмор",
+        "мнение"
+      ]
+    }
+  },
+  {
+    "id": 103375,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T08:21:23+00:00",
+    "text": "Как думаете artificialanalysis правду пишет что 6.2 Sol medium выходит дешевле и сильнее",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": true,
+      "score": 0.64,
+      "category": "ai",
+      "summary": "Автор обсуждает заявление Artificial Analysis, что модель 6.2 Sol Medium дешевле и производительнее альтернатив.",
+      "keywords": [
+        "Artificial Analysis",
+        "6.2 Sol Medium",
+        "стоимость",
+        "производительность"
+      ]
+    }
+  },
+  {
+    "id": 103374,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T08:21:07+00:00",
+    "text": "Но беречь кукуху это не отменяет",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.02,
+      "category": "other",
+      "summary": "Короткая разговорная фраза без конкретной новости или содержательного тезиса.",
+      "keywords": [
+        "разговорная фраза",
+        "мнение",
+        "без контекста"
+      ]
+    }
+  },
+  {
+    "id": 103373,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T08:20:57+00:00",
+    "text": "Ну, в Инсте кроме рекламы ничего нет, факт",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.08,
+      "category": "other",
+      "summary": "Автор утверждает, что в Instagram нет ничего, кроме рекламы.",
+      "keywords": [
+        "Instagram",
+        "реклама",
+        "мнение"
+      ]
+    }
+  },
+  {
+    "id": 103372,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T08:20:50+00:00",
+    "text": "но мммм времена эти уже настали, они уже здесь",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Пост содержит неопределённое утверждение без контекста и конкретной новости.",
+      "keywords": [
+        "времена",
+        "настоящее",
+        "утверждение"
+      ]
+    }
+  },
+  {
+    "id": 103371,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T08:20:35+00:00",
+    "text": "я оставляю себе участок надежды, что это такой кринжбейт-лид на блог с рекламкой",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.08,
+      "category": "other",
+      "summary": "Автор надеется, что кринжовый заголовок используется лишь для привлечения внимания к блогу и рекламе.",
+      "keywords": [
+        "кринжбейт",
+        "блог",
+        "реклама"
+      ]
+    }
+  },
+  {
+    "id": 103368,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T08:19:43+00:00",
+    "text": "**Amazon ультанули и выпустили Ergo – лучшую открытую американскую модель **\n\nВ Ergo 1.1Т параметров (55В активных), и на бенчмарках из открытых моделей она уступает только Kimi K3.1. Модель хороша в кодинге и показывает отличные результаты на DeepSWE (обгоняет Opus 5.5 и GPT-6 Astra) и Terminal-Bench. \n\nВсе бенчмарки здесь: https://www.aboutamazon.com/amazon-ergo\n\nКроме того, моделька очень шустрая. На Amazon Trainium3SR она выдает, внимание, 2200 токенов в секунду 🗿. На Bedrock можно получить 400+ токенов в секунду. \n\nЦена $1 input / $3 output. И в пересчете на задачу моделька съедает до 1.5х меньше токенов и времени относительно той же Kimi K3.1. \n\nБезос, снимаем шляпу 👒",
+    "views": 20027,
+    "forwards": 480,
+    "has_media": true,
+    "classification": {
+      "signal": true,
+      "score": 0.96,
+      "category": "ai",
+      "summary": "Amazon представила открытую модель Ergo с 1,1 трлн параметров, высокими результатами в кодинге и заявленной высокой скоростью работы.",
+      "keywords": [
+        "Amazon Ergo",
+        "открытая модель",
+        "бенчмарки",
+        "скорость инференса",
+        "цена"
+      ]
+    }
+  },
+  {
+    "id": 103367,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T08:19:37+00:00",
+    "text": "Люди, берегите кукуху!",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Призыв беречь психическое здоровье без новостной или аналитической информации.",
+      "keywords": [
+        "психическое здоровье",
+        "призыв",
+        "общее"
+      ]
+    }
+  },
+  {
+    "id": 103366,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T08:18:51+00:00",
+    "text": "Я хочу это обсудить, мне страшно",
+    "views": 13486,
+    "forwards": 726,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Автор сообщает, что хочет обсудить ситуацию и испытывает страх, но не указывает, что произошло.",
+      "keywords": [
+        "страх",
+        "обсуждение",
+        "эмоции"
+      ]
+    }
+  },
+  {
+    "id": 103365,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T08:18:50+00:00",
+    "text": "Женщина себе мужа на вайбкодила, с 3:20 примерно стек расписан, если кому надо вдруг)₽",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.18,
+      "category": "tech",
+      "summary": "Упоминается ролик о том, как женщина создала мужа с помощью вайб-кодинга, и примерный таймкод с описанием стека.",
+      "keywords": [
+        "вайб-кодинг",
+        "стек",
+        "ролик"
+      ]
+    }
+  },
+  {
+    "id": 103362,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T06:41:43+00:00",
+    "text": "Можно ещё дальше пойти и сделать специальный CLI, который сам поставляет агенту контекст. \n\nТипо агент при старте получает только системный промпт и правила работы с этим CLI. \n\nПользователь пишет агенту что хочет, тот ищет через CLI контекст и скиллы (mcp) а итоги сессии тоже через CLI сохраняются куда надо. \n\nТем самым агента всегда можно запускать в одной папке, агенты могут продолжать работу с проектом после того, как другой агент поработал с ним.",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": true,
+      "score": 0.78,
+      "category": "ai",
+      "summary": "Предлагается CLI для выдачи ИИ-агентам контекста и скиллов и сохранения итогов, чтобы разные агенты могли продолжать работу над проектом.",
+      "keywords": [
+        "ИИ-агенты",
+        "CLI",
+        "контекст",
+        "скиллы",
+        "совместная работа"
+      ]
+    }
+  },
+  {
+    "id": 103361,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T06:39:41+00:00",
+    "text": "Доброе утро! В части проверки контрагентов все тоже самое у них и у нас. Наше отличие в том, что помимо проверки контрагентов Вам доступно еще 30+ баз данных через единый коннектор.",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.18,
+      "category": "business",
+      "summary": "Рекламное сообщение о доступе к более чем 30 базам данных через единый коннектор.",
+      "keywords": [
+        "проверка контрагентов",
+        "базы данных",
+        "единый коннектор"
+      ]
+    }
+  },
+  {
+    "id": 103360,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T06:33:45+00:00",
+    "text": "Это помогает оптимизировать харнесы, когда просто пишешь агенту добавить инструмент в этот скилл хаб и агенты подхватывают их где бы они (в каком бы харнесе) не были запущены.",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": true,
+      "score": 0.62,
+      "category": "ai",
+      "summary": "Скилл-хаб позволяет добавлять инструменты для агентов, которые становятся доступными в разных харнесах.",
+      "keywords": [
+        "агенты",
+        "инструменты",
+        "скилл-хаб",
+        "харнесы"
+      ]
+    }
+  },
+  {
+    "id": 103359,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T06:30:37+00:00",
+    "text": "Я использовал [Progressive Tool Discovery](https://modelcontextprotocol.io/docs/2026-07-28/develop/clients/client-best-practices#progressive-tool-discovery) через специально написанный cli инструмент. Вдохновлялся этой статьей: https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
+    "views": null,
+    "forwards": null,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.08,
+      "category": "tech",
+      "summary": "Автор сообщает об использовании Progressive Tool Discovery через CLI и делится источником вдохновения, не приводя выводов или значимых результатов.",
+      "keywords": [
+        "Progressive Tool Discovery",
+        "MCP",
+        "CLI",
+        "инструменты"
+      ]
+    }
+  },
+  {
+    "id": 103358,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T06:30:25+00:00",
+    "text": "А в чем функциональное отличие от Контур.Фокус? В части проверки контрагента.",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.08,
+      "category": "other",
+      "summary": "Пользователь задаёт вопрос о различиях в проверке контрагентов, но не сообщает новость или фактическую информацию.",
+      "keywords": [
+        "Контур.Фокус",
+        "контрагент",
+        "проверка"
+      ]
+    }
+  },
+  {
+    "id": 103357,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T06:25:47+00:00",
+    "text": "Доброе утро! История запросов к базе данных есть внутри личного кабинета для удобства. Про \"историю всех своих запросов\" честно очень слабо верится (мягко говоря), потому что чатGPT обращается к БД, а не наоборот. Мы по сути предоставляем информацию на API запрос от чатаGPT и все.  Пришлите пожалуйста скрин с замазаными сообщениями, можно сюда или в ЛС. Тут просто пруфы нужны, что у Open AI такой жесткий косяк существует. Возможно Вы просто ошиблись и посмотрели не туда.",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.12,
+      "category": "tech",
+      "summary": "Автор сомневается в сообщении о доступе ChatGPT к истории запросов к базе данных и просит предоставить доказательства.",
+      "keywords": [
+        "ChatGPT",
+        "база данных",
+        "история запросов",
+        "OpenAI"
+      ]
+    }
+  },
+  {
+    "id": 103355,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T06:21:48+00:00",
+    "text": "м? Используете только один mcp как роутер для других?",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Пользователь задаёт уточняющий вопрос об использовании MCP-роутера.",
+      "keywords": [
+        "MCP",
+        "роутер",
+        "вопрос"
+      ]
+    }
+  },
+  {
+    "id": 103354,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T06:20:13+00:00",
+    "text": "Кстати я тут настроил mcp для mcp и процентов на 20 сэкономил расход токенов в начале сессии",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": true,
+      "score": 0.52,
+      "category": "tech",
+      "summary": "Автор настроил MCP для MCP и утверждает, что это сократило расход токенов в начале сессии примерно на 20%.",
+      "keywords": [
+        "MCP",
+        "токены",
+        "экономия",
+        "настройка"
+      ]
+    }
+  },
+  {
+    "id": 103353,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T06:15:32+00:00",
+    "text": "Но вообще странно, возможно, слишком общо сформулированы тулы",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.08,
+      "category": "other",
+      "summary": "Автор отмечает, что описание инструментов, возможно, слишком общее.",
+      "keywords": [
+        "тулы",
+        "описание",
+        "обобщённость"
+      ]
+    }
+  },
+  {
+    "id": 103352,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T06:15:04+00:00",
+    "text": "Описание тулов MCP сервера всегда в контексте лежит, тут надо проверять, почему ЧатГПТ по нерелевантным промптам отправляет запросы к мср-серверу",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": true,
+      "score": 0.74,
+      "category": "tech",
+      "summary": "Предлагается выяснить, почему ChatGPT обращается к MCP-серверу даже при нерелевантных запросах, несмотря на доступность описания его инструментов в контексте.",
+      "keywords": [
+        "ChatGPT",
+        "MCP-сервер",
+        "вызов инструментов",
+        "нерелевантные запросы",
+        "контекст"
+      ]
+    }
+  },
+  {
+    "id": 103351,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T05:38:57+00:00",
+    "text": "Вот кстати прикол про Вашу систему - подключился, а потом резко вышел, потому что внезапно  в вашей системе увидел историю всех своих запросов в ChatGPT, никакого отношения к юридическим не имеющим🤷🏻‍♂️",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": true,
+      "score": 0.72,
+      "category": "tech",
+      "summary": "Пользователь сообщает, что в подключённой системе неожиданно увидел историю своих запросов в ChatGPT, не относящихся к юридическим вопросам.",
+      "keywords": [
+        "ChatGPT",
+        "история запросов",
+        "конфиденциальность",
+        "доступ к данным"
+      ]
+    }
+  },
+  {
+    "id": 103350,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T05:02:10+00:00",
+    "text": "У меня вчера вечером, когда я ручной ресет дергал, показывал, что обычный недельный ресет через 10 часов",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.08,
+      "category": "other",
+      "summary": "Автор сообщает о показании таймера недельного ресета после ручного сброса.",
+      "keywords": [
+        "ресет",
+        "таймер",
+        "недельный сброс"
+      ]
+    }
+  },
+  {
+    "id": 103349,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T05:01:29+00:00",
+    "text": "Полчаса назад было 70%, ручные два ресета остались.\nЕсли завтра есть гарантия, что будет ещё один, тогда я бы в топку щас сжёг новые 100%",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.08,
+      "category": "other",
+      "summary": "Автор рассуждает о том, стоит ли сейчас тратить оставшиеся ресурсы в ожидании возможного обновления завтра.",
+      "keywords": [
+        "ресурсы",
+        "ресеты",
+        "обновление",
+        "завтра"
+      ]
+    }
+  },
+  {
+    "id": 103348,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T05:01:14+00:00",
+    "text": "Ага и мне",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Короткая разговорная фраза без новостного содержания.",
+      "keywords": [
+        "разговор",
+        "реакция",
+        "личное"
+      ]
+    }
+  },
+  {
+    "id": 103346,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T05:00:19+00:00",
+    "text": "А у Вас точно не ординарный, с прошлого общего ресета?",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Короткий вопрос без контекста и значимого информационного содержания.",
+      "keywords": [
+        "вопрос",
+        "ресет",
+        "контекст"
+      ]
+    }
+  },
+  {
+    "id": 103345,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T04:59:57+00:00",
+    "text": "США не Франция)",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Краткая фраза с уточнением, что речь идёт о США, а не о Франции.",
+      "keywords": [
+        "США",
+        "Франция",
+        "уточнение"
+      ]
+    }
+  },
+  {
+    "id": 103344,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T04:59:38+00:00",
+    "text": "А мне ещё тне прилетел (",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост не содержит понятной новости или содержательной информации.",
+      "keywords": [
+        "неясный текст",
+        "нет контекста",
+        "шум"
+      ]
+    }
+  },
+  {
+    "id": 103343,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T04:55:35+00:00",
+    "text": "Только что в моём Кодексе сбросились лимиты. \nНе успел до конца отожраться Астрой 2 на Ultra",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.08,
+      "category": "other",
+      "summary": "Автор сообщает, что в его Codex сбросились лимиты, и шутливо жалеет, что не успел воспользоваться Astra 2 на Ultra.",
+      "keywords": [
+        "Codex",
+        "лимиты",
+        "Astra 2",
+        "Ultra"
+      ]
+    }
+  },
+  {
+    "id": 103342,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T04:53:29+00:00",
+    "text": "**🗓️ Codex reset expected by Dec 3, 08:00 UTC**\n\nTook a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility. - Tibo\n\n[View on X](https://x.com/i/status/2127987245214756947) · Track the announced reset on [codex-resets.com](https://codex-resets.com/)",
+    "views": 12452,
+    "forwards": 370,
+    "has_media": false,
+    "classification": {
+      "signal": true,
+      "score": 0.65,
+      "category": "tech",
+      "summary": "Codex ожидает очередной сброс 3 декабря к 08:00 UTC, хотя в дальнейшем время сброса могут указывать как конец дня.",
+      "keywords": [
+        "Codex",
+        "сброс",
+        "3 декабря",
+        "08:00 UTC"
+      ]
+    }
+  },
+  {
+    "id": 103341,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T04:53:29+00:00",
+    "text": "завтра ещё ресет",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Сообщение о завтрашнем сбросе без уточнения контекста.",
+      "keywords": [
+        "завтра",
+        "ресет",
+        "сброс"
+      ]
+    }
+  },
+  {
+    "id": 103340,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T04:50:11+00:00",
+    "text": "Я ж написал, что цифры для Бедрока",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Фраза без контекста не содержит проверяемой новости, аналитики или значимого события.",
+      "keywords": [
+        "Бедрок",
+        "цифры",
+        "контекст"
+      ]
+    }
+  },
+  {
+    "id": 103339,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T04:49:04+00:00",
+    "text": "Да, надо тестировать, на опенроутере уже есть, но показывает в среднем 140 тпс",
+    "views": null,
+    "forwards": null,
+    "has_media": true,
+    "classification": {
+      "signal": true,
+      "score": 0.55,
+      "category": "ai",
+      "summary": "На OpenRouter доступна модель или сервис, показывающий среднюю скорость генерации около 140 токенов в секунду; автор предлагает протестировать.",
+      "keywords": [
+        "OpenRouter",
+        "тестирование",
+        "140 токенов/с",
+        "скорость генерации"
+      ]
+    }
+  },
+  {
+    "id": 103338,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T02:58:06+00:00",
+    "text": "Оба, Амазон выпустил в открытый доступ весь своей модели Ergo — 1.1Т, 1 млн. контекста, для кодинга и агентной работы. На Амазон Бедрок обещают чуть ли не до 2200 ток/с\n\nhttps://fixupx.com/jeffbezos/status/2127828099622695164?a=LluReZqyxiFYKzJRcDU&s=46",
+    "views": null,
+    "forwards": null,
+    "has_media": true,
+    "classification": {
+      "signal": true,
+      "score": 0.94,
+      "category": "ai",
+      "summary": "Amazon выпустила в открытый доступ модель Ergo объёмом 1,1 трлн параметров с контекстом на миллион токенов, ориентированную на программирование и агентные задачи.",
+      "keywords": [
+        "Amazon",
+        "Ergo",
+        "открытая модель",
+        "1 млн токенов",
+        "агентный ИИ"
+      ]
+    }
+  },
+  {
+    "id": 103337,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T00:26:36+00:00",
+    "text": "А, понял",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост не содержит содержательной информации или значимого сигнала.",
+      "keywords": [
+        "реакция",
+        "диалог",
+        "без содержания"
+      ]
+    }
+  },
+  {
+    "id": 103336,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T00:25:17+00:00",
+    "text": "У меня в Опенкоде в конфиге я прописал вручную длину ответа входящего и исходящего. Вот входящий видимо я точно попал, 1 млн токенов, а исходящий указал 200к токенов и видимо это не так, а меньше.",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.08,
+      "category": "other",
+      "summary": "Автор предполагает, что указал неверный лимит исходящих токенов в конфигурации OpenCode.",
+      "keywords": [
+        "OpenCode",
+        "конфигурация",
+        "токены"
+      ]
+    }
+  },
+  {
+    "id": 103335,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T00:23:19+00:00",
+    "text": "Это вы про скриншот выше, а позже я уперся в длину ответа. Скриншот просто не присылал сюда.",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.08,
+      "category": "other",
+      "summary": "Автор поясняет, что ранее столкнулся с ограничением длины ответа и не отправлял скриншот.",
+      "keywords": [
+        "скриншот",
+        "длина ответа",
+        "пояснение"
+      ]
+    }
+  },
+  {
+    "id": 103334,
+    "channel_id": "docsllm",
+    "date": "2026-12-02T00:22:10+00:00",
+    "text": "Нет, у Вас же прямо написано, что лимит запросов в минуту, а не на длину ответа",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.12,
+      "category": "other",
+      "summary": "Уточнение о том, что ограничение касается числа запросов в минуту, а не длины ответа.",
+      "keywords": [
+        "лимит запросов",
+        "запросы в минуту",
+        "длина ответа"
+      ]
+    }
+  },
+  {
+    "id": 103333,
+    "channel_id": "docsllm",
+    "date": "2026-12-01T23:40:32+00:00",
+    "text": "Ну мне так показалось))) Я дипсиком постоянно пользуюсь, он тоже ошибается, и в целом неплохо работает. Гигачат выступил на уровне. Тоже дал ему привлечь субагентов, он разобрался с ними, обработал от них данные, правда потом упёрся в лимит длины одного ответа.",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.28,
+      "category": "ai",
+      "summary": "Автор делится личным впечатлением о работе GigaChat и DeepSeek с субагентами, отмечая ограничение длины ответа.",
+      "keywords": [
+        "GigaChat",
+        "DeepSeek",
+        "субагенты",
+        "лимит ответа"
+      ]
+    }
+  },
+  {
+    "id": 103332,
+    "channel_id": "docsllm",
+    "date": "2026-12-01T23:39:17+00:00",
+    "text": "Если не хуже дипсика, то это большой прогресс для него. Потому что до этого...",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.18,
+      "category": "other",
+      "summary": "Автор считает большим прогрессом, если неназванная система окажется не хуже DeepSeek.",
+      "keywords": [
+        "DeepSeek",
+        "сравнение",
+        "прогресс"
+      ]
+    }
+  },
+  {
+    "id": 103331,
+    "channel_id": "docsllm",
+    "date": "2026-12-01T23:38:53+00:00",
+    "text": "А первый лимит звучит максимально странно. Есть ощущение, что сколько бы пользователей не пытались использовать Гигачат, реально получится использовать его только 50-ти пользователям. Ведь у каждого по любому будет как минимум одна публичная операция.",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": true,
+      "score": 0.72,
+      "category": "tech",
+      "summary": "Автор считает, что лимит в 50 публичных операций может фактически ограничить использование Гигачата 50 пользователями.",
+      "keywords": [
+        "Гигачат",
+        "лимит",
+        "публичные операции",
+        "пользователи"
+      ]
+    }
+  },
+  {
+    "id": 103330,
+    "channel_id": "docsllm",
+    "date": "2026-12-01T23:37:33+00:00",
+    "text": "Я нашёл, где написано про лимиты. Не подробно, конечно, но хоть что-то. [Вот тут](https://aistudio.giga.chat/docs/api/errors). Судя по всему я столкнулся не с лимитами самого Гигачата 4, а с лимитом на выходной ответ.\n\nПо умолчанию сервис допускает не более 50 одновременно выполняющихся публичных операций суммарно для всех пользователей. Обычные ответы, открытые потоки, загрузки файлов и речевые запросы занимают слот до завершения или отмены. Действуют также ограничения ключа, владельца и отдельных методов\n\nОдин пользователь может отправить не больше 25 запросов за любые 60 секунд. В лимит входят запросы к списку моделей, генерации, речевым методам и файлам. Перевыпуск ключа не обнуляет счётчик запросов\n\nЛимита на то, сколько токенов можно потратить за день, неделю или месяц, нет. Токены в статистике AI Studio показывают только расход. Длину одного ответа ограничивает `max_completion_tokens` в пределах, которые допускает модель\nВот в последний лимит я и упёрся.\n\nПлюс ловил второй лимит тоже - превысил 25 запросов за любые 60 секунд. С такими вводными работать с Гигачатом 4 в Опенкоде будет тяжко. Нет-нет, да и превысишь какой-нибудь лимит.\n\nВ общем, Гигачат 4 можно оставить как резерв, если вдруг случится ужасное и нас заблокируют вообще все и везде (такое будет вряд ли).",
+    "views": null,
+    "forwards": null,
+    "has_media": true,
+    "classification": {
+      "signal": true,
+      "score": 0.73,
+      "category": "tech",
+      "summary": "Автор описывает ограничения API GigaChat 4 — на длину ответа, 25 запросов в минуту и 50 одновременных операций — и считает сервис неудобным для постоянной работы в OpenCode.",
+      "keywords": [
+        "GigaChat 4",
+        "лимиты API",
+        "25 запросов в минуту",
+        "max_completion_tokens",
+        "OpenCode"
+      ]
+    }
+  },
+  {
+    "id": 103329,
+    "channel_id": "docsllm",
+    "date": "2026-12-01T22:59:17+00:00",
+    "text": "Хорошо, что можно остановить задачу, сменить модель, и продолжить с момента остановки.",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": true,
+      "score": 0.68,
+      "category": "tech",
+      "summary": "Пост отмечает возможность приостанавливать задачу, переключать модель и затем продолжать работу с того же места.",
+      "keywords": [
+        "задачи",
+        "смена модели",
+        "возобновление",
+        "прогресс"
+      ]
+    }
+  },
+  {
+    "id": 103328,
+    "channel_id": "docsllm",
+    "date": "2026-12-01T22:58:40+00:00",
+    "text": "Те самые лимиты, о которых нигде не написано.",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.08,
+      "category": "other",
+      "summary": "Пост содержит лишь упоминание неких лимитов без пояснений и контекста.",
+      "keywords": [
+        "лимиты",
+        "неизвестные ограничения",
+        "без контекста"
+      ]
+    }
+  },
+  {
+    "id": 103327,
+    "channel_id": "docsllm",
+    "date": "2026-12-01T22:58:27+00:00",
+    "text": "А вот и нежданчик. У меня кончились лимиты на Гигачате 4. 1 167 запросов и 13 043 192 токена. И всё. Опенкод рапортует об ошибке, связанной с достижением лимита токенов.",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": true,
+      "score": 0.68,
+      "category": "tech",
+      "summary": "Пользователь исчерпал лимиты Гигачата 4 после 1 167 запросов и расхода 13 043 192 токенов.",
+      "keywords": [
+        "Гигачат 4",
+        "лимиты",
+        "токены",
+        "OpenCode"
+      ]
+    }
+  },
+  {
+    "id": 103326,
+    "channel_id": "docsllm",
+    "date": "2026-12-01T22:06:30+00:00",
+    "text": "Но что меня смущает, по крайней мере в этой бесплатной версии Гигачата 4, что в нем есть какой-то лимит запросов в минуту, который Опенкод периодически превышает. При этом на сайте и в куцей документации я описания лимитов не нашел. Наверное в платной версии это ограничение будет снято.",
+    "views": null,
+    "forwards": null,
+    "has_media": true,
+    "classification": {
+      "signal": true,
+      "score": 0.63,
+      "category": "ai",
+      "summary": "В бесплатной версии GigaChat 4 обнаружен неуказанный лимит запросов в минуту, который периодически превышает OpenCode.",
+      "keywords": [
+        "GigaChat 4",
+        "лимит запросов",
+        "OpenCode",
+        "бесплатная версия"
+      ]
+    }
+  },
+  {
+    "id": 103325,
+    "channel_id": "docsllm",
+    "date": "2026-12-01T21:54:19+00:00",
+    "text": "Попользовался Гигачатом 4 в двух задачах - анализ иска и определение перспектив спора + анализ договора на разработку ПО, составление перечня рисков для подрядчика и ответы на его вопросы. Перепроверил вручную все результаты. Как по мне, работает не хуже Дипсика. Насколько он будет по цене конкурентоспособен, когда выйдет в платный режим, это вопрос. Но если от цены абстрагироваться, то результат дает неплохой. Пробовал в Опенкоде, в нем все инструменты Гигачату доступны - скиллы, доступ в сеть, чтение и создание файлов MD и DOCX, никаких отличий от других моделей.",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": true,
+      "score": 0.75,
+      "category": "ai",
+      "summary": "Автор оценил Гигачат 4 на юридических задачах как сопоставимый с DeepSeek и отметил доступность инструментов OpenCode, но поставил под вопрос будущую ценовую конкурентоспособность.",
+      "keywords": [
+        "Гигачат 4",
+        "DeepSeek",
+        "юридический анализ",
+        "OpenCode",
+        "цена"
+      ]
+    }
+  }
+]
