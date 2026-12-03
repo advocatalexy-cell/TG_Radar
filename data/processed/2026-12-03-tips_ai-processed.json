@@ -1,0 +1,68 @@
+[
+  {
+    "id": 5027,
+    "channel_id": "tips_ai",
+    "date": "2026-12-03T18:14:25+00:00",
+    "text": "Слишком часто стал встречать продукты и контент, где юзают одни и те же шрифты, предложенные агентами\n\nДержите мои два любимых шрифта:\n\nOpenMono: https://openmono.com/ ([github](https://github.com/anomalyco/openmono))\nAllo: https://allo.joshpuckett.me/ ([github](https://github.com/joshpuckett/allo))\n\nOpenMono это OpenCode опенсурснули свой моноширный шрифт, который специально выровнен под терминалы и идеально выглядит в любом UI/контенте\n\nА второй это тоже крутой вариативный шрифт без засечек, то есть можно плавно крутить толщину, степень скругления и тд\n\nОба с кириллицей, опенсурс и бесплатно ☕️\n\n@tips_ai",
+    "views": 2132,
+    "forwards": 199,
+    "has_media": true,
+    "classification": {
+      "signal": true,
+      "score": 0.65,
+      "category": "tech",
+      "summary": "Автор рекомендует два бесплатных шрифта с поддержкой кириллицы: моноширный OpenMono и вариативный Allo.",
+      "keywords": [
+        "OpenMono",
+        "Allo",
+        "шрифты",
+        "кириллица",
+        "open source"
+      ]
+    }
+  },
+  {
+    "id": 5026,
+    "channel_id": "tips_ai",
+    "date": "2026-12-03T16:59:52+00:00",
+    "text": "Снова выступаю на конференции [Community Sprints](https://communitysprints.ru/final-ai-conf/?utm_source=speaker&utm_medium=post&utm_campaign=ai-skills-december&utm_content=trunin) про AI-кейсы, в этот раз на итоговой за 2026 год. \n\nБудет два вечера и 16 спикеров из бигтеха и AI-стартапов. Расскажем, как используем AI в продукте, маркетинге, управлении и разработке.\n\nСпикеры из:\n• Revolut\n• Авито\n• Яндекс Еда\n• Plata\n• Rork\n• Cyber fund\n• Whisper AI\n• и другие\n\nНапример, ребята из Rork, у которых выручка за три месяца выросла вдвое, расскажут, как попали в рекомендации ChatGPT. \n\nЕщё будет про AI-агентов для поиска суперюзеров, проработку продуктовой идеи с LLM до начала разработки и многое другое.\n\n9 и 10 декабря, старт в 16:00 CET (18:00 МСК). Всё бесплатно, подписываться на десяток каналов ради доступа не нужно ;)\n\n[Регистрация и программа тут](https://communitysprints.ru/final-ai-conf/?utm_source=speaker&utm_medium=post&utm_campaign=ai-skills-december&utm_content=trunin) ☕️\n\n@tips_ai",
+    "views": 2557,
+    "forwards": 23,
+    "has_media": true,
+    "classification": {
+      "signal": true,
+      "score": 0.68,
+      "category": "ai",
+      "summary": "Анонсирована бесплатная конференция Community Sprints 9–10 декабря с 16 спикерами, которые расскажут о применении AI в продуктах, маркетинге, управлении и разработке.",
+      "keywords": [
+        "AI-конференция",
+        "AI-кейсы",
+        "AI-агенты",
+        "LLM",
+        "Rork"
+      ]
+    }
+  },
+  {
+    "id": 5025,
+    "channel_id": "tips_ai",
+    "date": "2026-12-03T09:31:28+00:00",
+    "text": "В новой [сборке](https://github.com/anthropics/claude-code/releases/tag/v2.1.335) Claude Code нашли поддержку моделей с контекстом 2М токенов и отдельную квоту Slow Budget (он же [low-priority](https://t.me/tips_ai/4908), медленный режим который расходует меньше токенов)\n\nКстати щас много жалоб что опус 5.5 понерфили, я тоже заметил просадку в качестве\n\nОбычно так бывает перед новыми релизами, похоже готовятся\n\n@tips_ai #news",
+    "views": 4014,
+    "forwards": 73,
+    "has_media": true,
+    "classification": {
+      "signal": true,
+      "score": 0.88,
+      "category": "ai",
+      "summary": "В Claude Code обнаружили поддержку контекста на 2 млн токенов и отдельной квоты Slow Budget, а автор отмечает снижение качества Opus 5.5 и предполагает подготовку к новому релизу.",
+      "keywords": [
+        "Claude Code",
+        "2 млн токенов",
+        "Slow Budget",
+        "Opus 5.5",
+        "новый релиз"
+      ]
+    }
+  }
+]

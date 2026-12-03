@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1719,
+    "channel_id": "gooddocsdesign",
+    "date": "2026-12-03T09:36:38+00:00",
+    "text": "__Коллеги, с праздником!____🎉____🥂__",
+    "views": 356,
+    "forwards": 3,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Поздравление с праздником без содержательной новости.",
+      "keywords": [
+        "поздравление",
+        "праздник",
+        "пожелание"
+      ]
+    }
+  }
+]

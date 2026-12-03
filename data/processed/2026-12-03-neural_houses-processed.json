@@ -1,0 +1,24 @@
+[
+  {
+    "id": 2232,
+    "channel_id": "neural_houses",
+    "date": "2026-12-03T06:03:05+00:00",
+    "text": "⚔️ **ChatGPT vs Gemini — битва нейросетей**\n\n__Мы решили сравнить две нейросети и дали им одинаковый промпт__\n\n**Промпт:**\n```Vertical 9:16, frogs performing a rock concert on a swamp stage, electric guitar, drums made of lily pads, energetic crowd of small animals jumping, colorful stage lights and smoke, humorous cinematic style, ultra detailed motion feel```\n\n**💡 В результате получили два разных визуала**\n\nПервое изображение сгенерировал ChatGPT, второе — Gemini.\n\n**Какой визуал вам понравился больше?** \n❤️ — ChatGPT\n🔥 — Gemini",
+    "views": 784,
+    "forwards": 5,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.08,
+      "category": "ai",
+      "summary": "Пост сравнивает изображения, созданные ChatGPT и Gemini по одному промпту, и предлагает подписчикам проголосовать за понравившийся вариант.",
+      "keywords": [
+        "ChatGPT",
+        "Gemini",
+        "генерация изображений",
+        "сравнение",
+        "опрос"
+      ]
+    }
+  }
+]

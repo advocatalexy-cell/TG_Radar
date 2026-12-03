@@ -1,0 +1,23 @@
+[
+  {
+    "id": 84,
+    "channel_id": "seeallochnaya_kazhdi_den",
+    "date": "2026-12-03T00:24:44+00:00",
+    "text": "Don Knuth будет читать рождественскую лекцию по теме «Claude и искусство программирования»\n\nтакие времена",
+    "views": 2863,
+    "forwards": 69,
+    "has_media": true,
+    "classification": {
+      "signal": true,
+      "score": 0.77,
+      "category": "tech",
+      "summary": "Дональд Кнут прочитает рождественскую лекцию о Claude и искусстве программирования.",
+      "keywords": [
+        "Дональд Кнут",
+        "Claude",
+        "программирование",
+        "лекция"
+      ]
+    }
+  }
+]
