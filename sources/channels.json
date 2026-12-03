@@ -1,6 +1,6 @@
 {
   "version": "1.1",
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "channels": [
     {
       "id": "allthingslegal",
@@ -1625,6 +1625,20 @@
       "signal_ratio": null,
       "source_folder": "Lawyer",
       "notes": "Импортирован из папки «Lawyer» (sync)"
+    },
+    {
+      "id": "ctodaily",
+      "name": "запуск завтра",
+      "url": "https://t.me/ctodaily",
+      "type": "telegram",
+      "priority": "medium",
+      "tags": [
+        "ai"
+      ],
+      "active": true,
+      "signal_ratio": null,
+      "source_folder": "Ai",
+      "notes": "Импортирован из папки «Ai» (sync)"
     }
   ],
   "schema": {
