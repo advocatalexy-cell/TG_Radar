@@ -1,6 +1,6 @@
 {
   "version": "1.1",
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "channels": [
     {
       "id": "allthingslegal",
@@ -1630,6 +1630,20 @@
       "id": "ctodaily",
       "name": "запуск завтра",
       "url": "https://t.me/ctodaily",
+      "type": "telegram",
+      "priority": "medium",
+      "tags": [
+        "ai"
+      ],
+      "active": true,
+      "signal_ratio": null,
+      "source_folder": "Ai",
+      "notes": "Импортирован из папки «Ai» (sync)"
+    },
+    {
+      "id": "nanitentity",
+      "name": "Nanitnet",
+      "url": "https://t.me/Nanitentity",
       "type": "telegram",
       "priority": "medium",
       "tags": [
