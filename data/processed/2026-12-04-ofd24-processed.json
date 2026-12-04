@@ -1,0 +1,22 @@
+[
+  {
+    "id": 6903,
+    "channel_id": "ofd24",
+    "date": "2026-12-04T18:31:41+00:00",
+    "text": "Всем хорошей пятницы и выходных!\n\n#mem #честныйзнак\n[OFD24 в ](https://max.ru/ofd24)📲[MAX](https://max.ru/ofd24)",
+    "views": 561,
+    "forwards": 8,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Поздравление с пятницей и выходными с упоминанием хэштегов.",
+      "keywords": [
+        "пятница",
+        "выходные",
+        "поздравление"
+      ]
+    }
+  }
+]

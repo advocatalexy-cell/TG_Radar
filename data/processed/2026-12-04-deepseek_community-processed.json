@@ -1,0 +1,22 @@
+[
+  {
+    "id": 23894,
+    "channel_id": "deepseek_community",
+    "date": "2026-12-04T07:58:18+00:00",
+    "text": "Всем доброго дня. У всех отвалилась возможность оплачивать DEEPSEEK Harness сбером?",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.18,
+      "category": "tech",
+      "summary": "Автор спрашивает, перестала ли работать оплата DeepSeek Harness картой Сбера.",
+      "keywords": [
+        "DeepSeek Harness",
+        "Сбер",
+        "оплата"
+      ]
+    }
+  }
+]
