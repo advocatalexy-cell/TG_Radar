@@ -332,11 +332,11 @@
       "tags": [
         "ai"
       ],
-      "active": true,
+      "active": false,
       "signal_ratio": 0.16,
-      "notes": "Импортирован из папки «Ai» [пропал из папки «Ai», деактивирован 2026-11-11] [подключен и закреплен вручную 2026-11-12]",
+      "notes": "Исключен из дайджеста по запросу пользователя 2026-12-04",
       "source_folder": "Ai",
-      "pinned_active": true
+      "pinned_inactive": true
     },
     {
       "id": "vibe_coders_zerocoder",

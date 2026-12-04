@@ -162,7 +162,9 @@ async def main() -> None:
                     data["channels"].append(new_entry)
                     by_id[channel_id] = new_entry
                     added.append(channel_id)
-                elif existing.get("source_folder") == title_text and not existing.get("active", True):
+                elif (existing.get("source_folder") == title_text
+                      and not existing.get("active", True)
+                      and not existing.get("pinned_inactive", False)):
                     existing["active"] = True
                     reactivated.append(channel_id)
                 elif existing.get("source_folder") is None:
