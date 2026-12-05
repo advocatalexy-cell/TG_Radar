@@ -1,6 +1,6 @@
 {
   "version": "1.1",
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "channels": [
     {
       "id": "allthingslegal",
@@ -1649,10 +1649,10 @@
       "tags": [
         "ai"
       ],
-      "active": true,
+      "active": false,
       "signal_ratio": null,
       "source_folder": "Ai",
-      "notes": "Импортирован из папки «Ai» (sync)"
+      "notes": "Импортирован из папки «Ai» (sync) [пропал из папки «Ai», деактивирован 2026-12-05]"
     }
   ],
   "schema": {
