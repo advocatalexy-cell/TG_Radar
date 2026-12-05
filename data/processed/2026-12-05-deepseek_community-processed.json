@@ -1,0 +1,43 @@
+[
+  {
+    "id": 23931,
+    "channel_id": "deepseek_community",
+    "date": "2026-12-05T16:54:22+00:00",
+    "text": "Кому нужны дешевые подписки гпт и гемини заходите сюда\n\nhttps://t.me/NexusMarketApp?start=ref_8718156243",
+    "views": null,
+    "forwards": null,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.02,
+      "category": "other",
+      "summary": "Реклама дешёвых подписок на GPT и Gemini.",
+      "keywords": [
+        "реклама",
+        "подписки",
+        "GPT",
+        "Gemini"
+      ]
+    }
+  },
+  {
+    "id": 23924,
+    "channel_id": "deepseek_community",
+    "date": "2026-12-05T09:21:45+00:00",
+    "text": "Продаю готовые аккаунты Claude Pro и Claude Max, созданные вручную. Кому интересно — пишите мне.",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Предлагаются к продаже готовые аккаунты Claude Pro и Claude Max.",
+      "keywords": [
+        "Claude",
+        "аккаунты",
+        "продажа"
+      ]
+    }
+  }
+]
