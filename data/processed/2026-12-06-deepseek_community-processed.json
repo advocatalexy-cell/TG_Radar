@@ -1,0 +1,62 @@
+[
+  {
+    "id": 23965,
+    "channel_id": "deepseek_community",
+    "date": "2026-12-06T20:24:49+00:00",
+    "text": "надо кому гемини про на 3 месяца?",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Короткий вопрос о том, кому нужен Gemini Pro на три месяца.",
+      "keywords": [
+        "Gemini Pro",
+        "подписка",
+        "вопрос"
+      ]
+    }
+  },
+  {
+    "id": 23956,
+    "channel_id": "deepseek_community",
+    "date": "2026-12-06T16:26:06+00:00",
+    "text": "@ZerocoderCommunications,",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост содержит только упоминание аккаунта без новостного содержания.",
+      "keywords": [
+        "упоминание",
+        "аккаунт",
+        "без содержания"
+      ]
+    }
+  },
+  {
+    "id": 23955,
+    "channel_id": "deepseek_community",
+    "date": "2026-12-06T16:13:28+00:00",
+    "text": "Что это",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пользователь спрашивает, что это, но не приводит новостного содержания.",
+      "keywords": [
+        "вопрос",
+        "контекст отсутствует",
+        "неопределённость"
+      ]
+    }
+  }
+]

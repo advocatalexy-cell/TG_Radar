@@ -1,0 +1,83 @@
+[
+  {
+    "id": 18820,
+    "channel_id": "medical_secrecy_tg",
+    "date": "2026-12-06T17:11:00+00:00",
+    "text": "🧦 **Убираем неприятный запах ног**\n\nПростые средства, которые найдутся дома или в аптеке. Смотрите, что помогает.\n\n[Врачебная тайна](https://t.me/+d8mXpBqWRuhmNzUy) | 👉🏻 [**Мы в MAX**](https://max.ru/join/-vZe05MhOnP6Y52_LgVMo-NE2xUv5BJcdjKj9rHYCqA)",
+    "views": 2085,
+    "forwards": 51,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Пост анонсирует бытовые советы по устранению запаха ног, но не содержит самих рекомендаций.",
+      "keywords": [
+        "здоровье",
+        "запах ног",
+        "советы"
+      ]
+    }
+  },
+  {
+    "id": 18819,
+    "channel_id": "medical_secrecy_tg",
+    "date": "2026-12-06T11:11:05+00:00",
+    "text": "💊 **Аналоги дорогих препаратов: что важно знать**\n\nИногда разница только в упаковке и цене, а иногда нет. Смотрите, на что смотреть, а замену согласуйте с врачом.\n\n[Врачебная тайна](https://t.me/+d8mXpBqWRuhmNzUy) | 👉🏻 [**Мы в MAX**](https://max.ru/join/-vZe05MhOnP6Y52_LgVMo-NE2xUv5BJcdjKj9rHYCqA)",
+    "views": 3567,
+    "forwards": 83,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.18,
+      "category": "other",
+      "summary": "Краткая общая рекомендация проверять отличия аналогов лекарств и согласовывать замену с врачом.",
+      "keywords": [
+        "лекарства",
+        "аналоги",
+        "замена препарата",
+        "врач"
+      ]
+    }
+  },
+  {
+    "id": 18818,
+    "channel_id": "medical_secrecy_tg",
+    "date": "2026-12-06T08:11:11+00:00",
+    "text": "🫀 **Как поддержать молодость сердца**\n\nСердце работает без перерывов, и многое зависит от привычек. Смотрите, что для него действительно важно.\n\n[Врачебная тайна](https://t.me/+d8mXpBqWRuhmNzUy) | 👉🏻 [**Мы в MAX**](https://max.ru/join/-vZe05MhOnP6Y52_LgVMo-NE2xUv5BJcdjKj9rHYCqA)",
+    "views": 3873,
+    "forwards": 95,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.12,
+      "category": "other",
+      "summary": "Пост предлагает общие советы о привычках для здоровья сердца, но сами рекомендации не приводит.",
+      "keywords": [
+        "сердце",
+        "здоровье",
+        "привычки"
+      ]
+    }
+  },
+  {
+    "id": 18817,
+    "channel_id": "medical_secrecy_tg",
+    "date": "2026-12-06T06:11:07+00:00",
+    "text": "🔥 **Как решить проблему изжоги**\n\nЖжение за грудиной появляется внезапно и мешает жить. При постоянной изжоге нужен гастроэнтеролог.\n\n[Врачебная тайна](https://t.me/+d8mXpBqWRuhmNzUy) | 👉🏻 [**Мы в MAX**](https://max.ru/join/-vZe05MhOnP6Y52_LgVMo-NE2xUv5BJcdjKj9rHYCqA)",
+    "views": 4097,
+    "forwards": 52,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.08,
+      "category": "other",
+      "summary": "Пост кратко рекомендует обратиться к гастроэнтерологу при постоянной изжоге и рекламирует каналы.",
+      "keywords": [
+        "изжога",
+        "гастроэнтеролог",
+        "здоровье"
+      ]
+    }
+  }
+]

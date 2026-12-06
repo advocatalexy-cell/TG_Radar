@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1653,
+    "channel_id": "allthingslegal",
+    "date": "2026-12-06T07:03:22+00:00",
+    "text": "На конференции в Тбилиси Мирза Чирагов, основатель азербайджанского Digital Law Lab, записывал [эпизод подкаста DLL](https://www.youtube.com/watch?v=QLi1Y9B-4eg) со мной.",
+    "views": 201,
+    "forwards": 7,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.08,
+      "category": "other",
+      "summary": "Упоминание записи подкаста на конференции в Тбилиси без содержательных новостей или выводов.",
+      "keywords": [
+        "Тбилиси",
+        "подкаст",
+        "Digital Law Lab"
+      ]
+    }
+  }
+]

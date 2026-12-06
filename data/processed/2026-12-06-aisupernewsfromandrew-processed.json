@@ -1,0 +1,24 @@
+[
+  {
+    "id": 905,
+    "channel_id": "aisupernewsfromandrew",
+    "date": "2026-12-06T10:27:04+00:00",
+    "text": "**Claude теперь может самостоятельно доводить код до готового результата**\n\nAnthropic [представила](https://claude.com/resources/articles/introducing-claude-ship) Claude Ship — систему из трёх ИИ-агентов, которые создают Pull Request, проверяют код и исправляют найденные ошибки.\nФункция доступна в Claude Code версии **2.1.330 и новее**. Для запуска достаточно ввести `/ship`.\n\nПохоже, разработчикам скоро придётся меньше времени тратить на рутину.\n\n❤️ [**PDA**](https://t.me/+oKM0IF6m0pIzMjM6)",
+    "views": 41,
+    "forwards": 0,
+    "has_media": true,
+    "classification": {
+      "signal": true,
+      "score": 0.87,
+      "category": "ai",
+      "summary": "Anthropic представила Claude Ship — систему ИИ-агентов, которая создаёт Pull Request, проверяет код и исправляет ошибки.",
+      "keywords": [
+        "Anthropic",
+        "Claude Ship",
+        "ИИ-агенты",
+        "код",
+        "Pull Request"
+      ]
+    }
+  }
+]
