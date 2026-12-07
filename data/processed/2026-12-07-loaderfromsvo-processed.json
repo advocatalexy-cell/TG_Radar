@@ -1,0 +1,24 @@
+[
+  {
+    "id": 3346,
+    "channel_id": "loaderfromsvo",
+    "date": "2026-12-07T06:44:23+00:00",
+    "text": "10.12.2026 с 16:00 до 17:30 я, Артём Карапетов и Кирилл Трубицын обсудим, как можно эффективно использовать нейросети в аналитической работе практикующего юриста. \n\nСсылка на регистрацию - [здесь](https://m-logos.ru/online_lectures/onlajn-strim-kirilla-trubiczyna-romana-bevzenko-i-artema-karapetova-poisk-yuridicheskoj-informaczii-pri-pomoshhi-ii/205057_10122026/).",
+    "views": 5890,
+    "forwards": 114,
+    "has_media": true,
+    "classification": {
+      "signal": true,
+      "score": 0.62,
+      "category": "ai",
+      "summary": "10 декабря состоится обсуждение применения нейросетей в аналитической работе практикующего юриста.",
+      "keywords": [
+        "нейросети",
+        "юриспруденция",
+        "аналитика",
+        "ИИ",
+        "вебинар"
+      ]
+    }
+  }
+]

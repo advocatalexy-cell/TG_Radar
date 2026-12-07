@@ -1,0 +1,86 @@
+[
+  {
+    "id": 2054,
+    "channel_id": "nanitentity",
+    "date": "2026-12-07T19:47:54+00:00",
+    "text": "У людей ATLAS не работает, он Apex сидит форкает, осёл",
+    "views": 542,
+    "forwards": 1,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.12,
+      "category": "other",
+      "summary": "Пост содержит эмоциональную критику ATLAS и утверждение, что он форкает Apex, без пояснений и проверяемых деталей.",
+      "keywords": [
+        "ATLAS",
+        "Apex",
+        "форк",
+        "критика"
+      ]
+    }
+  },
+  {
+    "id": 2053,
+    "channel_id": "nanitentity",
+    "date": "2026-12-07T19:44:16+00:00",
+    "text": "Я тут форкнул загрузочный менеджер Apex, перевёл на русский язык.\n\nЭто который в многопотоке позволяет скачивать, на паузу ставить и вот это вот всё.\n\nМожно связать с браузером, для этого нужно установить расширение и настроить интеграцию (пару кликов).\n\n[Официальный сайт](https://apexdownloadmanager.com/)\n\n[Скачать (Github](https://github.com/Nanitnet/apex-download-manager))",
+    "views": 580,
+    "forwards": 6,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.12,
+      "category": "tech",
+      "summary": "Автор сообщает о русификации форка менеджера загрузок Apex и делится ссылками на сайт и GitHub.",
+      "keywords": [
+        "Apex",
+        "менеджер загрузок",
+        "русификация",
+        "форк"
+      ]
+    }
+  },
+  {
+    "id": 2052,
+    "channel_id": "nanitentity",
+    "date": "2026-12-07T17:39:32+00:00",
+    "text": "У меня действительно есть мысль купить Google Ultra на пробу, ибо Codex совсем отупел, OpenAI с ним что-то сделали",
+    "views": 1033,
+    "forwards": 7,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.24,
+      "category": "ai",
+      "summary": "Автор раздумывает о покупке Google Ultra, поскольку недоволен работой Codex.",
+      "keywords": [
+        "Google Ultra",
+        "Codex",
+        "OpenAI",
+        "покупка",
+        "недовольство"
+      ]
+    }
+  },
+  {
+    "id": 2051,
+    "channel_id": "nanitentity",
+    "date": "2026-12-07T14:20:47+00:00",
+    "text": "Это ChatGPT, если кто не понял",
+    "views": 1487,
+    "forwards": 0,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.02,
+      "category": "ai",
+      "summary": "Короткая фраза без новостной или аналитической информации.",
+      "keywords": [
+        "ChatGPT",
+        "упоминание",
+        "без контекста"
+      ]
+    }
+  }
+]

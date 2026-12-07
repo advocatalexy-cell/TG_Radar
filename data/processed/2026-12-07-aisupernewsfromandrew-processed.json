@@ -1,0 +1,24 @@
+[
+  {
+    "id": 908,
+    "channel_id": "aisupernewsfromandrew",
+    "date": "2026-12-07T08:37:40+00:00",
+    "text": "**Забираем подробный гайд по обвязке ИИ-агентов — 30 наглядных визуализаций!**\n\nАвторы разобрали и сравнили архитектуру **Pi, OpenCode, Hermes и OpenClaw**.\n\nВнутри:\n— Как устроены циклы ReAct и чем отличаются подходы к созданию агентов.\n— Как работают память агентов и дополнительные инструменты.\n— Из чего состоит архитектура agent harness и как всё это связано между собой.\n— Отличный материал для тех, кто хочет разобраться, как устроены ИИ-агенты изнутри.\n\nЗабираем себе — [тут](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses).\n\n❤️ [**PDA**](https://t.me/+oKM0IF6m0pIzMjM6)",
+    "views": 39,
+    "forwards": 3,
+    "has_media": true,
+    "classification": {
+      "signal": true,
+      "score": 0.72,
+      "category": "ai",
+      "summary": "Опубликован подробный визуальный разбор архитектуры ИИ-агентов Pi, OpenCode, Hermes и OpenClaw, включая циклы ReAct, память и инструменты.",
+      "keywords": [
+        "ИИ-агенты",
+        "agent harness",
+        "ReAct",
+        "архитектура",
+        "память"
+      ]
+    }
+  }
+]
