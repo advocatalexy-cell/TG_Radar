@@ -1,0 +1,62 @@
+[
+  {
+    "id": 96,
+    "channel_id": "seeallochnaya_kazhdi_den",
+    "date": "2026-12-08T17:55:49+00:00",
+    "text": "https://openrouter.ai/state-of-ai/2026\n\nслова излишни...",
+    "views": 2044,
+    "forwards": 23,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.08,
+      "category": "ai",
+      "summary": "Опубликована ссылка на страницу OpenRouter о состоянии ИИ за 2026 год без пояснений или выводов.",
+      "keywords": [
+        "OpenRouter",
+        "ИИ",
+        "ссылка"
+      ]
+    }
+  },
+  {
+    "id": 95,
+    "channel_id": "seeallochnaya_kazhdi_den",
+    "date": "2026-12-08T15:52:35+00:00",
+    "text": "пу-пу-пу\nhttps://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html?smid=tw-nytimes&smtyp=cur",
+    "views": 2489,
+    "forwards": 27,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.1,
+      "category": "other",
+      "summary": "Пост содержит только ссылку на статью без пояснений, поэтому её содержание неясно.",
+      "keywords": [
+        "ссылка",
+        "NYT",
+        "без контекста"
+      ]
+    }
+  },
+  {
+    "id": 94,
+    "channel_id": "seeallochnaya_kazhdi_den",
+    "date": "2026-12-07T23:44:01+00:00",
+    "text": "🙂",
+    "views": 3269,
+    "forwards": 33,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост содержит только эмодзи и не сообщает новостей или фактов.",
+      "keywords": [
+        "эмодзи",
+        "нет содержания",
+        "шум"
+      ]
+    }
+  }
+]

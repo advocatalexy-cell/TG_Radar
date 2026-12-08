@@ -1,0 +1,22 @@
+[
+  {
+    "id": 24037,
+    "channel_id": "deepseek_community",
+    "date": "2026-12-08T19:29:59+00:00",
+    "text": "Кто знает что это с Deepseek?",
+    "views": null,
+    "forwards": null,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "ai",
+      "summary": "Автор задаёт вопрос о DeepSeek, не сообщая новостей или значимых подробностей.",
+      "keywords": [
+        "DeepSeek",
+        "вопрос",
+        "ИИ"
+      ]
+    }
+  }
+]
