@@ -1,0 +1,164 @@
+[
+  {
+    "id": 24071,
+    "channel_id": "deepseek_community",
+    "date": "2026-12-09T15:34:04+00:00",
+    "text": "20$ в месяц",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Указана стоимость — 20 долларов в месяц, без контекста.",
+      "keywords": [
+        "20 долларов",
+        "месячная оплата",
+        "стоимость"
+      ]
+    }
+  },
+  {
+    "id": 24070,
+    "channel_id": "deepseek_community",
+    "date": "2026-12-09T15:33:50+00:00",
+    "text": "Codex.\nОн же chat GPT\n6.2  sol хорошо и дёшево.",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.12,
+      "category": "ai",
+      "summary": "Краткое упоминание Codex и ChatGPT без содержательной новости или аналитики.",
+      "keywords": [
+        "Codex",
+        "ChatGPT",
+        "AI"
+      ]
+    }
+  },
+  {
+    "id": 24059,
+    "channel_id": "deepseek_community",
+    "date": "2026-12-09T09:12:15+00:00",
+    "text": "А где этот раздел а то я пару раз что то генерировал, но в последнее время им вообще почти не пользуюсь",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Пользователь спрашивает, где находится раздел для генерации.",
+      "keywords": [
+        "вопрос",
+        "раздел",
+        "генерация"
+      ]
+    }
+  },
+  {
+    "id": 24058,
+    "channel_id": "deepseek_community",
+    "date": "2026-12-09T08:52:38+00:00",
+    "text": "Народ из клода прыгнул в Джемини и Джемини стал подвисать и сократил лимита",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": true,
+      "score": 0.72,
+      "category": "ai",
+      "summary": "После перехода пользователей с Claude на Gemini сервис стал подвисать и сократил лимиты.",
+      "keywords": [
+        "Gemini",
+        "Claude",
+        "нагрузка",
+        "сбои",
+        "лимиты"
+      ]
+    }
+  },
+  {
+    "id": 24057,
+    "channel_id": "deepseek_community",
+    "date": "2026-12-09T08:50:53+00:00",
+    "text": "Контекст ограничили и лимиты воткнули, из за вайбкодеров",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.08,
+      "category": "other",
+      "summary": "Автор сетует на ограничения контекста и лимиты, связывая их с вайбкодерами.",
+      "keywords": [
+        "контекст",
+        "лимиты",
+        "вайбкодеры"
+      ]
+    }
+  },
+  {
+    "id": 24056,
+    "channel_id": "deepseek_community",
+    "date": "2026-12-09T08:50:19+00:00",
+    "text": "Все, халява кончилась",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Короткая фраза без контекста и содержательной новости.",
+      "keywords": [
+        "халява",
+        "завершение",
+        "без контекста"
+      ]
+    }
+  },
+  {
+    "id": 24053,
+    "channel_id": "deepseek_community",
+    "date": "2026-12-09T08:46:12+00:00",
+    "text": "Да",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост содержит только подтверждение без содержательной новости или аналитики.",
+      "keywords": [
+        "подтверждение",
+        "нет новости",
+        "шум"
+      ]
+    }
+  },
+  {
+    "id": 24052,
+    "channel_id": "deepseek_community",
+    "date": "2026-12-09T08:40:51+00:00",
+    "text": "Это в мобильном приложении дипсик?",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Пользователь спрашивает, доступна ли функция в мобильном приложении DeepSeek.",
+      "keywords": [
+        "DeepSeek",
+        "мобильное приложение",
+        "вопрос"
+      ]
+    }
+  }
+]
