@@ -1,0 +1,89 @@
+[
+  {
+    "id": 1668,
+    "channel_id": "allthingslegal",
+    "date": "2026-12-10T14:08:38+00:00",
+    "text": "В начале года Legal Insight посвятил [номер журнала](https://legalinsight.ru/journal/archive/%e2%84%96-2-148-2026/) индийскому юридическому рынку. В это же время вышло исследование Vidhi Centre for Legal Policy «The Future of the Indian Law Firm: Structure, Market, and Reform». Для тех, кто рассматривает индийский юридический рынок (в т.ч. рынок LegalTech) как потенциальный для расширения географии, данный отчет дает хороший взгляд изнутри рынка. \n\n#reference",
+    "views": 142,
+    "forwards": 3,
+    "has_media": true,
+    "classification": {
+      "signal": true,
+      "score": 0.68,
+      "category": "business",
+      "summary": "Опубликован отчет Vidhi Centre for Legal Policy об устройстве, состоянии и перспективах индийского юридического рынка, полезный для компаний, изучающих выход на него.",
+      "keywords": [
+        "Индия",
+        "юридический рынок",
+        "LegalTech",
+        "исследование",
+        "расширение бизнеса"
+      ]
+    }
+  },
+  {
+    "id": 1667,
+    "channel_id": "allthingslegal",
+    "date": "2026-12-10T10:10:29+00:00",
+    "text": "В Германии [PwC ловили](https://www.zeit.de/news/2026-12/09/pwc-zahlt-millionen-bussgeld-wegen-ueberhoehter-rechnungen) (точнее, они сами себя ловили) на увеличение сумм за консалтинг, выставленных в счетах. Т.е. в счетах были указаны больше часов, чем учтены во внутренней системе учета времени. Касалось это 50 клиентов, и все эти клиенты государственные или муниципальные учреждения. Ссылаться на ошибки при переносе данных в таком случае, конечно, нонсенс. Поэтому PwC платил штраф в размере 130 млн Евро, чтобы добиться прекращения следственного производства",
+    "views": 238,
+    "forwards": 5,
+    "has_media": true,
+    "classification": {
+      "signal": true,
+      "score": 0.86,
+      "category": "business",
+      "summary": "PwC в Германии выплатил штраф в 130 млн евро после расследования завышенных счетов за консалтинг для 50 государственных и муниципальных клиентов.",
+      "keywords": [
+        "PwC",
+        "завышение счетов",
+        "штраф",
+        "консалтинг",
+        "госучреждения"
+      ]
+    }
+  },
+  {
+    "id": 1666,
+    "channel_id": "allthingslegal",
+    "date": "2026-12-10T10:01:55+00:00",
+    "text": "Обновилась [карта бельгийского LegalTech](https://www.belgianlegal.tech/). На ней с прошлого обновления появились 12 новых проектов: Kaius, Caven, ROOV, LexNow.io, LexGAIN, Lawgiskill, Taxeoai, Klara Legal, Antarikx, Avlex, Falcon и Testamentum.  \n\n#reference",
+    "views": 240,
+    "forwards": 5,
+    "has_media": true,
+    "classification": {
+      "signal": true,
+      "score": 0.65,
+      "category": "tech",
+      "summary": "Обновлена карта бельгийского LegalTech: с прошлого обновления добавлено 12 новых проектов.",
+      "keywords": [
+        "LegalTech",
+        "Бельгия",
+        "карта проектов",
+        "стартапы",
+        "обновление"
+      ]
+    }
+  },
+  {
+    "id": 1665,
+    "channel_id": "allthingslegal",
+    "date": "2026-12-10T09:21:49+00:00",
+    "text": "FTI выпустил первую часть своего «The 8th  Annual General Counsel Report». \n\n#reference",
+    "views": 244,
+    "forwards": 2,
+    "has_media": true,
+    "classification": {
+      "signal": true,
+      "score": 0.58,
+      "category": "business",
+      "summary": "FTI выпустил первую часть ежегодного отчёта о работе генеральных юрисконсультов.",
+      "keywords": [
+        "FTI",
+        "отчёт",
+        "генеральный юрисконсульт",
+        "юридический бизнес"
+      ]
+    }
+  }
+]

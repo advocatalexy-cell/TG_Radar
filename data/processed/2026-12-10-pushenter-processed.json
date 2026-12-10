@@ -1,0 +1,153 @@
+[
+  {
+    "id": 14136,
+    "channel_id": "pushenter",
+    "date": "2026-12-10T19:33:43+00:00",
+    "text": "**Anthropic выпустила убийцу OpenAI Dots** — Claude Duet вышел из беты. Это облачные ИИ-агенты, которые **самостоятельно выполняют задачи**, практически не требуя вашего участия.\n\n**Что умеют:**\n🔤**Сами изучают почту и календарь** — анализируют ваши дела и присылают готовый план на день;\n🔤**Создают презентации и проводят исследования** — работают в браузере и приносят готовые результаты;\n🔤**Поддерживают более 15 000 плагинов и коннекторов** — можно подключить практически любые рабочие сервисы;\n🔤**Не требуют постоянных подтверждений** — спрашивают разрешение только для критических действий;\n🔤**Работают в облаке** — не нужно держать компьютер включённым и постоянно следить за агентами.\n\nClaude Duet уже доступен подписчикам **Pro, Max и Ultra** на iOS, Android, macOS и в браузере.\n\nТестим нового ИИ-работягу [тут](https://claude.ai/).\n\nТеперь даже нейронка может работать, пока вы спите. Осталось научиться так же самому.\n\n@PushEnter",
+    "views": 1085,
+    "forwards": 34,
+    "has_media": true,
+    "classification": {
+      "signal": true,
+      "score": 0.82,
+      "category": "ai",
+      "summary": "Anthropic выпустила Claude Duet — облачных ИИ-агентов для самостоятельного выполнения рабочих задач, доступных подписчикам платных тарифов.",
+      "keywords": [
+        "Anthropic",
+        "Claude Duet",
+        "ИИ-агенты",
+        "автоматизация",
+        "облачные сервисы"
+      ]
+    }
+  },
+  {
+    "id": 14135,
+    "channel_id": "pushenter",
+    "date": "2026-12-10T14:18:00+00:00",
+    "text": "**⭐️**** Создатель Claude стал человеком года по версии TIME** — журнал выбрал главу Anthropic Дарио Амодеи.\n\nЖурналисты отметили, что он **делает огромные ставки на пугающее будущее**, рискуя при этом ускорить его наступление.\n\nРоссиян перебанил. Теперь осталось забанить само будущее.\n\n@PushEnter",
+    "views": 2283,
+    "forwards": 13,
+    "has_media": true,
+    "classification": {
+      "signal": true,
+      "score": 0.78,
+      "category": "ai",
+      "summary": "TIME назвал главу Anthropic Дарио Амодеи человеком года, отметив его ставки на развитие ИИ и связанные с этим риски.",
+      "keywords": [
+        "Дарио Амодеи",
+        "Anthropic",
+        "TIME",
+        "искусственный интеллект",
+        "риски ИИ"
+      ]
+    }
+  },
+  {
+    "id": 14130,
+    "channel_id": "pushenter",
+    "date": "2026-12-10T13:48:23+00:00",
+    "text": "**🔓**** Внедрить двухфакторную аутентификацию — полдела.** Сложнее объяснить сотрудникам, зачем им приложение на личном телефоне.\n\nХороший пример — **«Алкогольная Сибирская Группа»**, где работают больше 1500 человек. VPN там даёт широкий доступ ко всем системам, поэтому его закрыли вторым фактором с помощью сервиса **ID от Контур.Эгиды**.\n\nОтдельный VPN-клиент ставить не пришлось. Для массовой установки на рабочие места Контур адаптировал MSI-пакет.\n\nСначала **15–20% сотрудников** не хотели ставить приложение на личный телефон. Некоторые опасались, что через него за ними будут следить.\n\nИТ-команда показала, что видит на своей стороне: **телефон, учётную запись и время входа, без геолокации**. И напомнила, что двухфакторка давно есть в Госуслугах и почте.\n\nСейчас второй фактор уже у 6️⃣5️⃣0️⃣** сотрудников**, следующие на очереди — корпоративные порталы через SSO.\n\nКак компания внедряла ID и работала с возражениями — в [кейсе](https://kontur.ru/aegis/blog/86515-vnedrili_dvuxfaktornuyu_autentifikaciyu_dlya_vpn_i_sso_v_kompanii_asg?utm_source=tg&utm_medium=PushEnter&utm_campaign=influencer_masterbrand_flight2&erid=2VtzqvyUT2o).\n\n**Контур. Сработает для вашего бизнеса.**\n\n@PushEnter",
+    "views": 2213,
+    "forwards": 2,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.22,
+      "category": "business",
+      "summary": "Рекламный кейс Контур.Эгиды о внедрении двухфакторной аутентификации для VPN у 650 сотрудников компании.",
+      "keywords": [
+        "двухфакторная аутентификация",
+        "VPN",
+        "Контур.Эгида",
+        "корпоративная безопасность",
+        "внедрение"
+      ]
+    }
+  },
+  {
+    "id": 14129,
+    "channel_id": "pushenter",
+    "date": "2026-12-10T08:53:51+00:00",
+    "text": "**Макан приехал на прямую линию с Путиным!**\n\nГлавное, чтобы не попросили спеть гимн на автотюне.\n\n@PushEnter",
+    "views": 2935,
+    "forwards": 16,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Ироничная шутка о присутствии Макана на прямой линии с Путиным.",
+      "keywords": [
+        "Макан",
+        "Путин",
+        "прямая линия"
+      ]
+    }
+  },
+  {
+    "id": 14127,
+    "channel_id": "pushenter",
+    "date": "2026-12-10T08:42:00+00:00",
+    "text": "**Nano Banana 3 отправляют на пенсию** — Ideogram выпустила **4.6 Dev**, мощную нейросеть для генерации изображений с открытыми весами.\n\n**Что умеет новинка:**\n🔤**9 млрд параметров** — генерирует изображения в разрешении до 4K;\n🔤**Точечное редактирование** — можно менять отдельные детали, сохраняя внешность персонажей;\n🔤**Обходит Nano Banana 3, Seedream 5.5 и FLUX 3** — облачная Ideogram 4.6 заняла первое место в бенчмарке многоэтапного редактирования;\n🔤**Минимум цензуры** — разработчики обещают меньше ограничений на генерацию;\n🔤**Работает локально** — для запуска облегчённой версии хватит видеокарты с **24 ГБ памяти**.\n\nГлавное — **веса модели выложили в открытый доступ**.\n\nЗабираем нового генератора шедевров [тут](https://ideogram.ai/models/4.6-dev).\n\nТеперь осталось найти 24 ГБ видеопамяти.\n\n@PushEnter",
+    "views": 2808,
+    "forwards": 65,
+    "has_media": true,
+    "classification": {
+      "signal": true,
+      "score": 0.88,
+      "category": "ai",
+      "summary": "Ideogram выпустила открытую модель генерации и редактирования изображений 4.6 Dev с 9 млрд параметров, поддержкой разрешения до 4K и локальным запуском на видеокарте с 24 ГБ памяти.",
+      "keywords": [
+        "Ideogram 4.6 Dev",
+        "генерация изображений",
+        "открытые веса",
+        "редактирование изображений",
+        "локальный запуск"
+      ]
+    }
+  },
+  {
+    "id": 14126,
+    "channel_id": "pushenter",
+    "date": "2026-12-10T08:12:03+00:00",
+    "text": "🔥 **Сбер раздаёт целую экосистему бесплатных ИИ-приложений** — команда Disrupt создаёт инструменты, которые забирают на себя рутину: от презентаций и поиска файлов до звонков и работы с текстом.\n\n**Что уже можно попробовать:**\n🔤[**Мультитул**](https://multitool.works/?utm_source=tg_pushenter&utm_medium=fix&utm_campaign=frk4-inf_tech_rus_gigachat_disrupt_oct-dec2026_video_rk2307772gr63450&utm_content=it_mass&utm_term=video_disrupt) — десктопный AI-помощник для презентаций, таблиц, исследований и кода прямо на компьютере. Бесплатно и без VPN. Есть [чат](https://t.me/+4bB52-ghsh82OGUy/?utm_source=tg_pushenter&utm_medium=fix&utm_campaign=frk4-inf_tech_rus_gigachat_disrupt_oct-dec2026_video_rk2307772gr63450&utm_content=it_mass&utm_term=video_disrupt) тестеров;\n🔤[**Шеф**](https://shef.bot/?utm_source=tg_pushenter&utm_medium=fix&utm_campaign=frk4-inf_tech_rus_gigachat_disrupt_oct-dec2026_video_rk2307772gr63450&utm_content=it_mass&utm_term=video_disrupt) — персональный ИИ-ассистент, который работает в браузере, напоминает о делах и даже звонит вместо вас. Присоединяемся к [тестированию](https://t.me/+eL9oMEJw8Pg3OTgy/?utm_source=tg_pushenter&utm_medium=fix&utm_campaign=frk4-inf_tech_rus_gigachat_disrupt_oct-dec2026_video_rk2307772gr63450&utm_content=it_mass&utm_term=video_disrupt);\n🔤[**Тайп**](https://gigatype.app/?utm_source=tg_pushenter&utm_medium=fix&utm_campaign=frk4-inf_tech_rus_gigachat_disrupt_oct-dec2026_video_rk2307772gr63450&utm_content=it_mass&utm_term=video_disrupt) — голосовая клавиатура на русском, которая работает локально, без интернета и отправки данных в облако. Есть [чат](https://t.me/+3EpXSkcSo8RiNmIy/?utm_source=tg_pushenter&utm_medium=fix&utm_campaign=frk4-inf_tech_rus_gigachat_disrupt_oct-dec2026_video_rk2307772gr63450&utm_content=it_mass&utm_term=video_disrupt) тестеров.\n\nИ это не всё! В экосистеме также есть [**Линза**](https://linza-search.app/?utm_source=tg_pushenter&utm_medium=fix&utm_campaign=frk4-inf_tech_rus_gigachat_disrupt_oct-dec2026_video_rk2307772gr63450&utm_content=it_mass&utm_term=video_disrupt)**, **[**Zoobr**](https://zoobr.app/?utm_source=tg_pushenter&utm_medium=fix&utm_campaign=frk4-inf_tech_rus_gigachat_disrupt_oct-dec2026_video_rk2307772gr63450&utm_content=it_mass&utm_term=video_disrupt)** и **[**Narra**](https://get-narra.app/?utm_source=tg_pushenter&utm_medium=fix&utm_campaign=frk4-inf_tech_rus_gigachat_disrupt_oct-dec2026_video_rk2307772gr63450&utm_content=it_mass&utm_term=video_disrupt).\n\nГлавное — **приложения бесплатные, без рекламы и ограничений**, а команда постоянно улучшает их по отзывам пользователей.\n\nИзучаем всю экосистему и записываемся в бета-тестеры [тут](https://disrupt.builders/?utm_source=tg_pushenter&utm_medium=fix&utm_campaign=frk4-inf_tech_rus_gigachat_disrupt_oct-dec2026_video_rk2307772gr63450&utm_content=it_mass&utm_term=video_disrupt).\n\nТеперь осталось найти ИИ, который объяснит начальнику, почему мы больше не хотим работать вручную.\n\n@PushEnter",
+    "views": 2755,
+    "forwards": 64,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.18,
+      "category": "ai",
+      "summary": "Рекламный пост продвигает бесплатные ИИ-приложения экосистемы Сбера и приглашает записаться в бета-тестеры.",
+      "keywords": [
+        "Сбер",
+        "ИИ-приложения",
+        "экосистема",
+        "бета-тестирование"
+      ]
+    }
+  },
+  {
+    "id": 14125,
+    "channel_id": "pushenter",
+    "date": "2026-12-10T06:19:22+00:00",
+    "text": "**👎**** «Дюна 3» стала худшей частью трилогии по оценкам критиков** — финал эпопеи Дени Вильнёва стартовал с **77% одобрения** на основе 108 рецензий.\n\n**Для сравнения:**\n🔤**Первая «Дюна» — 82%** на старте, хотя многие называли её самой скучной;\n🔤**Вторая часть — 95%** и, похоже, останется лучшей в трилогии;\n🔤**Третья — всего 77%**. Ниже среди фильмов Вильнёва только «Враг» с Джейком Джилленхолом — 74%.\n\nТеперь «Дюна 3» рискует уступить «Мстителям» и в прокате.\n\n**Шаи-Хулуд такого финала не заслужил.**\n\n@PushEnter",
+    "views": 3102,
+    "forwards": 40,
+    "has_media": true,
+    "classification": {
+      "signal": true,
+      "score": 0.62,
+      "category": "other",
+      "summary": "«Дюна 3» получила 77% одобрения критиков на старте, уступив предыдущим частям трилогии.",
+      "keywords": [
+        "Дюна 3",
+        "оценки критиков",
+        "Дени Вильнёв",
+        "трилогия",
+        "кино"
+      ]
+    }
+  }
+]

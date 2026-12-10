@@ -1,0 +1,44 @@
+[
+  {
+    "id": 5046,
+    "channel_id": "tips_ai",
+    "date": "2026-12-10T13:28:59+00:00",
+    "text": "Дарио Амодеи выбран [человеком года](https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/), по версии журнала Time\n\nИнтересный посыл из его интервью журналу:\nЯ не жалею, что ускорял развитие ИИ, но жалею, что делал это в OpenAI\n\n🍿\n\n@tips_ai #news",
+    "views": 2940,
+    "forwards": 58,
+    "has_media": true,
+    "classification": {
+      "signal": true,
+      "score": 0.88,
+      "category": "ai",
+      "summary": "Журнал Time назвал Дарио Амодеи человеком года, а в интервью он высказал сожаление о том, что ускорял развитие ИИ в OpenAI.",
+      "keywords": [
+        "Дарио Амодеи",
+        "Time",
+        "OpenAI",
+        "развитие ИИ"
+      ]
+    }
+  },
+  {
+    "id": 5045,
+    "channel_id": "tips_ai",
+    "date": "2026-12-10T07:59:50+00:00",
+    "text": "OpenAI [посчитали](https://x.com/OpenAI/status/2130769873542205743) сколько воды тратит 1 запрос ChatGPT\n\nНапример 1 поход в душ = 30 миллионов запросов\n\nВыводы делайте сами ☠️\n\n@tips_ai",
+    "views": 3724,
+    "forwards": 57,
+    "has_media": true,
+    "classification": {
+      "signal": true,
+      "score": 0.72,
+      "category": "ai",
+      "summary": "OpenAI оценила расход воды на запросы ChatGPT, сопоставив один поход в душ с 30 миллионами запросов.",
+      "keywords": [
+        "OpenAI",
+        "ChatGPT",
+        "расход воды",
+        "экологическое воздействие"
+      ]
+    }
+  }
+]
