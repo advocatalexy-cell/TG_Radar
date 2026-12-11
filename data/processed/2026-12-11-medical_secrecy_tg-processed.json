@@ -1,0 +1,84 @@
+[
+  {
+    "id": 18862,
+    "channel_id": "medical_secrecy_tg",
+    "date": "2026-12-11T17:11:09+00:00",
+    "text": "**🤸‍♀️ Знаменитая гимнастика Воробьёва\n**\nКомплекс, который знают несколько поколений. Повторяйте движения вместе с видео.\n\n[Врачебная тайна](https://t.me/+d8mXpBqWRuhmNzUy) | 👉🏻 [**Мы в MAX**](https://max.ru/join/-vZe05MhOnP6Y52_LgVMo-NE2xUv5BJcdjKj9rHYCqA)",
+    "views": 1796,
+    "forwards": 48,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.02,
+      "category": "other",
+      "summary": "Публикация предлагает повторить комплекс гимнастики вместе с видео.",
+      "keywords": [
+        "гимнастика",
+        "упражнения",
+        "видео"
+      ]
+    }
+  },
+  {
+    "id": 18861,
+    "channel_id": "medical_secrecy_tg",
+    "date": "2026-12-11T11:11:20+00:00",
+    "text": "❗️ **Упражнения от боли в нижнем отделе шеи**\n\nЭта зона страдает от монитора и телефона в руках. Выполняйте движения плавно, без рывков.\n\n[Врачебная тайна](https://t.me/+d8mXpBqWRuhmNzUy) | 👉🏻 [**Мы в MAX**](https://max.ru/join/-vZe05MhOnP6Y52_LgVMo-NE2xUv5BJcdjKj9rHYCqA)",
+    "views": 3114,
+    "forwards": 57,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.15,
+      "category": "other",
+      "summary": "Пост предлагает упражнения от боли в нижней части шеи, но не приводит сами упражнения или дополнительную информацию.",
+      "keywords": [
+        "боль в шее",
+        "упражнения",
+        "осанка",
+        "здоровье"
+      ]
+    }
+  },
+  {
+    "id": 18860,
+    "channel_id": "medical_secrecy_tg",
+    "date": "2026-12-11T08:11:05+00:00",
+    "text": "✨ **Маска для борьбы с морщинами и неровным тоном**\n\nГотовится из простых ингредиентов за несколько минут. Перед применением проверьте реакцию на небольшом участке.\n\n[Врачебная тайна](https://t.me/+d8mXpBqWRuhmNzUy) | 👉🏻 [**Мы в MAX**](https://max.ru/join/-vZe05MhOnP6Y52_LgVMo-NE2xUv5BJcdjKj9rHYCqA)",
+    "views": 3522,
+    "forwards": 51,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Рекламная публикация о домашней маске для кожи со ссылками на каналы.",
+      "keywords": [
+        "маска",
+        "морщины",
+        "уход за кожей",
+        "реклама"
+      ]
+    }
+  },
+  {
+    "id": 18859,
+    "channel_id": "medical_secrecy_tg",
+    "date": "2026-12-11T06:11:02+00:00",
+    "text": "🌙 **Омолаживаем кожу лица во время сна**\n\nНочью кожа восстанавливается активнее всего. Смотрите, как этому помочь.\n\n[Врачебная тайна](https://t.me/+d8mXpBqWRuhmNzUy) | 👉🏻 [**Мы в MAX**](https://max.ru/join/-vZe05MhOnP6Y52_LgVMo-NE2xUv5BJcdjKj9rHYCqA)",
+    "views": 3789,
+    "forwards": 69,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.08,
+      "category": "other",
+      "summary": "Рекламный пост о ночном уходе за кожей без конкретных рекомендаций или фактов.",
+      "keywords": [
+        "уход за кожей",
+        "сон",
+        "реклама"
+      ]
+    }
+  }
+]

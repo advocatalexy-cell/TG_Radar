@@ -1,0 +1,42 @@
+[
+  {
+    "id": 98,
+    "channel_id": "seeallochnaya_kazhdi_den",
+    "date": "2026-12-11T01:41:06+00:00",
+    "text": "190 AECI в режиме команды из 10 агентов",
+    "views": 2830,
+    "forwards": 20,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.1,
+      "category": "other",
+      "summary": "Пост содержит лишь краткую фразу «190 AECI в режиме команды из 10 агентов» без пояснений или проверяемого содержания.",
+      "keywords": [
+        "AECI",
+        "10 агентов",
+        "команда"
+      ]
+    }
+  },
+  {
+    "id": 97,
+    "channel_id": "seeallochnaya_kazhdi_den",
+    "date": "2026-12-10T22:29:10+00:00",
+    "text": "https://x.com/AndrewCurran_/status/2131153958601396278?s=35",
+    "views": 3013,
+    "forwards": 26,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "В сообщении приведена только ссылка на пост в X, без текста для оценки.",
+      "keywords": [
+        "ссылка",
+        "X",
+        "нет текста"
+      ]
+    }
+  }
+]

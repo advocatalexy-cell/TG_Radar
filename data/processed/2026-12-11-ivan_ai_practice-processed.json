@@ -1,0 +1,45 @@
+[
+  {
+    "id": 368,
+    "channel_id": "ivan_ai_practice",
+    "date": "2026-12-11T12:58:20+00:00",
+    "text": "**📎**** В прикреплённом PDF весь пакет пользы к ролику (7 страниц без воды).**\n1. Доступ и оплата Google (Gemini 4 Neon и Antigravity).\n2. Выгрузка чатов из Claude и бэкап локальных сессий Claude Code.\n3. Готовый короткий файл правил GEMINI md под Neon.\n4. Гайд по подключению API ключа ClaudeHub (1 команда и ручная настройка для Claude Code и Cursor) плюс 3 рабочие связки на декабрь.",
+    "views": 372,
+    "forwards": 10,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.12,
+      "category": "other",
+      "summary": "Пост рекламирует PDF-гайд по настройке и использованию Google Gemini, Claude и связанных инструментов.",
+      "keywords": [
+        "PDF-гайд",
+        "Gemini",
+        "Claude Code",
+        "API",
+        "Cursor"
+      ]
+    }
+  },
+  {
+    "id": 367,
+    "channel_id": "ivan_ai_practice",
+    "date": "2026-12-11T12:57:31+00:00",
+    "text": "[**Выложил новый выпуск про месяц после банов Claude. **](https://www.youtube.com/watch?v=uQMxIBjVF8c)Разобрал реальную смету обхода, почему ChatGPT за 100 долларов лежит без дела, китайские нейросети, Google Gemini 4 Neon и официальный Claude по API.\n\n▶️ Смотреть выпуск на YouTube https://www.youtube.com/watch?v=uQMxIBjVF8c\n\n✅ Официальный Claude без VPN и лимитов в ClaudeHub (промокод NEWYEAR на 30 ₽ бесплатно)\n\n🎬 https://claudehub.fun/?utm=8rbawkpnjr&utm_source=youtube\n\nРеклама. ОсОО «Апп АйТи компания», рег. номер 214834-3301-ООО. erid CQH36pWzJqUzN8Zej6utyRZNCs2iR28QXiNRi7jehrTTPq",
+    "views": 380,
+    "forwards": 9,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.2,
+      "category": "ai",
+      "summary": "Рекламный анонс выпуска о Claude, ChatGPT и китайских нейросетях с продвижением сервиса доступа к Claude.",
+      "keywords": [
+        "Claude",
+        "ChatGPT",
+        "нейросети",
+        "реклама"
+      ]
+    }
+  }
+]
