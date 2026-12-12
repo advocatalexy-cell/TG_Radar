@@ -1,0 +1,224 @@
+[
+  {
+    "id": 4443,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-12T19:18:09+00:00",
+    "text": "продавать курсы обещая что в день будут зарабатывать N денег.\n\nА если серьёзно, это большая проблема. Начните искать микро ниши, где нужно срочно еще вчера решить боль, а решение у крупных игроков включено в годовую подписку.",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": true,
+      "score": 0.66,
+      "category": "business",
+      "summary": "Автор советует искать микрониши с острой потребностью, которую крупные игроки закрывают только дорогой годовой подпиской.",
+      "keywords": [
+        "микрониши",
+        "боль клиента",
+        "подписка",
+        "стартап",
+        "монетизация"
+      ]
+    }
+  },
+  {
+    "id": 4437,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-12T13:23:42+00:00",
+    "text": "Это было да, но давно, уже все забыли",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.02,
+      "category": "other",
+      "summary": "Пост не содержит значимой новости или конкретной информации.",
+      "keywords": [
+        "давно",
+        "забыли",
+        "неинформативно"
+      ]
+    }
+  },
+  {
+    "id": 4433,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-12T11:47:59+00:00",
+    "text": "Вот вы как так цены считаете?))",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост содержит лишь риторический вопрос без новостного или аналитического контекста.",
+      "keywords": [
+        "цены",
+        "вопрос"
+      ]
+    }
+  },
+  {
+    "id": 4429,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-12T10:26:14+00:00",
+    "text": "Hero vpn вообще имба только платно",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "tech",
+      "summary": "Автор кратко хвалит Hero VPN и отмечает, что сервис платный.",
+      "keywords": [
+        "Hero VPN",
+        "VPN",
+        "платный сервис"
+      ]
+    }
+  },
+  {
+    "id": 4428,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-12T10:24:48+00:00",
+    "text": "пж дайте совет как можно найти первых клиентов😭",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.08,
+      "category": "other",
+      "summary": "Автор просит совета о поиске первых клиентов.",
+      "keywords": [
+        "клиенты",
+        "совет",
+        "поиск"
+      ]
+    }
+  },
+  {
+    "id": 4423,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-12T09:17:13+00:00",
+    "text": "⚠️ ВНИМАНИЕ, ЭТО НЕ УЧЕБНАЯ ТРЕВОГА!!\n\n☣️ Обнаружены сущности «Вайбкодер» в текущем чате. Срочно найдите укрытие!\n\nℹ️ Подробная информация находится в видео.",
+    "views": null,
+    "forwards": null,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.02,
+      "category": "other",
+      "summary": "Шуточное предупреждение о «вайбкодерах» без содержательной информации.",
+      "keywords": [
+        "вайбкодер",
+        "шутка",
+        "предупреждение"
+      ]
+    }
+  },
+  {
+    "id": 4419,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-12T07:20:17+00:00",
+    "text": "И пофиг как то",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост не содержит значимой информации.",
+      "keywords": [
+        "неинформативно",
+        "мнение",
+        "прочее"
+      ]
+    }
+  },
+  {
+    "id": 4418,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-12T07:20:12+00:00",
+    "text": "С помощью клода",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Короткое упоминание Claude без новостного или аналитического содержания.",
+      "keywords": [
+        "Claude",
+        "упоминание",
+        "контекст"
+      ]
+    }
+  },
+  {
+    "id": 4417,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-12T07:19:58+00:00",
+    "text": "А я софты делаю",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Автор сообщает, что занимается разработкой программного обеспечения.",
+      "keywords": [
+        "разработка",
+        "софт",
+        "программное обеспечение"
+      ]
+    }
+  },
+  {
+    "id": 4403,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-11T22:02:00+00:00",
+    "text": "👆Это на самом деле или фейк?",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост задаёт вопрос о достоверности материала, но сам материал не указан.",
+      "keywords": [
+        "проверка фактов",
+        "достоверность",
+        "неизвестный материал"
+      ]
+    }
+  },
+  {
+    "id": 4402,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-11T22:01:32+00:00",
+    "text": "🤬 Claude прямо сейчас СЛИВАЕТ ВСЕ ВАШИ ДАННЫЕ в сеть — в версии 2.1.313 нашли опаснейшую уязвимость, позволяющую хакерам украсть любые данные с вашего компьютера\n\nЕсли вы используете Claude в VS Code, то сделайте следующее:\n➖ Отключите компьютер от интернета;\n➖ Удалите расширение Claude Code на VS Code;\n➖ Заблокируйте на роутере или в защитнике адрес 134.209.82.225;\n➖ Закройте SSH сервер Get-Service sshd, если открыт;\n➖ Завершите процессы туннеля: Stop-Process -Id <PID> -Force;\n➖ Удалите задачу: schtasks /delete /tn SysMon /f;\n➖ Удалите sysmon.cmd из автозагрузки;\n➖ Смените все важные API-ключи, токены, пароли, кодовые фразы и т.д.;\n➖ Переустановите ОС (да, всё настолько плохо).\n\nВайбкодеры, это не учебная тревога 🚨",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": true,
+      "score": 0.78,
+      "category": "tech",
+      "summary": "Пост предупреждает о якобы критической уязвимости Claude Code 2.1.313 и предлагает срочные меры защиты, но не приводит подтверждений.",
+      "keywords": [
+        "Claude Code",
+        "уязвимость",
+        "кибербезопасность",
+        "утечка данных"
+      ]
+    }
+  }
+]

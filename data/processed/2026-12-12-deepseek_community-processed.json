@@ -1,0 +1,23 @@
+[
+  {
+    "id": 24099,
+    "channel_id": "deepseek_community",
+    "date": "2026-12-12T00:07:34+00:00",
+    "text": "Rubia Stockler, чтобы получить доступ к чату, ответьте на вопрос с картинки.",
+    "views": null,
+    "forwards": null,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Сообщение предлагает ответить на вопрос с картинки для получения доступа к чату.",
+      "keywords": [
+        "доступ",
+        "чат",
+        "вопрос",
+        "картинка"
+      ]
+    }
+  }
+]

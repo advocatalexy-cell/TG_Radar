@@ -1,0 +1,90 @@
+[
+  {
+    "id": 922,
+    "channel_id": "aisupernewsfromandrew",
+    "date": "2026-12-12T20:39:22+00:00",
+    "text": "AI上網查資料竟先猜答案！11款模型實測：思考越久越容易出現搜尋偏誤 - AI頻道 - 自由時報電子報\nhttps://ai.ltn.com.tw/article/breakingnews/5670398",
+    "views": 64,
+    "forwards": 1,
+    "has_media": true,
+    "classification": {
+      "signal": true,
+      "score": 0.87,
+      "category": "ai",
+      "summary": "11款AI模型實測顯示，模型在網路搜尋前可能先猜答案，且思考時間越長越容易產生搜尋偏誤。",
+      "keywords": [
+        "AI模型",
+        "搜尋偏誤",
+        "網路搜尋",
+        "模型測試",
+        "推理"
+      ]
+    }
+  },
+  {
+    "id": 921,
+    "channel_id": "aisupernewsfromandrew",
+    "date": "2026-12-12T15:36:10+00:00",
+    "text": "Claude оставил инженеров без работы — всего за 4,5 часа ИИ выполнил работу целого проектного бюро.\n\nШесть ИИ-агентов спроектировали все инженерные системы восьмиэтажного офисного здания: от отопления и вентиляции до водоснабжения, электрики и пожарной защиты.\n\nСкоро на заводах не останется мест.\n\nКрасиво, черт его дери",
+    "views": 234,
+    "forwards": 6,
+    "has_media": true,
+    "classification": {
+      "signal": true,
+      "score": 0.83,
+      "category": "tech",
+      "summary": "Шесть ИИ-агентов за 4,5 часа спроектировали инженерные системы восьмиэтажного офисного здания, что может ускорить автоматизацию проектирования.",
+      "keywords": [
+        "Claude",
+        "ИИ-агенты",
+        "инженерное проектирование",
+        "автоматизация",
+        "проектное бюро"
+      ]
+    }
+  },
+  {
+    "id": 920,
+    "channel_id": "aisupernewsfromandrew",
+    "date": "2026-12-12T08:06:48+00:00",
+    "text": "Как я объединил память Google AntiGravity, OpenAI Codex и Claude в одну локальную базу на диске / Хабр https://share.google/SoadUSIigvvhSPkMc",
+    "views": 225,
+    "forwards": 17,
+    "has_media": true,
+    "classification": {
+      "signal": true,
+      "score": 0.76,
+      "category": "tech",
+      "summary": "Автор описывает способ объединить память Google AntiGravity, OpenAI Codex и Claude в единую локальную базу данных.",
+      "keywords": [
+        "Google AntiGravity",
+        "OpenAI Codex",
+        "Claude",
+        "локальная база",
+        "память ИИ"
+      ]
+    }
+  },
+  {
+    "id": 919,
+    "channel_id": "aisupernewsfromandrew",
+    "date": "2026-12-12T06:03:29+00:00",
+    "text": "**Убираем весь нейрослоп из проектов —** вышла опенсорсная тулза Unslop Anything, которая находит типичные следы ИИ в сайтах и приложениях и помогает исправить дизайн\n\n— Проверяет проект по **33 правилам**.\n— Находит кислотные градиенты, шаблонные карточки и неудобную навигацию.\n— Предлагает улучшения и автоматически исправляет проблемы.\n— Работает с Claude Code, Codex, Cursor, Gemini CLI и другими ИИ-инструментами.\n\nБольше никакого нейрослопа в интерфейсах.\n\nЗабираем — [тут.](https://github.com/erkamyaman/unslop-anything)",
+    "views": 64,
+    "forwards": 6,
+    "has_media": true,
+    "classification": {
+      "signal": true,
+      "score": 0.76,
+      "category": "tech",
+      "summary": "Вышла опенсорсная Unslop Anything — инструмент для анализа и автоматического исправления типичных проблем дизайна в сайтах и приложениях.",
+      "keywords": [
+        "Unslop Anything",
+        "опенсорс",
+        "дизайн интерфейсов",
+        "ИИ-инструменты",
+        "автоматическое исправление"
+      ]
+    }
+  }
+]
