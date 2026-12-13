@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1202,
+    "channel_id": "nikolay_khl",
+    "date": "2026-12-13T07:34:22+00:00",
+    "text": "[Николай Хлебинский](https://t.me/nikolay_khl) | [Я в МАКС](https://max.ru/channel_nikolaykhl)",
+    "views": 2459,
+    "forwards": 25,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост содержит только ссылки на личные каналы автора.",
+      "keywords": [
+        "ссылки",
+        "канал",
+        "автор"
+      ]
+    }
+  }
+]

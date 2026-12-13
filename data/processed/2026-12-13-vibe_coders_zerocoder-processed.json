@@ -1,0 +1,104 @@
+[
+  {
+    "id": 4473,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-13T13:40:41+00:00",
+    "text": "Тест",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Тестовое сообщение без новостной информации.",
+      "keywords": [
+        "тест",
+        "сообщение",
+        "шум"
+      ]
+    }
+  },
+  {
+    "id": 4472,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-13T13:40:18+00:00",
+    "text": "Сделал порт qWDTT на Rustе для 4-го андройда через Claude Haiku 5.5",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": true,
+      "score": 0.68,
+      "category": "tech",
+      "summary": "Создан порт qWDTT на Rust для Android 4 с помощью Claude Haiku 5.5.",
+      "keywords": [
+        "qWDTT",
+        "Rust",
+        "Android 4",
+        "портирование",
+        "Claude Haiku 5.5"
+      ]
+    }
+  },
+  {
+    "id": 4471,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-13T12:50:55+00:00",
+    "text": "Скажите а тут ссылку можно прикрепить, что бы вам лично пощупать мой проект?",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Автор спрашивает, можно ли прикрепить ссылку на свой проект.",
+      "keywords": [
+        "ссылка",
+        "проект",
+        "вопрос"
+      ]
+    }
+  },
+  {
+    "id": 4468,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-13T11:30:36+00:00",
+    "text": "Хотел бы тоже поделится моим проектом, чуть ниже скину описание его, а кому будет интересно получить его копию, то со мной всегда можно договорится)",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.08,
+      "category": "other",
+      "summary": "Автор анонсирует, что поделится описанием своего проекта и предлагает договориться о копии.",
+      "keywords": [
+        "проект",
+        "анонс",
+        "копия"
+      ]
+    }
+  },
+  {
+    "id": 4467,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-13T11:23:10+00:00",
+    "text": "Всем привет!",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост содержит только приветствие и не сообщает значимой информации.",
+      "keywords": [
+        "приветствие",
+        "нет новостей",
+        "шум"
+      ]
+    }
+  }
+]

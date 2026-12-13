@@ -1,0 +1,23 @@
+[
+  {
+    "id": 24117,
+    "channel_id": "deepseek_community",
+    "date": "2026-12-13T13:56:58+00:00",
+    "text": "Кому нужны дешевые подписки гпт и гемини заходите сюда\n\nhttps://t.me/NexusMarketApp?start=ref_8718156243",
+    "views": null,
+    "forwards": null,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "ai",
+      "summary": "Реклама дешёвых подписок на GPT и Gemini.",
+      "keywords": [
+        "GPT",
+        "Gemini",
+        "подписки",
+        "реклама"
+      ]
+    }
+  }
+]
