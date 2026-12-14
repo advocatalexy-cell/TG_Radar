@@ -1,0 +1,43 @@
+[
+  {
+    "id": 1675,
+    "channel_id": "allthingslegal",
+    "date": "2026-12-14T19:23:19+00:00",
+    "text": "OpenRouter анализировал, как весь мир использовал ИИ в этом году. Встречайте «[State of AI, 2026](https://openrouter.ai/state-of-ai/2026)».  \n\n#reference",
+    "views": 114,
+    "forwards": 2,
+    "has_media": true,
+    "classification": {
+      "signal": true,
+      "score": 0.72,
+      "category": "ai",
+      "summary": "OpenRouter опубликовал обзор использования ИИ в мире за 2026 год.",
+      "keywords": [
+        "OpenRouter",
+        "ИИ",
+        "State of AI",
+        "использование ИИ"
+      ]
+    }
+  },
+  {
+    "id": 1674,
+    "channel_id": "allthingslegal",
+    "date": "2026-12-14T05:20:29+00:00",
+    "text": "Начал смотреть сериал «The Altruists». Это третий сериал про горе-фаундеров, которые не так давно возглавляли список Forbes «30 до 30» (после сериалов про Theranos и WeWork, очень рекомендую).",
+    "views": 271,
+    "forwards": 7,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.18,
+      "category": "other",
+      "summary": "Автор рекомендует сериал «The Altruists» о бывших молодых фаундерах.",
+      "keywords": [
+        "The Altruists",
+        "сериал",
+        "фаундеры"
+      ]
+    }
+  }
+]
