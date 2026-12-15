@@ -1,0 +1,45 @@
+[
+  {
+    "id": 104,
+    "channel_id": "seeallochnaya_kazhdi_den",
+    "date": "2026-12-15T10:37:11+00:00",
+    "text": "О кстати, в бенчмарки Cursor добавили модели OpenAI\n\n(astra top-1)",
+    "views": 2688,
+    "forwards": 18,
+    "has_media": true,
+    "classification": {
+      "signal": true,
+      "score": 0.72,
+      "category": "ai",
+      "summary": "В бенчмарки Cursor добавили модели OpenAI, одна из них заняла первое место.",
+      "keywords": [
+        "Cursor",
+        "OpenAI",
+        "бенчмарк",
+        "модели",
+        "Astra"
+      ]
+    }
+  },
+  {
+    "id": 103,
+    "channel_id": "seeallochnaya_kazhdi_den",
+    "date": "2026-12-14T21:37:45+00:00",
+    "text": "FrontierMath Erdős: 68 Erdős problems that are still open.",
+    "views": 3195,
+    "forwards": 22,
+    "has_media": true,
+    "classification": {
+      "signal": true,
+      "score": 0.75,
+      "category": "tech",
+      "summary": "Опубликован список из 68 нерешённых математических задач Эрдёша.",
+      "keywords": [
+        "FrontierMath",
+        "Эрдёш",
+        "математика",
+        "нерешённые задачи"
+      ]
+    }
+  }
+]

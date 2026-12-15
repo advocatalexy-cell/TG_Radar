@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1677,
+    "channel_id": "allthingslegal",
+    "date": "2026-12-15T17:53:13+00:00",
+    "text": "И еще небольшое исследование «The State of MSOs & Legal-Tech Adoption» о том, как MSO приобретают LegalTech-решения.\n\n#reference",
+    "views": 122,
+    "forwards": 0,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.1,
+      "category": "other",
+      "summary": "Упоминается исследование о внедрении LegalTech в MSO, но его результаты или выводы не раскрыты.",
+      "keywords": [
+        "MSO",
+        "LegalTech",
+        "исследование"
+      ]
+    }
+  },
+  {
+    "id": 1676,
+    "channel_id": "allthingslegal",
+    "date": "2026-12-15T17:33:11+00:00",
+    "text": "Blickstein Group выпустил свой «2026 Law Department Operations Survey Report». Must read для legal ops менеджеров.\n\n#reference",
+    "views": 144,
+    "forwards": 1,
+    "has_media": true,
+    "classification": {
+      "signal": true,
+      "score": 0.55,
+      "category": "business",
+      "summary": "Blickstein Group опубликовал отчет с результатами исследования операционной деятельности юридических департаментов за 2026 год.",
+      "keywords": [
+        "Blickstein Group",
+        "legal ops",
+        "юридические департаменты",
+        "отчет",
+        "исследование"
+      ]
+    }
+  }
+]
