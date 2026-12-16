@@ -1,0 +1,24 @@
+[
+  {
+    "id": 2116,
+    "channel_id": "sudpraktik_ipit_demo",
+    "date": "2026-12-16T09:00:06+00:00",
+    "text": "Коллеги, напоминаем, что вы можете приобрести размещение рекламы в ТГ и МАКС-каналах проекта «Судебная практика» практика через биржу рекламы [Telega.in](https://telega.in/?r=fR5s3UJF).",
+    "views": 304,
+    "forwards": 0,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.02,
+      "category": "other",
+      "summary": "Рекламное сообщение о покупке размещений в Telegram- и MAX-каналах проекта.",
+      "keywords": [
+        "реклама",
+        "размещение",
+        "Telegram",
+        "MAX",
+        "Telega.in"
+      ]
+    }
+  }
+]

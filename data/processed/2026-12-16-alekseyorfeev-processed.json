@@ -1,0 +1,22 @@
+[
+  {
+    "id": 709,
+    "channel_id": "alekseyorfeev",
+    "date": "2026-12-16T08:12:12+00:00",
+    "text": "📹 **GPT 6.3 ASTRA** -** ЭТО РАЗРЫВ ШАБЛОНА!**\n\nВидео уже здесь: https://www.youtube.com/watch?v=6rPtgTH80u4",
+    "views": 1825,
+    "forwards": 36,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.08,
+      "category": "ai",
+      "summary": "Пост рекламирует видео о GPT 6.3 ASTRA, не сообщая содержательных подробностей.",
+      "keywords": [
+        "GPT 6.3 ASTRA",
+        "видео",
+        "ИИ"
+      ]
+    }
+  }
+]
