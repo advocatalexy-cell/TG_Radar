@@ -1,6 +1,6 @@
 {
   "version": "1.1",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "channels": [
     {
       "id": "allthingslegal",
@@ -1653,6 +1653,20 @@
       "signal_ratio": null,
       "source_folder": "Ai",
       "notes": "Импортирован из папки «Ai» (sync) [пропал из папки «Ai», деактивирован 2026-12-05] [пропал из папки «Ai», деактивирован 2026-12-10]"
+    },
+    {
+      "id": "legaltechradar",
+      "name": "ЛигалТех Радар | AI Скрепка",
+      "url": "https://t.me/LegalTechRadar",
+      "type": "telegram",
+      "priority": "medium",
+      "tags": [
+        "lawyer"
+      ],
+      "active": true,
+      "signal_ratio": null,
+      "source_folder": "Lawyer",
+      "notes": "Импортирован из папки «Lawyer» (sync)"
     }
   ],
   "schema": {
