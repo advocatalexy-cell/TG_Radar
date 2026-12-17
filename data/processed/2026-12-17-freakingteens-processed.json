@@ -1,0 +1,42 @@
+[
+  {
+    "id": 3095,
+    "channel_id": "freakingteens",
+    "date": "2026-12-17T14:06:23+00:00",
+    "text": "Друзья, накидайте интересных вопросов для эфира, хочется быть полезным!",
+    "views": 1391,
+    "forwards": 2,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.02,
+      "category": "other",
+      "summary": "Автор просит подписчиков предложить вопросы для эфира.",
+      "keywords": [
+        "эфир",
+        "вопросы",
+        "подписчики"
+      ]
+    }
+  },
+  {
+    "id": 3094,
+    "channel_id": "freakingteens",
+    "date": "2026-12-17T13:00:01+00:00",
+    "text": "Вечер - чудесное время для неспешных бесед. Давайте пообщаемся, вы задаете вопросы, а я на них отвечаю! И все это на волнах радио Маяк.\n\nЗадать свои вопросы вы можете прям под этим постом\n\nили [в специальной форме](https://docs.google.com/forms/d/e/1FAIpQLSeeo3NBcAtqDC6NIfMXUqqNaQaEAKn838eeeRpmyrIngQ2nrA/viewform?pli=1),\n\nили  позвонив по телефону 495-728-71-71  \n                        \nВсех жду в 17:00 в эфире.\n      \nВот тут можно послушать [все предыдущие выпуски](https://smotrim.ru/brand/73653).",
+    "views": 1677,
+    "forwards": 2,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Анонс вечернего эфира на радио «Маяк» с приглашением задать вопросы.",
+      "keywords": [
+        "радио",
+        "эфир",
+        "анонс"
+      ]
+    }
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "id": 3388,
+    "channel_id": "lawsanctions",
+    "date": "2026-12-17T11:04:46+00:00",
+    "text": "⚡️ **22-й пакет 🇪🇺 ЕС // Нормативные правовые акты**\n\n17 декабря в Официальном журнале ЕС опубликованы:\n\n✅ [Решение](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202602827) 2026/2827 и [Регламент](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602828&utm) 2026/2828 по блокирующим санкциям\n\n✅ [Решение](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202602848) 2026/2848 и [Регламент](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602846) 2026/2846 по секторальным санкциям\n\n#ограничительныемеры",
+    "views": 2296,
+    "forwards": 137,
+    "has_media": true,
+    "classification": {
+      "signal": true,
+      "score": 0.84,
+      "category": "politics",
+      "summary": "В Официальном журнале ЕС опубликованы акты 22-го пакета блокирующих и секторальных санкций.",
+      "keywords": [
+        "ЕС",
+        "санкции",
+        "22-й пакет",
+        "регламент",
+        "ограничительные меры"
+      ]
+    }
+  }
+]
