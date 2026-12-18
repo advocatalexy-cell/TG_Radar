@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1730,
+    "channel_id": "gooddocsdesign",
+    "date": "2026-12-18T14:56:56+00:00",
+    "text": "Забыл..., может кому пригодится шаблон файла. Выкладываю в формате Power Point.",
+    "views": 237,
+    "forwards": 1,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.08,
+      "category": "other",
+      "summary": "Автор выкладывает шаблон файла в формате PowerPoint.",
+      "keywords": [
+        "шаблон",
+        "PowerPoint",
+        "файл"
+      ]
+    }
+  }
+]

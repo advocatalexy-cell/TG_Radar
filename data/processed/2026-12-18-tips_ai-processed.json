@@ -1,0 +1,24 @@
+[
+  {
+    "id": 5073,
+    "channel_id": "tips_ai",
+    "date": "2026-12-18T16:43:11+00:00",
+    "text": "У Google [вышла](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) новая модель Gemeni Helium, она теперь будет вместо Hydrogen\n\n(это не фронтир, тот же класс что у терры или соннета)\n\nЧто нового по сравнению с Hydrogen:\n> тратит на 40% меньше токенов на ответ\n> дешевле и быстрее на задачах с кодом\n> вернули уровень рассуждения minimal, в котором модель почти не рассуждает и отвечает быстрее всего (типо instant)\n\nЦена такая же: $1,50 за вход, $7,50 за выход\n\nЕсли что из названия специально убрали 4 в рамках перехода на упрощённые имена моделей\n\nУже выкатывают в Gemeni и Agy для платных подписчиков, проверяйте\n\n@tips_ai #news",
+    "views": 2368,
+    "forwards": 39,
+    "has_media": true,
+    "classification": {
+      "signal": true,
+      "score": 0.88,
+      "category": "ai",
+      "summary": "Google представила Gemini Helium — более быструю и экономичную модель, которая заменит Hydrogen и уже разворачивается для платных подписчиков.",
+      "keywords": [
+        "Google",
+        "Gemini Helium",
+        "модель ИИ",
+        "токены",
+        "цены"
+      ]
+    }
+  }
+]

@@ -1,0 +1,43 @@
+[
+  {
+    "id": 6928,
+    "channel_id": "ofd24",
+    "date": "2026-12-18T13:38:41+00:00",
+    "text": "Всем хорошей пятницы!\n\n#1c #mem \n[OFD24 в ](https://max.ru/ofd24)📲[MAX](https://max.ru/ofd24)",
+    "views": 1215,
+    "forwards": 43,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Поздравление с пятницей без содержательной информации.",
+      "keywords": [
+        "пятница",
+        "поздравление",
+        "шум"
+      ]
+    }
+  },
+  {
+    "id": 6927,
+    "channel_id": "ofd24",
+    "date": "2026-12-18T11:42:21+00:00",
+    "text": "⚡️ЦБ сохраняет ключевую ставку на уровне 14%\n\n#ключеваяставка #цб \n[OFD24 в ](https://max.ru/ofd24)📲[MAX](https://max.ru/ofd24)",
+    "views": 1378,
+    "forwards": 4,
+    "has_media": false,
+    "classification": {
+      "signal": true,
+      "score": 0.88,
+      "category": "finance",
+      "summary": "ЦБ сохранил ключевую ставку на уровне 14%.",
+      "keywords": [
+        "ЦБ",
+        "ключевая ставка",
+        "14%",
+        "денежно-кредитная политика"
+      ]
+    }
+  }
+]

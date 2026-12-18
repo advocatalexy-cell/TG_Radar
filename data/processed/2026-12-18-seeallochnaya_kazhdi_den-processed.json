@@ -1,0 +1,42 @@
+[
+  {
+    "id": 109,
+    "channel_id": "seeallochnaya_kazhdi_den",
+    "date": "2026-12-18T15:29:32+00:00",
+    "text": "https://github.com/anthropics/rattle",
+    "views": 2365,
+    "forwards": 104,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.12,
+      "category": "tech",
+      "summary": "В сообщении дана ссылка на репозиторий GitHub без пояснений о его содержании или значимости.",
+      "keywords": [
+        "GitHub",
+        "репозиторий",
+        "Anthropic"
+      ]
+    }
+  },
+  {
+    "id": 108,
+    "channel_id": "seeallochnaya_kazhdi_den",
+    "date": "2026-12-18T13:45:37+00:00",
+    "text": "🌚\n\nhttps://papers.ssrn.com/sol3/papers.cfm?abstract_id=7829959",
+    "views": 2625,
+    "forwards": 78,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Пост содержит только ссылку на научную работу без пояснений или содержательного комментария.",
+      "keywords": [
+        "ссылка",
+        "научная работа",
+        "SSRN"
+      ]
+    }
+  }
+]
