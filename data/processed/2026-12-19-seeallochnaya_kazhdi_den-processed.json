@@ -1,0 +1,24 @@
+[
+  {
+    "id": 110,
+    "channel_id": "seeallochnaya_kazhdi_den",
+    "date": "2026-12-19T02:16:27+00:00",
+    "text": "What’s new in Vending-Bench 3?\n> Expansion to more machines\n> Multi-agent collaboration\n> Better demand model\n> Real-world messiness: taxes, insurance, human employees, etc.\n> Scripting/hooks to let agents automate their own work\n\nhttps://andonlabs.com/evals/vending-bench-3",
+    "views": 2547,
+    "forwards": 32,
+    "has_media": true,
+    "classification": {
+      "signal": true,
+      "score": 0.76,
+      "category": "ai",
+      "summary": "В Vending-Bench 3 добавлены несколько торговых автоматов, совместная работа агентов, улучшенная модель спроса, реалистичные бизнес-условия и инструменты автоматизации.",
+      "keywords": [
+        "Vending-Bench 3",
+        "ИИ-агенты",
+        "мультиагентность",
+        "модель спроса",
+        "автоматизация"
+      ]
+    }
+  }
+]

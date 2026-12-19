@@ -1,0 +1,24 @@
+[
+  {
+    "id": 5075,
+    "channel_id": "tips_ai",
+    "date": "2026-12-19T07:57:24+00:00",
+    "text": "В честь новогодних праздников Skydive выкатили на подписчиков Plus и Business Standard, до 2 января\n\nДля него сделали отдельную бесплатную квоту с лимитом 1 час в неделю\n\n+ добавили поддержку Windows\n\nОбновите аппку ChatGPT, там появится кнопка скачать Skydive\n\n@tips_ai",
+    "views": 2747,
+    "forwards": 51,
+    "has_media": true,
+    "classification": {
+      "signal": true,
+      "score": 0.72,
+      "category": "tech",
+      "summary": "Skydive временно стал доступен подписчикам ChatGPT Plus и Business Standard с бесплатной квотой до часа в неделю и поддержкой Windows.",
+      "keywords": [
+        "Skydive",
+        "ChatGPT",
+        "Plus",
+        "Windows",
+        "бесплатная квота"
+      ]
+    }
+  }
+]
