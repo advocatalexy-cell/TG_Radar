@@ -1,0 +1,22 @@
+[
+  {
+    "id": 4626,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-20T17:31:07+00:00",
+    "text": "Ищу помощника, которые разбирается в вайбкодинге, писать в ЛС",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.02,
+      "category": "other",
+      "summary": "Автор ищет помощника, разбирающегося в вайбкодинге.",
+      "keywords": [
+        "поиск помощника",
+        "вайбкодинг",
+        "личные сообщения"
+      ]
+    }
+  }
+]

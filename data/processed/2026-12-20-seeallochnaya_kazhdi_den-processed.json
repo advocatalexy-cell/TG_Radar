@@ -1,0 +1,44 @@
+[
+  {
+    "id": 112,
+    "channel_id": "seeallochnaya_kazhdi_den",
+    "date": "2026-12-20T20:37:28+00:00",
+    "text": "https://x.com/i/broadcasts/2MELkbklKBlopK\n\nпуск + ловля бустера через полчаса, 50/50 по погоде",
+    "views": 830,
+    "forwards": 4,
+    "has_media": true,
+    "classification": {
+      "signal": true,
+      "score": 0.74,
+      "category": "tech",
+      "summary": "Запланированы запуск ракеты и попытка поймать её ускоритель примерно через полчаса, однако успех зависит от погоды.",
+      "keywords": [
+        "запуск ракеты",
+        "ловля бустера",
+        "ускоритель",
+        "погода",
+        "космос"
+      ]
+    }
+  },
+  {
+    "id": 111,
+    "channel_id": "seeallochnaya_kazhdi_den",
+    "date": "2026-12-20T11:46:01+00:00",
+    "text": "😭",
+    "views": 2563,
+    "forwards": 29,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост содержит только эмодзи и не сообщает значимой информации.",
+      "keywords": [
+        "эмодзи",
+        "нет информации",
+        "шум"
+      ]
+    }
+  }
+]

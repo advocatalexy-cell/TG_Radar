@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1206,
+    "channel_id": "nikolay_khl",
+    "date": "2026-12-20T08:29:50+00:00",
+    "text": "Социологический опрос!\n\n[Николай Хлебинский](https://t.me/nikolay_khl) | [Я в МАКС](https://max.ru/channel_nikolaykhl)",
+    "views": 2475,
+    "forwards": 86,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост содержит только анонс социологического опроса без его темы или результатов.",
+      "keywords": [
+        "опрос",
+        "социология",
+        "анонс"
+      ]
+    }
+  }
+]
