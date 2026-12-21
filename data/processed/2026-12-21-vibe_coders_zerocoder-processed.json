@@ -1,0 +1,206 @@
+[
+  {
+    "id": 4651,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-21T18:14:32+00:00",
+    "text": "🔄 Thе сhаt “Vibe Coders Чат & Сообщеcтво” is moving\n\nСlick the “Launch” button below tо сontinue the conversation. 👇",
+    "views": null,
+    "forwards": null,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Сообщение предлагает перейти в другой чат и не содержит новостей или аналитики.",
+      "keywords": [
+        "чат",
+        "переход",
+        "сообщество"
+      ]
+    }
+  },
+  {
+    "id": 4650,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-21T17:43:28+00:00",
+    "text": "Ищем вайбкодеров, писать в ЛС",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.08,
+      "category": "other",
+      "summary": "Короткое объявление о поиске вайбкодеров без дополнительной информации.",
+      "keywords": [
+        "вайбкодеры",
+        "поиск",
+        "объявление"
+      ]
+    }
+  },
+  {
+    "id": 4647,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-21T16:47:38+00:00",
+    "text": "#обомне\nВсем привет! Я Тим (@TheTimgeneral1845), интересуюсь вайб-кодингом и нейросетями. Запустил небольшой проект «Навайбкоди» — бесплатную биржу вайб-заявок: одни приносят задачи (сайт, бот, скрипт), другие — люди с подписками Claude/Cursor/ChatGPT — делают их за кейс и опыт. Пока собираю первых участников, буду рад знакомству и обратной связи 🙌",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.16,
+      "category": "other",
+      "summary": "Автор представляет бесплатную биржу вайб-кодинга и приглашает первых участников, собирая обратную связь.",
+      "keywords": [
+        "вайб-кодинг",
+        "нейросети",
+        "биржа задач",
+        "проект",
+        "набор участников"
+      ]
+    }
+  },
+  {
+    "id": 4638,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-21T06:40:54+00:00",
+    "text": "Когда будет тут нормальный чат...",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Автор выражает недовольство отсутствием нормального чата.",
+      "keywords": [
+        "чат",
+        "недовольство",
+        "вопрос"
+      ]
+    }
+  },
+  {
+    "id": 4635,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-21T03:07:15+00:00",
+    "text": "Я подключал чтобы он чисто профиль мониторил и статистику «Авито бизнесс»",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.08,
+      "category": "business",
+      "summary": "Автор уточняет, что подключал сервис только для мониторинга профиля и статистики «Авито Бизнес».",
+      "keywords": [
+        "Авито Бизнес",
+        "профиль",
+        "мониторинг",
+        "статистика"
+      ]
+    }
+  },
+  {
+    "id": 4634,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-21T01:52:12+00:00",
+    "text": "Я читал что у них апишка где только отвечаешь клиентам",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.12,
+      "category": "tech",
+      "summary": "Упоминается API, предназначенный только для ответов клиентам, без подробностей или новостной информации.",
+      "keywords": [
+        "API",
+        "клиенты",
+        "ответы"
+      ]
+    }
+  },
+  {
+    "id": 4633,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-21T01:52:05+00:00",
+    "text": "Буквально будет стоить копейки в месяц",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.08,
+      "category": "other",
+      "summary": "Утверждается, что стоимость чего-то будет очень низкой, но контекст отсутствует.",
+      "keywords": [
+        "цена",
+        "стоимость",
+        "дешево"
+      ]
+    }
+  },
+  {
+    "id": 4632,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-21T01:51:50+00:00",
+    "text": "А так можно конечно",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост не содержит значимой информации или конкретного сообщения.",
+      "keywords": [
+        "нет данных",
+        "неинформативно",
+        "шум"
+      ]
+    }
+  },
+  {
+    "id": 4631,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-21T01:51:43+00:00",
+    "text": "Дешевле дипсик подключить",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.1,
+      "category": "ai",
+      "summary": "Короткий вопрос о стоимости подключения к DeepSeek без дополнительной информации.",
+      "keywords": [
+        "DeepSeek",
+        "стоимость",
+        "подключение"
+      ]
+    }
+  },
+  {
+    "id": 4630,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-21T01:48:45+00:00",
+    "text": "Всем привет, подскажите пожалуйста можно ли агента Клод или гпт подключить по апишке к Авито / циан , и чтоб он писал по нужным объявлениям?",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.12,
+      "category": "other",
+      "summary": "Автор спрашивает, можно ли подключить Claude или GPT к Авито и Циан для переписки по объявлениям.",
+      "keywords": [
+        "Claude",
+        "GPT",
+        "Авито",
+        "Циан"
+      ]
+    }
+  }
+]

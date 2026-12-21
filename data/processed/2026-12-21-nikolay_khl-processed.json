@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1207,
+    "channel_id": "nikolay_khl",
+    "date": "2026-12-21T20:08:09+00:00",
+    "text": "Антропик анонсировал выход Claude Opus 5.6!\n\nБенчмарки (уже привычно) рвут всех подряд. Уже успели потестировать?\n\n[Николай Хлебинский](https://t.me/nikolay_khl) | [Я в МАКС](https://max.ru/channel_nikolaykhl)",
+    "views": 1257,
+    "forwards": 19,
+    "has_media": true,
+    "classification": {
+      "signal": true,
+      "score": 0.88,
+      "category": "ai",
+      "summary": "Anthropic анонсировала Claude Opus 5.6 и заявляет о высоких результатах модели в бенчмарках.",
+      "keywords": [
+        "Anthropic",
+        "Claude Opus 5.6",
+        "анонс",
+        "бенчмарки"
+      ]
+    }
+  }
+]
