@@ -1,0 +1,162 @@
+[
+  {
+    "id": 4681,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-22T20:47:55+00:00",
+    "text": "И тишина...",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "В посте нет содержательной информации.",
+      "keywords": [
+        "тишина",
+        "нет новостей",
+        "пустой пост"
+      ]
+    }
+  },
+  {
+    "id": 4680,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-22T20:14:42+00:00",
+    "text": "налетайте",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост содержит только призыв «налетайте» без контекста или новостной информации.",
+      "keywords": [
+        "призыв",
+        "без контекста",
+        "шум"
+      ]
+    }
+  },
+  {
+    "id": 4679,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-22T20:14:34+00:00",
+    "text": "отдам подписку чат джпт за 6 долларов",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.02,
+      "category": "other",
+      "summary": "Предлагается подписка ChatGPT за 6 долларов.",
+      "keywords": [
+        "ChatGPT",
+        "подписка",
+        "предложение"
+      ]
+    }
+  },
+  {
+    "id": 4678,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-22T20:13:21+00:00",
+    "text": "в итоге ответил один енот",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.03,
+      "category": "other",
+      "summary": "В сообщении говорится, что ответил только один енот.",
+      "keywords": [
+        "енот",
+        "ответ",
+        "один"
+      ]
+    }
+  },
+  {
+    "id": 4667,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-22T11:24:14+00:00",
+    "text": "Так а че не спросить чтобы потом обращатьсч к кому то за помощью",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.08,
+      "category": "other",
+      "summary": "Неформальный вопрос о том, почему не попросить кого-то о помощи.",
+      "keywords": [
+        "вопрос",
+        "помощь",
+        "общение"
+      ]
+    }
+  },
+  {
+    "id": 4666,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-22T11:23:33+00:00",
+    "text": "Что ты ожидаешь услышать задавая такие вопросы ?\nЧто тебе человек 20 напишут?",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.02,
+      "category": "other",
+      "summary": "Автор задаёт риторические вопросы о том, каких ответов ожидают от таких вопросов.",
+      "keywords": [
+        "риторический вопрос",
+        "ожидания",
+        "ответы"
+      ]
+    }
+  },
+  {
+    "id": 4665,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-22T11:22:42+00:00",
+    "text": "Тут есть хорошие вайбкодеры",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Короткий вопрос о наличии хороших вайбкодеров без дополнительной информации.",
+      "keywords": [
+        "вайбкодеры",
+        "вопрос"
+      ]
+    }
+  },
+  {
+    "id": 4657,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-21T23:28:29+00:00",
+    "text": "Ребят ищу человека который сможет изменить изображение (с доходами из одного такси приложения) так чтобы было не отличить что я сделал скриншот мета данные были нормальные и так далее кто возьмется ? Заказ срочный",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": true,
+      "score": 0.78,
+      "category": "other",
+      "summary": "Автор срочно ищет исполнителя для подделки скриншота доходов из приложения такси и маскировки следов редактирования.",
+      "keywords": [
+        "подделка",
+        "скриншот",
+        "доходы",
+        "метаданные"
+      ]
+    }
+  }
+]

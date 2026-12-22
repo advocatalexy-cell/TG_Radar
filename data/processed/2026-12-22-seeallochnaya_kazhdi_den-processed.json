@@ -1,0 +1,42 @@
+[
+  {
+    "id": 118,
+    "channel_id": "seeallochnaya_kazhdi_den",
+    "date": "2026-12-22T20:54:29+00:00",
+    "text": "👀💀",
+    "views": 672,
+    "forwards": 10,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост содержит только эмодзи и не передаёт содержательной информации.",
+      "keywords": [
+        "эмодзи",
+        "без содержания",
+        "шум"
+      ]
+    }
+  },
+  {
+    "id": 116,
+    "channel_id": "seeallochnaya_kazhdi_den",
+    "date": "2026-12-22T16:42:07+00:00",
+    "text": "https://fixupx.com/ValsAI/status/2135409106349355183?s=35",
+    "views": 2356,
+    "forwards": 55,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "По ссылке нельзя определить содержание поста.",
+      "keywords": [
+        "ссылка",
+        "нет текста",
+        "неизвестно"
+      ]
+    }
+  }
+]
