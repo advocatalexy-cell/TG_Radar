@@ -1,0 +1,265 @@
+[
+  {
+    "id": 4726,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-23T19:56:13+00:00",
+    "text": "Нее",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост не содержит содержательной информации.",
+      "keywords": [
+        "шум",
+        "нет данных",
+        "неинформативно"
+      ]
+    }
+  },
+  {
+    "id": 4725,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-23T19:56:06+00:00",
+    "text": "О извеняюсь думал вы бот",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.02,
+      "category": "other",
+      "summary": "Автор извиняется за то, что принял собеседника за бота.",
+      "keywords": [
+        "извинение",
+        "бот",
+        "ошибка"
+      ]
+    }
+  },
+  {
+    "id": 4724,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-23T19:55:49+00:00",
+    "text": "Ваше дело, я никого не заставляю",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.02,
+      "category": "other",
+      "summary": "Автор подчёркивает, что не принуждает других к чему-либо.",
+      "keywords": [
+        "мнение",
+        "выбор",
+        "свобода"
+      ]
+    }
+  },
+  {
+    "id": 4723,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-23T19:55:26+00:00",
+    "text": "Нуу согласился бы но это 100% реклама",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Автор считает предложение рекламой и не выражает согласия.",
+      "keywords": [
+        "реклама",
+        "мнение",
+        "отказ"
+      ]
+    }
+  },
+  {
+    "id": 4718,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-23T18:27:27+00:00",
+    "text": "Привет",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Приветствие без новостного содержания.",
+      "keywords": [
+        "приветствие",
+        "нет данных",
+        "шум"
+      ]
+    }
+  },
+  {
+    "id": 4710,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-23T18:00:01+00:00",
+    "text": "Если кто-то искал/ищет выгодный и дешевый магазин звезд, советую @zvezy102. Очень выгодные цены и пополнение за 5 минут. Сам только у них беру, у них еще своя подписка есть которая дает доступ к закрытому чату где проходят розыгрыши, выкладываются промокоды и тд. Их бот с мини приложением @zakazzvezd12_bot",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.03,
+      "category": "other",
+      "summary": "Рекламная рекомендация магазина звёзд и его бота.",
+      "keywords": [
+        "реклама",
+        "магазин",
+        "звёзды",
+        "бот"
+      ]
+    }
+  },
+  {
+    "id": 4707,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-23T17:14:24+00:00",
+    "text": "все в порядке",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Содержательной новости или аналитики в сообщении нет.",
+      "keywords": [
+        "нет данных",
+        "без содержания",
+        "шум"
+      ]
+    }
+  },
+  {
+    "id": 4706,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-23T17:14:21+00:00",
+    "text": "так они косвенно вайбкодиногом занимаются",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.16,
+      "category": "tech",
+      "summary": "Автор считает, что они косвенно занимаются вайб-кодингом.",
+      "keywords": [
+        "вайб-кодинг",
+        "косвенная деятельность",
+        "технологии"
+      ]
+    }
+  },
+  {
+    "id": 4704,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-23T16:56:44+00:00",
+    "text": "Спроси",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост содержит просьбу задать вопрос, без новостного или аналитического содержания.",
+      "keywords": [
+        "вопрос",
+        "просьба",
+        "без содержания"
+      ]
+    }
+  },
+  {
+    "id": 4703,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-23T16:55:46+00:00",
+    "text": "Уууу интересно мене тут давали Мут иза того что бот посчитал что я рекламу кидаю тогда вопрос прочему их не кидает в Мут?",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Автор возмущается, что его заблокировали за предполагаемую рекламу, тогда как других пользователей не блокируют.",
+      "keywords": [
+        "мут",
+        "бот",
+        "реклама",
+        "несправедливость"
+      ]
+    }
+  },
+  {
+    "id": 4691,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-23T09:34:07+00:00",
+    "text": "Прокометировал астра",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост не содержит содержательной информации для анализа.",
+      "keywords": [
+        "неясный текст",
+        "нет контекста",
+        "шум"
+      ]
+    }
+  },
+  {
+    "id": 4690,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-23T09:33:53+00:00",
+    "text": "Благодаря ии",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост не содержит содержательной информации.",
+      "keywords": [
+        "ИИ",
+        "нет контекста",
+        "шум"
+      ]
+    }
+  },
+  {
+    "id": 4689,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-23T09:33:35+00:00",
+    "text": "Какой то глава по созданию гта 6 еоторый програмировал занимался хцйней сказал что сейчас гта 6 можно за 4 месяца создать",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": true,
+      "score": 0.62,
+      "category": "tech",
+      "summary": "По словам неуточнённого разработчика GTA 6, современными инструментами игру такого масштаба можно создать за четыре месяца.",
+      "keywords": [
+        "GTA 6",
+        "разработка игр",
+        "сроки разработки",
+        "заявление"
+      ]
+    }
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1902,
+    "channel_id": "advokatgrikevich",
+    "date": "2026-12-23T12:12:16+00:00",
+    "text": "О, смотрите, какие чудесные сообщения пишут 🤗",
+    "views": 293,
+    "forwards": 2,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.02,
+      "category": "other",
+      "summary": "Пост не содержит содержательной информации и лишь выражает эмоцию.",
+      "keywords": [
+        "эмоция",
+        "сообщения",
+        "реакция"
+      ]
+    }
+  }
+]

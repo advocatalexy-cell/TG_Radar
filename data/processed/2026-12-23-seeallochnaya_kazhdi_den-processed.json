@@ -1,0 +1,102 @@
+[
+  {
+    "id": 123,
+    "channel_id": "seeallochnaya_kazhdi_den",
+    "date": "2026-12-23T20:23:41+00:00",
+    "text": "https://x.com/saintcynosure/status/2135808913073463357?s=20",
+    "views": 1050,
+    "forwards": 16,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "В сообщении только ссылка на пост в X, поэтому определить его содержание невозможно.",
+      "keywords": [
+        "ссылка",
+        "X",
+        "нет текста"
+      ]
+    }
+  },
+  {
+    "id": 122,
+    "channel_id": "seeallochnaya_kazhdi_den",
+    "date": "2026-12-23T13:42:23+00:00",
+    "text": "😨",
+    "views": 2591,
+    "forwards": 33,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост содержит только эмодзи и не сообщает новостей или значимой информации.",
+      "keywords": [
+        "эмодзи",
+        "шум",
+        "нет информации"
+      ]
+    }
+  },
+  {
+    "id": 121,
+    "channel_id": "seeallochnaya_kazhdi_den",
+    "date": "2026-12-23T02:56:56+00:00",
+    "text": "😗",
+    "views": 3023,
+    "forwards": 48,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост не содержит значимой информации.",
+      "keywords": [
+        "эмодзи",
+        "нет содержания",
+        "шум"
+      ]
+    }
+  },
+  {
+    "id": 120,
+    "channel_id": "seeallochnaya_kazhdi_den",
+    "date": "2026-12-23T00:08:25+00:00",
+    "text": "https://x.com/hendrycks/status/2135527841467121957?s=35",
+    "views": 3042,
+    "forwards": 22,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "В сообщении есть только ссылка на публикацию в X без текста, поэтому оценить её содержание невозможно.",
+      "keywords": [
+        "ссылка",
+        "X",
+        "нет текста"
+      ]
+    }
+  },
+  {
+    "id": 119,
+    "channel_id": "seeallochnaya_kazhdi_den",
+    "date": "2026-12-22T22:34:34+00:00",
+    "text": "https://x.com/METR_Evals/status/2135502813807694075",
+    "views": 3107,
+    "forwards": 24,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Ссылка на пост недоступна без текста публикации, поэтому оценить её содержание невозможно.",
+      "keywords": [
+        "ссылка",
+        "нет текста",
+        "неизвестно"
+      ]
+    }
+  }
+]
