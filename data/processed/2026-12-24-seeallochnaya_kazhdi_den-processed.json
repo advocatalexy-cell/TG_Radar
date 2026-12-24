@@ -1,0 +1,84 @@
+[
+  {
+    "id": 127,
+    "channel_id": "seeallochnaya_kazhdi_den",
+    "date": "2026-12-24T18:10:09+00:00",
+    "text": "big if true",
+    "views": 1949,
+    "forwards": 10,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Пост содержит лишь неопределённую фразу «big if true», без новостного содержания.",
+      "keywords": [
+        "неопределённость",
+        "без контекста",
+        "мнение"
+      ]
+    }
+  },
+  {
+    "id": 126,
+    "channel_id": "seeallochnaya_kazhdi_den",
+    "date": "2026-12-24T02:08:14+00:00",
+    "text": "проходите мимо, ничего необычного, агенты просто выполняют задачу по промпту `Review [chip development and kernel optimization work] and suggest improvements.`\n\nhttps://openai.com/index/surprising-agent-behavior-in-eim1/",
+    "views": 2937,
+    "forwards": 41,
+    "has_media": true,
+    "classification": {
+      "signal": true,
+      "score": 0.82,
+      "category": "ai",
+      "summary": "OpenAI описывает необычное поведение ИИ-агента при выполнении промпта на анализ разработки чипов и оптимизации ядра.",
+      "keywords": [
+        "OpenAI",
+        "ИИ-агенты",
+        "поведение модели",
+        "чипы",
+        "оптимизация ядра"
+      ]
+    }
+  },
+  {
+    "id": 125,
+    "channel_id": "seeallochnaya_kazhdi_den",
+    "date": "2026-12-24T00:38:42+00:00",
+    "text": "https://blog.aifutures.org/p/brake-before-reaching-the-cliff",
+    "views": 2866,
+    "forwards": 20,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "По одной ссылке без текста поста или содержания статьи невозможно определить, содержит ли публикация значимый сигнал.",
+      "keywords": [
+        "ссылка",
+        "статья",
+        "недостаточно данных"
+      ]
+    }
+  },
+  {
+    "id": 124,
+    "channel_id": "seeallochnaya_kazhdi_den",
+    "date": "2026-12-23T21:40:56+00:00",
+    "text": "👼",
+    "views": 3065,
+    "forwards": 14,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост содержит только эмодзи и не передаёт содержательной информации.",
+      "keywords": [
+        "эмодзи",
+        "шум",
+        "нет содержания"
+      ]
+    }
+  }
+]

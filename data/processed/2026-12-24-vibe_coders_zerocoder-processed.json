@@ -1,0 +1,164 @@
+[
+  {
+    "id": 4766,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-24T16:50:15+00:00",
+    "text": "Будешь с двух акков ебашить",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Разговорная реплика без содержательной новости или аналитики.",
+      "keywords": [
+        "общение",
+        "реплика",
+        "без новости"
+      ]
+    }
+  },
+  {
+    "id": 4765,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-24T16:50:01+00:00",
+    "text": "У меня купи подписон на месяц за 6$",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Короткое неясное сообщение о покупке месячной подписки за 6 долларов.",
+      "keywords": [
+        "подписка",
+        "покупка",
+        "6 долларов"
+      ]
+    }
+  },
+  {
+    "id": 4764,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-24T16:18:20+00:00",
+    "text": "Привееееет",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Приветствие без новостного содержания.",
+      "keywords": [
+        "приветствие",
+        "общение",
+        "шум"
+      ]
+    }
+  },
+  {
+    "id": 4760,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-24T14:13:14+00:00",
+    "text": "дарова всем",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Приветствие без новостного содержания.",
+      "keywords": [
+        "приветствие",
+        "общение",
+        "нет новости"
+      ]
+    }
+  },
+  {
+    "id": 4746,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-24T10:20:10+00:00",
+    "text": "Если твоя задача съедает недельный лимит то в переводе на Опель ты потратишь на много намного больше денег поэтому API ключей есть смысл покупать если ты мало тратишь",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": true,
+      "score": 0.56,
+      "category": "tech",
+      "summary": "При редком использовании API-ключи могут быть выгоднее, чем платный тариф, если задача быстро расходует недельный лимит.",
+      "keywords": [
+        "API",
+        "лимит",
+        "расходы",
+        "тариф"
+      ]
+    }
+  },
+  {
+    "id": 4744,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-24T10:17:03+00:00",
+    "text": "Подскажите пожалуйста если задачи за короткое время съедают недельный лимит codex \nто варик ли покупать такие апи или это хуйня?",
+    "views": null,
+    "forwards": null,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.12,
+      "category": "other",
+      "summary": "Автор спрашивает, стоит ли покупать API при быстром исчерпании недельного лимита Codex.",
+      "keywords": [
+        "Codex",
+        "API",
+        "лимит",
+        "покупка"
+      ]
+    }
+  },
+  {
+    "id": 4743,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-24T10:00:23+00:00",
+    "text": "Тут все вайбкодери",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Короткое высказывание без новостной или аналитической информации.",
+      "keywords": [
+        "вайбкодеры",
+        "мнение",
+        "без контекста"
+      ]
+    }
+  },
+  {
+    "id": 4742,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-24T09:59:32+00:00",
+    "text": "Братан",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост не содержит новости или значимой информации.",
+      "keywords": [
+        "приветствие",
+        "разговорное",
+        "шум"
+      ]
+    }
+  }
+]
