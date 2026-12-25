@@ -1,0 +1,110 @@
+[
+  {
+    "id": 968,
+    "channel_id": "aisupernewsfromandrew",
+    "date": "2026-12-25T20:22:12+00:00",
+    "text": "https://www.vedomosti.ru/technology/articles/2026/12/25/1424144-sdelat-suverennii-ii-obyazatelnim",
+    "views": 77,
+    "forwards": 1,
+    "has_media": true,
+    "classification": {
+      "signal": true,
+      "score": 0.72,
+      "category": "ai",
+      "summary": "Ведомости сообщают о возможном требовании сделать использование суверенного ИИ обязательным.",
+      "keywords": [
+        "суверенный ИИ",
+        "обязательное использование",
+        "регулирование",
+        "технологии"
+      ]
+    }
+  },
+  {
+    "id": 967,
+    "channel_id": "aisupernewsfromandrew",
+    "date": "2026-12-25T15:03:31+00:00",
+    "text": "Теневой бан от OpenAI: подмена GPT-6.3 Astra на GPT-5.6 Luna — как проверить свою подписку / Habr https://share.google/6zz3A5xHsgRnvm4VI",
+    "views": 238,
+    "forwards": 4,
+    "has_media": true,
+    "classification": {
+      "signal": true,
+      "score": 0.78,
+      "category": "tech",
+      "summary": "Пост заявляет о возможной подмене GPT-6.3 Astra на GPT-5.6 Luna для подписчиков OpenAI и обещает рассказать, как это проверить.",
+      "keywords": [
+        "OpenAI",
+        "GPT-6.3 Astra",
+        "GPT-5.6 Luna",
+        "подписка",
+        "проверка"
+      ]
+    }
+  },
+  {
+    "id": 966,
+    "channel_id": "aisupernewsfromandrew",
+    "date": "2026-12-25T08:45:57+00:00",
+    "text": "**Наука под угрозой: ИИ обнаружил около 500 научных статей с результатами, сгенерированными случайными числами. **Среди авторов подозрительных работ — даже нобелевский лауреат\n\nИсследователи Blacklight [проанализировали](https://blacklight.science/posts/papers-report-rng-data/) данные более миллиона публикаций. \n\nВ одном исследовании результаты измерений у 15 спортсменов совпали с числами, которые можно получить двумя строками Python-кода, — вплоть до 14 знаков после запятой. \n\nВероятность такого совпадения оценили как 1 к 10 в 20 степени. Под подозрение попали даже статьи из Nature, некоторые из которых цитировали сотни раз.\n\n❤️ [**PDA**](https://t.me/+oKM0IF6m0pIzMjM6)",
+    "views": 65,
+    "forwards": 0,
+    "has_media": true,
+    "classification": {
+      "signal": true,
+      "score": 0.94,
+      "category": "tech",
+      "summary": "Исследователи выявили около 500 научных статей с результатами, похожими на сгенерированные случайными числами, включая публикации в Nature.",
+      "keywords": [
+        "ИИ",
+        "научные публикации",
+        "фальсификация данных",
+        "Blacklight",
+        "рецензирование"
+      ]
+    }
+  },
+  {
+    "id": 965,
+    "channel_id": "aisupernewsfromandrew",
+    "date": "2026-12-25T08:16:32+00:00",
+    "text": "MacBook Pro вместо датацентра — локальные модели теперь отстают от флагманских менее чем на год https://3dnews.ru/1153092/macbook-pro-vmesto-datatsentra-lokalnie-modeli-teper-otstayut-ot-flagmanskih-menee-chem-na-god?utm_referrer=android-app%3A%2F%2Fcom.google.android.googlequicksearchbox%2F",
+    "views": 280,
+    "forwards": 5,
+    "has_media": true,
+    "classification": {
+      "signal": true,
+      "score": 0.86,
+      "category": "ai",
+      "summary": "Локальные ИИ-модели на мощных ноутбуках, по оценке в статье, отстают от флагманских менее чем на год, что снижает необходимость обращаться к датацентрам.",
+      "keywords": [
+        "локальные модели",
+        "ИИ",
+        "MacBook Pro",
+        "датацентры",
+        "флагманские модели"
+      ]
+    }
+  },
+  {
+    "id": 964,
+    "channel_id": "aisupernewsfromandrew",
+    "date": "2026-12-24T21:07:09+00:00",
+    "text": "Языковые модели договорились до семантического коллапса. В снижении смыслового разнообразия заподозрили сам принцип работы нейросетей https://share.google/qX75o7PJQKF65SAoe",
+    "views": 274,
+    "forwards": 2,
+    "has_media": true,
+    "classification": {
+      "signal": true,
+      "score": 0.84,
+      "category": "ai",
+      "summary": "В публикации обсуждается гипотеза, что принцип работы языковых моделей приводит к снижению смыслового разнообразия и семантическому коллапсу.",
+      "keywords": [
+        "языковые модели",
+        "семантический коллапс",
+        "смысловое разнообразие",
+        "нейросети"
+      ]
+    }
+  }
+]

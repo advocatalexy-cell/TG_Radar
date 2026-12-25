@@ -1,0 +1,322 @@
+[
+  {
+    "id": 4819,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-25T19:49:45+00:00",
+    "text": "vaba.dev захуячу нахуячу",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.02,
+      "category": "other",
+      "summary": "Пост содержит неясное разговорное высказывание без новостного содержания.",
+      "keywords": [
+        "vaba.dev",
+        "неясно",
+        "разговорное"
+      ]
+    }
+  },
+  {
+    "id": 4818,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-25T19:40:28+00:00",
+    "text": "**Разработка Telegram-ботов и сайтов под ключ | Беларусь 🇧🇾**\nСоздаю рабочие инструменты для бизнеса, каналов и онлайн-проектов — от идеи до запуска на сервере.\n**Что делаю:**\n— Telegram-боты любой логики (приём заявок, запись клиентов, каталоги, воронки, админ-панели)\n— Telegram Mini Apps (веб-приложения внутри бота)\n— Сайты-визитки, лендинги и веб-интерфейсы\n**Почему удобно работать со мной:**\n— Показываю готовый проект в работе до финальной оплаты\n— Быстрая сборка и чистая логика без лишней воды\n— Помогаю с настройкой, запуском и дальнейшей поддержкой\n— Удобная оплата по РБ (BYN)\n💻 **Моё портфолио и примеры работ:** [клик](https://macroniy.pages.dev/)\n📩 **Обсудить задачу и сроки:** @klyshevskiy",
+    "views": null,
+    "forwards": null,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.02,
+      "category": "business",
+      "summary": "Реклама услуг по разработке Telegram-ботов и сайтов для бизнеса.",
+      "keywords": [
+        "Telegram-боты",
+        "разработка сайтов",
+        "услуги",
+        "Беларусь"
+      ]
+    }
+  },
+  {
+    "id": 4817,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-25T19:37:04+00:00",
+    "text": "А как так вышло",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "В сообщении нет контекста или содержательной информации.",
+      "keywords": [
+        "вопрос",
+        "контекст",
+        "информация"
+      ]
+    }
+  },
+  {
+    "id": 4811,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-25T14:15:59+00:00",
+    "text": "Кто силен в роблокс студио",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Короткий вопрос о том, кто хорошо разбирается в Roblox Studio.",
+      "keywords": [
+        "Roblox Studio",
+        "разработка игр",
+        "вопрос"
+      ]
+    }
+  },
+  {
+    "id": 4810,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-25T14:15:49+00:00",
+    "text": "Здравсивуйие кто очень хорошо разбирается в ии я не умею пмсать пронты и не понимаю как все работает хотелось бы ц кого то вопросы спрашивать",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Автор ищет человека, который поможет разобраться в ИИ и составлении промптов.",
+      "keywords": [
+        "ИИ",
+        "промпты",
+        "помощь"
+      ]
+    }
+  },
+  {
+    "id": 4809,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-25T12:15:41+00:00",
+    "text": "Нет",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост не содержит содержательной информации.",
+      "keywords": [
+        "нет",
+        "отсутствие",
+        "содержание"
+      ]
+    }
+  },
+  {
+    "id": 4805,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-25T11:32:55+00:00",
+    "text": "Дарова",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Приветствие без новостного содержания.",
+      "keywords": [
+        "приветствие",
+        "общение",
+        "шум"
+      ]
+    }
+  },
+  {
+    "id": 4800,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-25T10:29:32+00:00",
+    "text": "А правила \"ну ту\" ну вроде нэт",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.02,
+      "category": "other",
+      "summary": "Неразборчивый текст без понятного новостного содержания.",
+      "keywords": [
+        "неразборчиво",
+        "текст",
+        "содержание"
+      ]
+    }
+  },
+  {
+    "id": 4799,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-25T06:58:58+00:00",
+    "text": "Ну ту",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Текст не содержит содержательной информации.",
+      "keywords": [
+        "пустой текст",
+        "нет новости",
+        "нет данных"
+      ]
+    }
+  },
+  {
+    "id": 4798,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-25T06:56:37+00:00",
+    "text": "Какую?",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Недостаточно контекста: в сообщении задан только уточняющий вопрос.",
+      "keywords": [
+        "вопрос",
+        "уточнение",
+        "контекст"
+      ]
+    }
+  },
+  {
+    "id": 4797,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-25T06:29:05+00:00",
+    "text": "Вы проверку сами проходили?",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пользователь спрашивает, проходил ли собеседник проверку.",
+      "keywords": [
+        "проверка",
+        "вопрос"
+      ]
+    }
+  },
+  {
+    "id": 4793,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-25T06:26:44+00:00",
+    "text": "Честно честно?",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост не содержит новостной или аналитической информации.",
+      "keywords": [
+        "вопрос",
+        "разговор",
+        "нет данных"
+      ]
+    }
+  },
+  {
+    "id": 4791,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-25T05:20:25+00:00",
+    "text": "Ничем",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост не содержит значимой информации.",
+      "keywords": [
+        "пустой пост",
+        "нет данных",
+        "шум"
+      ]
+    }
+  },
+  {
+    "id": 4784,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-25T02:51:38+00:00",
+    "text": "чем тут занимаетесь ?",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пользователь спрашивает о назначении сервиса.",
+      "keywords": [
+        "вопрос",
+        "сервис",
+        "назначение"
+      ]
+    }
+  },
+  {
+    "id": 4783,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-25T01:52:35+00:00",
+    "text": "здравствуйте",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост содержит приветствие без новостной или аналитической информации.",
+      "keywords": [
+        "приветствие",
+        "без содержания",
+        "шум"
+      ]
+    }
+  },
+  {
+    "id": 4782,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-25T01:52:28+00:00",
+    "text": "фуух чуть не провалил экзамен",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Автор сообщает, что едва не провалил экзамен.",
+      "keywords": [
+        "экзамен",
+        "учёба",
+        "личное"
+      ]
+    }
+  }
+]
