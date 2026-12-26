@@ -1,0 +1,84 @@
+[
+  {
+    "id": 18966,
+    "channel_id": "medical_secrecy_tg",
+    "date": "2026-12-26T17:11:06+00:00",
+    "text": "🪑 **Почему не стоит сидеть нога на ногу**\n\nПривычка создаёт неравномерную нагрузку на таз и поясницу. Смотрите, чем это оборачивается.\n\n[Врачебная тайна](https://t.me/+d8mXpBqWRuhmNzUy) | 👉🏻 [**Мы в MAX**](https://max.ru/join/-vZe05MhOnP6Y52_LgVMo-NE2xUv5BJcdjKj9rHYCqA)",
+    "views": 2047,
+    "forwards": 44,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.18,
+      "category": "other",
+      "summary": "Пост предупреждает о возможной нагрузке на таз и поясницу при привычке сидеть нога на ногу.",
+      "keywords": [
+        "здоровье",
+        "осанка",
+        "таз",
+        "поясница"
+      ]
+    }
+  },
+  {
+    "id": 18965,
+    "channel_id": "medical_secrecy_tg",
+    "date": "2026-12-26T11:41:05+00:00",
+    "text": "🏆 **ТОП-10 самых полезных продуктов**\n\nДоступная еда из любого магазина. Обязательно сохраните список себе.\n\n[Врачебная тайна](https://t.me/+d8mXpBqWRuhmNzUy) | 👉🏻 [**Мы в MAX**](https://max.ru/join/-vZe05MhOnP6Y52_LgVMo-NE2xUv5BJcdjKj9rHYCqA)",
+    "views": 3121,
+    "forwards": 34,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Рекламный пост с призывом сохранить список полезных продуктов, но сам список не приведён.",
+      "keywords": [
+        "продукты",
+        "питание",
+        "реклама"
+      ]
+    }
+  },
+  {
+    "id": 18964,
+    "channel_id": "medical_secrecy_tg",
+    "date": "2026-12-26T08:11:08+00:00",
+    "text": "☀️ **Когда возникает дефицит витамина D**\n\nВ группе риска оказываются почти все, кто живёт не у моря. Дефицит подтверждают анализы.\n\n[Врачебная тайна](https://t.me/+d8mXpBqWRuhmNzUy) | 👉🏻 [**Мы в MAX**](https://max.ru/join/-vZe05MhOnP6Y52_LgVMo-NE2xUv5BJcdjKj9rHYCqA)",
+    "views": 3562,
+    "forwards": 23,
+    "has_media": true,
+    "classification": {
+      "signal": true,
+      "score": 0.55,
+      "category": "other",
+      "summary": "Пост утверждает, что жители регионов вдали от моря входят в группу риска по дефициту витамина D, который подтверждают анализами.",
+      "keywords": [
+        "витамин D",
+        "дефицит",
+        "группа риска",
+        "анализы"
+      ]
+    }
+  },
+  {
+    "id": 18963,
+    "channel_id": "medical_secrecy_tg",
+    "date": "2026-12-26T06:11:03+00:00",
+    "text": "🥄 **Живая еда: полезная смесь из натуральных продуктов**\n\nГотовится за несколько минут и хранится долго. Смотрите, что понадобится.\n\n[Врачебная тайна](https://t.me/+d8mXpBqWRuhmNzUy) | 👉🏻 [**Мы в MAX**](https://max.ru/join/-vZe05MhOnP6Y52_LgVMo-NE2xUv5BJcdjKj9rHYCqA)",
+    "views": 3868,
+    "forwards": 17,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.12,
+      "category": "other",
+      "summary": "Рекламный пост о смеси из натуральных продуктов без конкретных сведений о составе или пользе.",
+      "keywords": [
+        "еда",
+        "натуральные продукты",
+        "смесь"
+      ]
+    }
+  }
+]

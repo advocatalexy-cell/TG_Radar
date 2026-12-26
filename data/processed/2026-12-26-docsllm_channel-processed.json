@@ -1,0 +1,24 @@
+[
+  {
+    "id": 359,
+    "channel_id": "docsllm_channel",
+    "date": "2026-12-26T08:05:37+00:00",
+    "text": "**Как с пользой провести новогодние праздники? **\n\nНапример, пройтись по нашей базе знаний, в которой Катя @delay_RAG освежила целых 50  статей! Можно использовать вместо адвент-календаря — по новой статье каждый день)\n\n**Самые существенные обновления в следующих разделах:**\n\n• [Основы](https://runetlexbase.ru/legal_LLM_knowledgebase/znakomstvo-s-nejrosetyami). Обновили статьи про галлюцинации, промптинг, оплату и доступ к ИИ-сервисам. А из статьи про контекстное окно получилось три самостоятельных материала. \n\n• [Агентный ИИ](https://runetlexbase.ru/legal_LLM_knowledgebase/agentskiy-ii). Полностью обновили подраздел про управление агентами и статью про агентов-ассистентов.\n\n• [Вайбкодинг](https://runetlexbase.ru/legal_LLM_knowledgebase/instrumenty/vayb-koding). Существенно переработали раздел, теперь фокус на агентном кодинге. Перепроверили все вайбкодинговые проекты, оставили только рабочие! Не все дожили до Нового года)\n\n• [Визуализация](https://runetlexbase.ru/legal_LLM_knowledgebase/instrumenty/vizualizatsiya-i-prezentatsii). Добавили материалы про GenUI (интерфейс, который нейросеть собирает под конкретный запрос), обновили материалы про Claude Design и надстройки.\n\n• [Управление данными и памятью](https://runetlexbase.ru/legal_LLM_knowledgebase/upravlenie-dannymi-i-pamyatyu). Пересобрали и переосмыслили материалы про хранение знаний. \n\nТакже актуализировали материалы в разделах про [специализированные ИИ-сервисы](https://runetlexbase.ru/legal_LLM_knowledgebase/instrumenty/specializirovannye-ii-servisy) и [сценарии правового ресерча](https://runetlexbase.ru/legal_LLM_knowledgebase/scenarii-yuridicheskoy-raboty/pravovye-issledovaniya).\n\nА для визуалов — по всей базе обновили и добавили наглядные схемы.\n\nКогда устанете от салатов и новогодних фильмов, вы знаете, куда идти 🎁",
+    "views": 638,
+    "forwards": 43,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.28,
+      "category": "ai",
+      "summary": "Реклама обновлённой базы знаний о нейросетях и ИИ-инструментах для правовой работы.",
+      "keywords": [
+        "база знаний",
+        "нейросети",
+        "агентный ИИ",
+        "вайбкодинг",
+        "правовой ресёрч"
+      ]
+    }
+  }
+]

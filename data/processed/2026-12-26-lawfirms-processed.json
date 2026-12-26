@@ -1,0 +1,22 @@
+[
+  {
+    "id": 11842,
+    "channel_id": "lawfirms",
+    "date": "2026-12-26T05:40:46+00:00",
+    "text": "Поздравляем [Юлию Михайлову](https://www.linkedin.com/in/yulia-mikhaylova-a45252268/), которая получила статус солиситора в Англии и Уэльсе!\n\nГ-жа Михайлова - выпускница ВШЭ и The University of Law (Великобритания). Была стажером в Accenture, ЕПАМ, BCLP. Работала паралигалом в московском офисе Dentons. В настоящее время трудится юристом в Technology Innovation Institute (Абу-Даби).",
+    "views": 2774,
+    "forwards": 24,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.08,
+      "category": "other",
+      "summary": "Поздравление Юлии Михайловой с получением статуса солиситора в Англии и Уэльсе.",
+      "keywords": [
+        "Юлия Михайлова",
+        "солиситор",
+        "Англия и Уэльс"
+      ]
+    }
+  }
+]
