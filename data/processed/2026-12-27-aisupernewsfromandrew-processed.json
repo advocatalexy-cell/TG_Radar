@@ -1,0 +1,87 @@
+[
+  {
+    "id": 974,
+    "channel_id": "aisupernewsfromandrew",
+    "date": "2026-12-27T19:35:47+00:00",
+    "text": "Как Борис Черный работает с Claude Code: 12 приёмов https://share.google/LzxW6y0b9jVGW6Yqt",
+    "views": 114,
+    "forwards": 3,
+    "has_media": true,
+    "classification": {
+      "signal": true,
+      "score": 0.68,
+      "category": "ai",
+      "summary": "Подборка из 12 приёмов работы Бориса Черного с инструментом разработки Claude Code.",
+      "keywords": [
+        "Борис Черный",
+        "Claude Code",
+        "приёмы",
+        "ИИ-разработка"
+      ]
+    }
+  },
+  {
+    "id": 973,
+    "channel_id": "aisupernewsfromandrew",
+    "date": "2026-12-27T15:01:53+00:00",
+    "text": "Одна частица «не» обнажила опасную слабость ИИ https://share.google/OzpYw2zoYmkwgogzQ",
+    "views": 178,
+    "forwards": 2,
+    "has_media": true,
+    "classification": {
+      "signal": true,
+      "score": 0.68,
+      "category": "ai",
+      "summary": "Пост сообщает о случае, когда частица «не» выявила уязвимость или существенную ошибку системы искусственного интеллекта.",
+      "keywords": [
+        "ИИ",
+        "уязвимость",
+        "ошибка",
+        "отрицание"
+      ]
+    }
+  },
+  {
+    "id": 972,
+    "channel_id": "aisupernewsfromandrew",
+    "date": "2026-12-27T10:07:37+00:00",
+    "text": "**Превращаем криво сфотканные страницы учебника в редактируемый текст — на GitHub нашли мощную тулзу MinerU для работы с документами**\n\nМожно загрузить целую папку с PDF, сканами и офисными файлами. Дальше нейросеть всё сделает сама:\n\n— Выравнивает фотографии и исправляет перспективу;\n— Распознаёт текст, сложные таблицы и математические формулы;\n— Извлекает иллюстрации и сохраняет структуру документа;\n— Экспортирует результат в Markdown или JSON, который можно передать другим нейросетям.\n\n**Работает полностью локально** на Windows, macOS и Linux. Забираем на [GitHub](https://github.com/opendatalab/MinerU).\n\n❤️ [**PDA**](https://t.me/+oKM0IF6m0pIzMjM6)",
+    "views": 52,
+    "forwards": 2,
+    "has_media": true,
+    "classification": {
+      "signal": true,
+      "score": 0.82,
+      "category": "ai",
+      "summary": "На GitHub представлен MinerU — локальный инструмент для распознавания и структурирования документов, включая сканы, таблицы и формулы.",
+      "keywords": [
+        "MinerU",
+        "распознавание документов",
+        "OCR",
+        "локальная обработка",
+        "GitHub"
+      ]
+    }
+  },
+  {
+    "id": 971,
+    "channel_id": "aisupernewsfromandrew",
+    "date": "2026-12-27T06:20:44+00:00",
+    "text": "⚡ИИ-сервер за $1600 на шести Intel Arc B580 с 72 ГБ VRAM достиг скорости 1646 токенов/с | Технологии | Новости | Клуб DNS https://share.google/DOnzIDECgROCFNRkV",
+    "views": 228,
+    "forwards": 2,
+    "has_media": true,
+    "classification": {
+      "signal": true,
+      "score": 0.86,
+      "category": "tech",
+      "summary": "Создан ИИ-сервер за $1600 на шести Intel Arc B580 с 72 ГБ видеопамяти, выдающий 1646 токенов в секунду.",
+      "keywords": [
+        "ИИ-сервер",
+        "Intel Arc B580",
+        "72 ГБ VRAM",
+        "1646 токенов/с"
+      ]
+    }
+  }
+]

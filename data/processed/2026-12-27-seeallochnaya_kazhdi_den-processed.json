@@ -1,0 +1,62 @@
+[
+  {
+    "id": 130,
+    "channel_id": "seeallochnaya_kazhdi_den",
+    "date": "2026-12-27T19:26:08+00:00",
+    "text": "ahead of schedule",
+    "views": 1641,
+    "forwards": 33,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Короткая фраза «раньше запланированного срока» без новостного контекста или содержательного сообщения.",
+      "keywords": [
+        "сроки",
+        "график",
+        "раньше срока"
+      ]
+    }
+  },
+  {
+    "id": 129,
+    "channel_id": "seeallochnaya_kazhdi_den",
+    "date": "2026-12-27T01:07:37+00:00",
+    "text": "представьте софт в 2030...",
+    "views": 3439,
+    "forwards": 137,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Пост содержит лишь обрывочную фразу без новостной или аналитической информации.",
+      "keywords": [
+        "софт",
+        "2030",
+        "будущее"
+      ]
+    }
+  },
+  {
+    "id": 128,
+    "channel_id": "seeallochnaya_kazhdi_den",
+    "date": "2026-12-27T00:09:03+00:00",
+    "text": "6 месяцев мысли агента «Holy shit reader is ADMIN?»",
+    "views": 2944,
+    "forwards": 18,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Короткая фраза без контекста и содержательной новости.",
+      "keywords": [
+        "агент",
+        "администратор",
+        "мысли"
+      ]
+    }
+  }
+]

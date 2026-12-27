@@ -1,0 +1,670 @@
+[
+  {
+    "id": 4905,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-27T20:59:47+00:00",
+    "text": "Да на андроид",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Краткое уточнение о поддержке Android без дополнительного контекста.",
+      "keywords": [
+        "Android",
+        "поддержка",
+        "уточнение"
+      ]
+    }
+  },
+  {
+    "id": 4904,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-27T20:59:34+00:00",
+    "text": "Это же для андроид да? Если да то давай",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Уточнение, относится ли что-то к Android, и просьба продолжить.",
+      "keywords": [
+        "Android",
+        "уточнение",
+        "просьба"
+      ]
+    }
+  },
+  {
+    "id": 4903,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-27T20:59:14+00:00",
+    "text": "Могу скинуть в лс если ты не против?",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Автор предлагает отправить что-то в личные сообщения.",
+      "keywords": [
+        "личные сообщения",
+        "предложение",
+        "общение"
+      ]
+    }
+  },
+  {
+    "id": 4902,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-27T20:58:50+00:00",
+    "text": "Чат джпт",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "В сообщении упоминается ChatGPT без дополнительной информации.",
+      "keywords": [
+        "ChatGPT",
+        "упоминание",
+        "без контекста"
+      ]
+    }
+  },
+  {
+    "id": 4901,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-27T20:56:00+00:00",
+    "text": "Хммм интересно",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост содержит лишь краткую реакцию без конкретной информации.",
+      "keywords": [
+        "реакция",
+        "мнение",
+        "без контекста"
+      ]
+    }
+  },
+  {
+    "id": 4900,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-27T20:55:40+00:00",
+    "text": "Кто не против оценить приложение для просмотра аниме?",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Автор предлагает оценить приложение для просмотра аниме.",
+      "keywords": [
+        "приложение",
+        "аниме",
+        "оценка"
+      ]
+    }
+  },
+  {
+    "id": 4899,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-27T20:55:13+00:00",
+    "text": "Здрасте",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Приветствие без новостного содержания.",
+      "keywords": [
+        "приветствие",
+        "без содержания",
+        "шум"
+      ]
+    }
+  },
+  {
+    "id": 4898,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-27T20:54:10+00:00",
+    "text": "Я не видел что в gemini есть лимиты... А клодом пользуюсь не очень часто",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.08,
+      "category": "ai",
+      "summary": "Автор не знал о лимитах Gemini и редко пользуется Claude.",
+      "keywords": [
+        "Gemini",
+        "Claude",
+        "лимиты",
+        "использование"
+      ]
+    }
+  },
+  {
+    "id": 4897,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-27T20:53:21+00:00",
+    "text": "Ого, как тебе хватает лимитов",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.02,
+      "category": "other",
+      "summary": "Короткая реплика без новостной или аналитической информации.",
+      "keywords": [
+        "лимиты",
+        "вопрос",
+        "разговор"
+      ]
+    }
+  },
+  {
+    "id": 4896,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-27T20:53:05+00:00",
+    "text": "Всем привет",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Приветствие без содержательной информации.",
+      "keywords": [
+        "приветствие",
+        "общение",
+        "без новости"
+      ]
+    }
+  },
+  {
+    "id": 4895,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-27T20:52:16+00:00",
+    "text": "Я не знаю. И спользую стандартный gemini и Claude sonnet 5.6",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.08,
+      "category": "other",
+      "summary": "Автор сообщает, что не знает и использует стандартные версии Gemini и Claude Sonnet 5.6.",
+      "keywords": [
+        "Gemini",
+        "Claude",
+        "модели ИИ"
+      ]
+    }
+  },
+  {
+    "id": 4893,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-27T20:49:01+00:00",
+    "text": "Парни, какой ии дешёвый для кода? Подскажите пожалуйста",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.1,
+      "category": "ai",
+      "summary": "Автор просит посоветовать недорогой ИИ для программирования.",
+      "keywords": [
+        "ИИ",
+        "код",
+        "дешёвый",
+        "совет"
+      ]
+    }
+  },
+  {
+    "id": 4889,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-27T16:37:16+00:00",
+    "text": "Спасибо за информацию 🤝",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост содержит только благодарность без новостной или аналитической информации.",
+      "keywords": [
+        "благодарность",
+        "реакция",
+        "без содержания"
+      ]
+    }
+  },
+  {
+    "id": 4888,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-27T16:34:41+00:00",
+    "text": "Этого сказать не могу потому что сами холодные звонки я не умею проводить знакомым помогаю за деньги от них сарафанным радио ещё дальше идёт ещё дальше ещё дальше главное найти точку на которой ты будешь ориентироваться в основном и уже в той стезе у тех знакомых и спрашивать и рекомендовать себя",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.08,
+      "category": "business",
+      "summary": "Автор советует искать клиентов через знакомых и сарафанное радио, выбрав основное направление работы.",
+      "keywords": [
+        "клиенты",
+        "знакомые",
+        "сарафанное радио"
+      ]
+    }
+  },
+  {
+    "id": 4887,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-27T16:33:05+00:00",
+    "text": "И много откликаются?",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Вопрос о количестве откликов без дополнительного контекста.",
+      "keywords": [
+        "отклики",
+        "количество",
+        "вопрос"
+      ]
+    }
+  },
+  {
+    "id": 4886,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-27T16:32:39+00:00",
+    "text": "Знакомые сарафанное радио холодные звонки",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Перечислены способы привлечения клиентов без контекста или содержательного утверждения.",
+      "keywords": [
+        "сарафанное радио",
+        "холодные звонки",
+        "привлечение клиентов"
+      ]
+    }
+  },
+  {
+    "id": 4885,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-27T16:32:26+00:00",
+    "text": "Так называемый vibe koding покрывает огромное количество стезей и если я тебе скажу машиностроение для тебя это будет просто название по большей части",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.18,
+      "category": "tech",
+      "summary": "Автор отмечает, что vibe coding охватывает множество направлений, и приводит машиностроение как пример области, смысл которой может быть непонятен без контекста.",
+      "keywords": [
+        "vibe coding",
+        "машиностроение",
+        "разнообразие",
+        "контекст"
+      ]
+    }
+  },
+  {
+    "id": 4884,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-27T16:32:12+00:00",
+    "text": "я имею ввиду с к ворка или сами пишете",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.08,
+      "category": "other",
+      "summary": "Автор уточняет, написан ли материал с помощью ИИ или самостоятельно.",
+      "keywords": [
+        "ИИ",
+        "авторство",
+        "уточнение"
+      ]
+    }
+  },
+  {
+    "id": 4883,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-27T16:31:37+00:00",
+    "text": "Немного неправильный вопрос",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Фраза о некорректно сформулированном вопросе без новостной или аналитической информации.",
+      "keywords": [
+        "вопрос",
+        "формулировка",
+        "уточнение"
+      ]
+    }
+  },
+  {
+    "id": 4882,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-27T16:31:20+00:00",
+    "text": "И еще вопрос, где вы берете клиентов",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Автор спрашивает, откуда собеседник привлекает клиентов.",
+      "keywords": [
+        "клиенты",
+        "привлечение",
+        "вопрос"
+      ]
+    }
+  },
+  {
+    "id": 4881,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-27T16:27:39+00:00",
+    "text": "Всех приветствую, недавно начал заниматься вайбкодингом, сейчас делаю портфолио, можете пожалуйста поделиться своими, для образца",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Автор просит поделиться примерами портфолио по вайбкодингу.",
+      "keywords": [
+        "вайбкодинг",
+        "портфолио",
+        "примеры"
+      ]
+    }
+  },
+  {
+    "id": 4870,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-27T06:47:23+00:00",
+    "text": "Тебе должно быть стыдно о таком говорить, иза таких фабрик тт начнёт превращаться в ии свалку",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.18,
+      "category": "other",
+      "summary": "Автор эмоционально критикует фабрики контента и опасается, что TikTok превратится в свалку ИИ-контента.",
+      "keywords": [
+        "TikTok",
+        "ИИ",
+        "фабрики контента"
+      ]
+    }
+  },
+  {
+    "id": 4869,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-27T05:47:56+00:00",
+    "text": "Товарищ майор, спасибо",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Краткое обращение с благодарностью без новостной информации.",
+      "keywords": [
+        "благодарность",
+        "обращение",
+        "без новости"
+      ]
+    }
+  },
+  {
+    "id": 4868,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-27T05:32:36+00:00",
+    "text": "При вайб-кодинге и быстрой разработке прототипов с помощью AI-ассистентов критически важно покрывать ключевые функции автоматическими тестами и проводить рефакторинг, чтобы избежать накопления технического долга. Для интеграции AI в проекты обращайтесь к @ai_noxx.",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.32,
+      "category": "ai",
+      "summary": "Пост советует тестировать и рефакторить AI-прототипы, но заканчивается рекламным призывом обратиться к автору.",
+      "keywords": [
+        "AI-ассистенты",
+        "вайб-кодинг",
+        "автотесты",
+        "рефакторинг"
+      ]
+    }
+  },
+  {
+    "id": 4867,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-27T02:28:07+00:00",
+    "text": "https://vk.ru/wall-79990606_11798\n\nЗа Юру рязанцева",
+    "views": null,
+    "forwards": null,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.02,
+      "category": "other",
+      "summary": "Пост содержит только фразу «За Юру Рязанцева» и не сообщает значимых новостей или данных.",
+      "keywords": [
+        "Юра Рязанцев",
+        "поддержка",
+        "без контекста"
+      ]
+    }
+  },
+  {
+    "id": 4866,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-27T02:28:00+00:00",
+    "text": "Можете проголосовать?",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост содержит просьбу проголосовать без дополнительной информации.",
+      "keywords": [
+        "голосование",
+        "опрос",
+        "просьба"
+      ]
+    }
+  },
+  {
+    "id": 4865,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-27T02:27:54+00:00",
+    "text": "Ребята, кому не составит труда",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост содержит только обращение к аудитории и не сообщает новостей или фактов.",
+      "keywords": [
+        "обращение",
+        "аудитория",
+        "нет данных"
+      ]
+    }
+  },
+  {
+    "id": 4862,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-27T01:37:28+00:00",
+    "text": "Ребят помогите собрать AI-контент-фабрику для автоматического производства коротких reels tick tok и научит самостоятельно ей управлять. Уже есть наработки в Codex. Целевой объём 300+ роликов в месяц. Условия и стоимость обсудим в ЛС🙏",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.08,
+      "category": "ai",
+      "summary": "Автор ищет специалиста для создания и обучения управлению AI-фабрикой коротких видео на коммерческих условиях.",
+      "keywords": [
+        "AI-контент",
+        "видеопроизводство",
+        "Reels",
+        "автоматизация",
+        "поиск специалиста"
+      ]
+    }
+  },
+  {
+    "id": 4858,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-26T23:34:00+00:00",
+    "text": "парни, зацените приложение по тренировкам",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Автор предлагает подписчикам оценить приложение для тренировок.",
+      "keywords": [
+        "приложение",
+        "тренировки",
+        "оценка"
+      ]
+    }
+  },
+  {
+    "id": 4857,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-26T23:33:51+00:00",
+    "text": "**Repwave — тренировки по плану, а не «как пойдёт»**\n\nПриложение для тех, кто тренируется сам, и для тренеров, которые ведут атлетов очно и онлайн. **Первые 30 дней бесплатно**, все функции открыты.\n\n🏋️ **Атлетам**\n\n• **Программы от профессиональных тренеров.** Выбрали цель и начали сегодня, без заявок и ожидания.\n• **ИИ-программа под вас.** Расскажите в анкете о цели, о том, сколько раз в неделю и сколько времени готовы заниматься, какое оборудование есть. ИИ соберёт программу с учётом ваших рекордов.\n• **Тренировка ведёт за руку.** Повторы, вес и запас повторов вносите по ходу, план и факт видны рядом. Секундомер и интервальный таймер, который настраивается под вас.\n• **Нагрузка задаётся точно.** Оборудование подобрано так, чтобы у каждого упражнения были правильные единицы: килограммы для штанги, минуты для кардио.\n• **Библиотека упражнений.** Карта работающих мышц, уровень сложности, видео с правильной техникой.\n• **Тренер на связи.** Чат и видео подхода прямо из тренировки: тренер посмотрит технику и поправит.\n• **Мотивация, которая держит.** Каждая тренировка — кусочек пазла, из них складывается ковёр. Прошли программу — ковёр остаётся в коллекции. Личные рекорды и медали за рекорд недели.\n• **Весь спорт в одном месте.** Напоминания о тренировках, календарь, замеры, активности вне программ и прогресс по неделям.\n• **Свои упражнения и программы**, если хочется собрать всё самому.\n\n📋 **Тренерам**\n\n• **Одна программа на всю группу.** Назначьте её нескольким атлетам и подстройте веса каждому, ничего не копируя.\n• **Результаты сразу.** Атлет закрыл тренировку, а вы видите план и факт по каждому подходу, посещаемость и пропуски.\n• **Чат, видео подходов и комментарии** к каждой тренировке, без переписки в мессенджерах.\n• **Витрина и заявки.** Ваш профиль в каталоге тренеров, ваши программы видят атлеты и подают заявки.\n• **Конструктор программ** с библиотекой упражнений, своими упражнениями и ИИ-помощником.\n• **Атлетам тренера с подпиской приложение бесплатно.**\n\n💳 **Сколько стоит**\n30 дней бесплатно. Дальше атлету 299 ₽ в месяц или 1 990 ₽ в год, тренеру от 300 ₽ в месяц, в зависимости от числа атлетов.\n\n👉 **Попробовать**\nAndroid: [RuStore](https://www.rustore.ru/catalog/app/ru.repwave.app) · [Google Play](https://play.google.com/store/apps/details?id=ru.repwave.app)\niPhone и компьютер: [веб-версия](https://app.repwave.ru/register)\nОдин аккаунт, данные одинаковые на всех устройствах.\n\nВопросы и идеи пишите здесь, в группе, — ответим.",
+    "views": null,
+    "forwards": null,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.18,
+      "category": "tech",
+      "summary": "Рекламный пост продвигает приложение Repwave для планирования и ведения тренировок с ИИ-функциями.",
+      "keywords": [
+        "Repwave",
+        "фитнес-приложение",
+        "ИИ",
+        "тренировки",
+        "реклама"
+      ]
+    }
+  },
+  {
+    "id": 4849,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-26T21:31:58+00:00",
+    "text": "Здравствуйте",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Приветствие без новостного содержания.",
+      "keywords": [
+        "приветствие",
+        "шум",
+        "нет новости"
+      ]
+    }
+  },
+  {
+    "id": 4847,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-26T21:31:45+00:00",
+    "text": "Хай",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост содержит только приветствие и не несёт новостного сигнала.",
+      "keywords": [
+        "приветствие",
+        "шум",
+        "без содержания"
+      ]
+    }
+  },
+  {
+    "id": 4846,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-26T21:22:53+00:00",
+    "text": "Всем привет",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост содержит только приветствие и не сообщает значимой информации.",
+      "keywords": [
+        "приветствие",
+        "общение",
+        "без новостей"
+      ]
+    }
+  }
+]
