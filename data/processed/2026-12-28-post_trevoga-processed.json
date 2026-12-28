@@ -1,0 +1,24 @@
+[
+  {
+    "id": 2673,
+    "channel_id": "post_trevoga",
+    "date": "2026-12-28T12:49:21+00:00",
+    "text": "madk1d и VILLIAN в уродстве видят красоту, а я вижу в «низких» жанрах повод поговорить о вечном.\n\nмоё новое эссе в журнале Правила жизни о вирусных треках 2026 года: https://www.pravilamag.ru/entertainment/785133-chto-pubertatnyi-rep-aerogrilnaya-muzyka-i-virusnye-hity-2026-goda-govoryat-o-nashih-vkusah-ambiciyah-i-potrebnostyah/",
+    "views": 697,
+    "forwards": 10,
+    "has_media": true,
+    "classification": {
+      "signal": true,
+      "score": 0.66,
+      "category": "other",
+      "summary": "Автор выпустил эссе о вирусных музыкальных хитах 2026 года и о том, что популярность «низких» жанров говорит о вкусах, амбициях и потребностях аудитории.",
+      "keywords": [
+        "эссе",
+        "вирусные треки",
+        "музыка",
+        "поп-культура",
+        "вкусы аудитории"
+      ]
+    }
+  }
+]

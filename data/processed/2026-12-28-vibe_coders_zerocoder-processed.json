@@ -1,0 +1,588 @@
+[
+  {
+    "id": 4970,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-28T19:54:29+00:00",
+    "text": "Дипсик пробовал? Платить его Сбербанком можно",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.1,
+      "category": "ai",
+      "summary": "Вопрос о возможности оплаты DeepSeek через Сбербанк.",
+      "keywords": [
+        "DeepSeek",
+        "Сбербанк",
+        "оплата"
+      ]
+    }
+  },
+  {
+    "id": 4966,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-28T17:26:30+00:00",
+    "text": "Первый раз такое вижу 🤭 Меня гугл (гемини) банит))",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.08,
+      "category": "ai",
+      "summary": "Автор сообщает, что Google Gemini заблокировал его.",
+      "keywords": [
+        "Google",
+        "Gemini",
+        "блокировка"
+      ]
+    }
+  },
+  {
+    "id": 4962,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-28T17:05:56+00:00",
+    "text": "Просто с нифига",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост не содержит содержательной информации или новости.",
+      "keywords": [
+        "пустой пост",
+        "нет информации",
+        "шум"
+      ]
+    }
+  },
+  {
+    "id": 4960,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-28T16:43:37+00:00",
+    "text": "как такое случилось?",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "В сообщении нет содержательной новости или контекста — только вопрос.",
+      "keywords": [
+        "вопрос",
+        "контекст",
+        "событие"
+      ]
+    }
+  },
+  {
+    "id": 4959,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-28T16:32:02+00:00",
+    "text": "Меня забанили в gpt 😭",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Автор сообщает, что его заблокировали в GPT.",
+      "keywords": [
+        "GPT",
+        "бан",
+        "блокировка"
+      ]
+    }
+  },
+  {
+    "id": 4956,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-28T13:32:35+00:00",
+    "text": "Для разработки эффективных ИИ-агентов на Cursor и Claude отлично помогает модульная структура с жесткой типизацией через Pydantic. Больше практики: https://t.me/ai_noxx",
+    "views": null,
+    "forwards": null,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.25,
+      "category": "ai",
+      "summary": "Рекламное сообщение с рекомендацией использовать Pydantic для разработки ИИ-агентов.",
+      "keywords": [
+        "ИИ-агенты",
+        "Cursor",
+        "Claude",
+        "Pydantic"
+      ]
+    }
+  },
+  {
+    "id": 4955,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-28T13:01:58+00:00",
+    "text": "При отладке агентов на базе открытых моделей (например, Llama 3 или Qwen) очень помогает строгая верификация JSON-выхода через Pydantic и поэтапное логирование шагов выполнения. Больше разборов кейсов автоматизации: https://t.me/ai_noxx",
+    "views": null,
+    "forwards": null,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.38,
+      "category": "ai",
+      "summary": "Пост рекомендует проверять JSON-выходы агентов на Llama 3 и Qwen с помощью Pydantic и логировать этапы выполнения.",
+      "keywords": [
+        "агенты",
+        "Llama 3",
+        "Qwen",
+        "Pydantic",
+        "логирование"
+      ]
+    }
+  },
+  {
+    "id": 4954,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-28T12:32:03+00:00",
+    "text": "Для точной настройки тональности и эмоциональности в открытых моделях (например, Qwen) очень помогает системный промпт с примерами few-shot и жестким указанием стиля, а для сложных задач — модульные пайплайны с верификацией через MCP и интеграцией специализированных инструментов. Разбор кейсов разработки и ИИ-агентов: https://t.me/ai_noxx",
+    "views": null,
+    "forwards": null,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.32,
+      "category": "ai",
+      "summary": "Пост кратко описывает приемы настройки стиля открытых моделей и разработки ИИ-агентов, но в основном продвигает разбор по ссылке.",
+      "keywords": [
+        "Qwen",
+        "системный промпт",
+        "few-shot",
+        "ИИ-агенты"
+      ]
+    }
+  },
+  {
+    "id": 4952,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-28T12:09:57+00:00",
+    "text": "У меня прям тяжко с эмощианальностью и тональностью пока что выходит квэн не вывозит",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.08,
+      "category": "other",
+      "summary": "Автор жалуется, что пока не справляется с эмоциональностью и тональностью в работе с Qwen.",
+      "keywords": [
+        "Qwen",
+        "эмоциональность",
+        "тональность"
+      ]
+    }
+  },
+  {
+    "id": 4951,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-28T12:09:08+00:00",
+    "text": "А через что делаешь?",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост содержит только вопрос без новостного или аналитического содержания.",
+      "keywords": [
+        "вопрос",
+        "без контекста",
+        "не новость"
+      ]
+    }
+  },
+  {
+    "id": 4950,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-28T12:06:38+00:00",
+    "text": "я монтрую в связке кодекс ремоушн + нанабанана",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.12,
+      "category": "other",
+      "summary": "Автор сообщает, что монтирует видео с помощью связки Codex Remotion и Nanabanana.",
+      "keywords": [
+        "монтаж",
+        "Codex Remotion",
+        "Nanabanana"
+      ]
+    }
+  },
+  {
+    "id": 4949,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-28T12:03:34+00:00",
+    "text": "Для создания кастомных ИИ-агентов и расширения возможностей через MCP (Model Context Protocol) отлично подходят модульные архитектуры с вызовом инструментов в реальном времени. Разбор кейсов разработки и автоматизации: https://t.me/ai_noxx",
+    "views": null,
+    "forwards": null,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.2,
+      "category": "ai",
+      "summary": "Рекламный пост о разработке ИИ-агентов и автоматизации через MCP.",
+      "keywords": [
+        "ИИ-агенты",
+        "MCP",
+        "автоматизация"
+      ]
+    }
+  },
+  {
+    "id": 4947,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-28T11:32:39+00:00",
+    "text": "Для ИИ-моушн графики и видеомонтажа сейчас отлично заходят связки ComfyUI, Runway Gen-3 и Luma Dream Machine для генерации визуала, а по озвучке и клонированию голоса — ElevenLabs и локальные модели (с точной подгонкой таймкодов через forced alignment). Полезные кейсы по интеграции и автоматизации разбираем на нашей площадке: https://t.me/ai_noxx",
+    "views": null,
+    "forwards": null,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.24,
+      "category": "ai",
+      "summary": "Пост перечисляет инструменты для ИИ-видеопроизводства и приглашает изучать кейсы на площадке.",
+      "keywords": [
+        "ComfyUI",
+        "Runway Gen-3",
+        "Luma Dream Machine",
+        "ElevenLabs"
+      ]
+    }
+  },
+  {
+    "id": 4946,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-28T11:06:50+00:00",
+    "text": "кто занимается ИИ моунш графикой \\ монтажом?",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.08,
+      "category": "other",
+      "summary": "Автор спрашивает, кто занимается ИИ в моушн-графике и монтаже.",
+      "keywords": [
+        "ИИ",
+        "моушн-графика",
+        "монтаж"
+      ]
+    }
+  },
+  {
+    "id": 4945,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-28T11:06:25+00:00",
+    "text": "клон голоса + эмоция  1:1 уже получились. по тайм кода пока сьезжает",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": true,
+      "score": 0.78,
+      "category": "ai",
+      "summary": "Создано точное клонирование голоса с передачей эмоций, но синхронизация по тайм-коду пока смещается.",
+      "keywords": [
+        "клонирование голоса",
+        "эмоции",
+        "тайм-код",
+        "синхронизация"
+      ]
+    }
+  },
+  {
+    "id": 4944,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-28T11:04:05+00:00",
+    "text": "Для разработки и интеграции ИИ-агентов используем современные инструменты автоматизации и платформы. Наша площадка по AI и нейросетям: https://t.me/ai_noxx",
+    "views": null,
+    "forwards": null,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.08,
+      "category": "ai",
+      "summary": "Рекламное сообщение о площадке по AI и нейросетям без содержательной новости.",
+      "keywords": [
+        "ИИ-агенты",
+        "автоматизация",
+        "AI-платформа"
+      ]
+    }
+  },
+  {
+    "id": 4943,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-28T10:33:46+00:00",
+    "text": "Интересно послушать что выходит у тебя",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Автор предлагает послушать его новые материалы, не сообщая конкретных новостей или фактов.",
+      "keywords": [
+        "анонс",
+        "материалы",
+        "предложение"
+      ]
+    }
+  },
+  {
+    "id": 4942,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-28T10:32:50+00:00",
+    "text": "Друг я уже на протяжении месяца занимаюсь ии дубляжом",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.2,
+      "category": "ai",
+      "summary": "Автор сообщает, что уже месяц занимается ИИ-дубляжом.",
+      "keywords": [
+        "ИИ",
+        "дубляж",
+        "личный опыт"
+      ]
+    }
+  },
+  {
+    "id": 4941,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-28T09:58:57+00:00",
+    "text": "привет из Астрахани))\nвайбкодюю месяцев 10 уже\n\nсейчас делаю такие проекты как:\n\n-ИИ монтаж вертикальных видое\n-ИИ дубляж\n-софтину на ВК и РУтуб без рекламы на тв андроид\n-веду свой блог, 1.5 млн подписчиков в ТТ",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.24,
+      "category": "ai",
+      "summary": "Автор перечисляет свои ИИ-проекты и сообщает о блоге с 1,5 млн подписчиков в TikTok.",
+      "keywords": [
+        "ИИ-монтаж",
+        "ИИ-дубляж",
+        "ВК",
+        "Рутуб",
+        "TikTok"
+      ]
+    }
+  },
+  {
+    "id": 4937,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-28T09:22:34+00:00",
+    "text": "🗿",
+    "views": null,
+    "forwards": null,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост не содержит содержательной информации.",
+      "keywords": [
+        "эмодзи",
+        "шум",
+        "нет данных"
+      ]
+    }
+  },
+  {
+    "id": 4929,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-28T06:47:25+00:00",
+    "text": "Ребят, ищу в нашу компанию SMM-менеджер.\nОн должен будет вести соц.сети, набирать популярность и тд\nКто хочет, пишите в лс @klyshevskiy",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.08,
+      "category": "business",
+      "summary": "Автор ищет SMM-менеджера для ведения и продвижения социальных сетей компании.",
+      "keywords": [
+        "вакансия",
+        "SMM-менеджер",
+        "соцсети",
+        "продвижение"
+      ]
+    }
+  },
+  {
+    "id": 4923,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-28T04:02:37+00:00",
+    "text": "Коллеги, привет! Вайб-кодинг и AI-first разработка набирают обороты. Если разрабатываете автоматизацию с использованием LLM и API, обращайтесь за опытом интеграций.",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.18,
+      "category": "ai",
+      "summary": "Автор предлагает поделиться опытом интеграции LLM и API для автоматизации.",
+      "keywords": [
+        "вайб-кодинг",
+        "AI-first",
+        "LLM",
+        "API"
+      ]
+    }
+  },
+  {
+    "id": 4915,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-27T21:08:49+00:00",
+    "text": "лс",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост содержит только сокращение «лс» и не сообщает содержательной информации.",
+      "keywords": [
+        "лс",
+        "нет данных",
+        "шум"
+      ]
+    }
+  },
+  {
+    "id": 4914,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-27T21:08:47+00:00",
+    "text": "в ос",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Текст поста отсутствует или слишком короткий для анализа.",
+      "keywords": []
+    }
+  },
+  {
+    "id": 4913,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-27T21:08:10+00:00",
+    "text": "когда сброс у антигравити",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Вопрос о том, когда произойдёт сброс в игре Anti-Gravity.",
+      "keywords": [
+        "Anti-Gravity",
+        "сброс",
+        "вопрос"
+      ]
+    }
+  },
+  {
+    "id": 4912,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-27T21:08:07+00:00",
+    "text": "Чат гпт го чтоли",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.02,
+      "category": "other",
+      "summary": "Короткое неинформативное сообщение с вопросом о ChatGPT Go.",
+      "keywords": [
+        "ChatGPT Go",
+        "вопрос",
+        "неинформативно"
+      ]
+    }
+  },
+  {
+    "id": 4911,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-27T21:08:01+00:00",
+    "text": "Это как",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост не содержит содержательной информации.",
+      "keywords": [
+        "неполный текст",
+        "нет контекста",
+        "нет новости"
+      ]
+    }
+  },
+  {
+    "id": 4907,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-27T21:01:15+00:00",
+    "text": "у меня дешевле)",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Короткое утверждение о более низкой цене без контекста.",
+      "keywords": [
+        "цена",
+        "дешевле",
+        "сравнение"
+      ]
+    }
+  },
+  {
+    "id": 4906,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-27T21:00:32+00:00",
+    "text": "За $20 ?",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Короткий вопрос о цене без дополнительного контекста.",
+      "keywords": [
+        "цена",
+        "вопрос",
+        "контекст"
+      ]
+    }
+  }
+]

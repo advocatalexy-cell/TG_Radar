@@ -1,0 +1,86 @@
+[
+  {
+    "id": 134,
+    "channel_id": "seeallochnaya_kazhdi_den",
+    "date": "2026-12-28T16:08:23+00:00",
+    "text": "🔹$0.30/MTok input\n🔹$0.006/MTok cached input\n🔹$1.20/MTok output",
+    "views": 2086,
+    "forwards": 18,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.12,
+      "category": "ai",
+      "summary": "Указаны тарифы на входные, кэшированные и выходные токены без пояснений, о какой модели или сервисе идёт речь.",
+      "keywords": [
+        "токены",
+        "тарифы",
+        "входные данные",
+        "кэш",
+        "вывод"
+      ]
+    }
+  },
+  {
+    "id": 133,
+    "channel_id": "seeallochnaya_kazhdi_den",
+    "date": "2026-12-28T15:59:57+00:00",
+    "text": "ахаххахахахахахах",
+    "views": 2507,
+    "forwards": 64,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост содержит только смех и не передаёт значимой информации.",
+      "keywords": [
+        "смех",
+        "реакция",
+        "шум"
+      ]
+    }
+  },
+  {
+    "id": 132,
+    "channel_id": "seeallochnaya_kazhdi_den",
+    "date": "2026-12-28T01:49:35+00:00",
+    "text": "один из лучших комментов что я видел по теме",
+    "views": 3336,
+    "forwards": 37,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Автор хвалит комментарий по неуказанной теме, но не приводит его содержание.",
+      "keywords": [
+        "комментарий",
+        "мнение",
+        "оценка"
+      ]
+    }
+  },
+  {
+    "id": 131,
+    "channel_id": "seeallochnaya_kazhdi_den",
+    "date": "2026-12-27T23:42:23+00:00",
+    "text": "Длинный коммент от сотрудника антропик про их текущий алаймент \n\nHowever, in spring 2026 we started to run into the limitations of these techniques. Whereas misaligned behaviors in earlier models seemed to mostly come from pretraining prior, egregiously broken environments, or models lacking a good understanding of how we’d like them to behave in new settings, misaligned behaviors in later models seemed more likely to come from more subtly bad training incentives during RL that didn't have simple fixes\n\nhttps://www.lesswrong.com/posts/bn2tAgg5SH6ghbygM/my-personal-takes-on-metr-s-alignment-assessment-of?commentId=djWmxpGE8CoiNF7SE",
+    "views": 3135,
+    "forwards": 45,
+    "has_media": true,
+    "classification": {
+      "signal": true,
+      "score": 0.82,
+      "category": "ai",
+      "summary": "Сотрудник Anthropic отмечает, что в 2026 году прежние методы выравнивания ИИ столкнулись с ограничениями: проблемы поздних моделей могут возникать из-за тонких нежелательных стимулов при обучении с подкреплением.",
+      "keywords": [
+        "Anthropic",
+        "выравнивание ИИ",
+        "обучение с подкреплением",
+        "стимулы обучения",
+        "безопасность ИИ"
+      ]
+    }
+  }
+]
