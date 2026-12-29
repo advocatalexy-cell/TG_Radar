@@ -1,0 +1,45 @@
+[
+  {
+    "id": 1876,
+    "channel_id": "spb_civilist",
+    "date": "2026-12-29T13:57:02+00:00",
+    "text": "**Из новостей науки: в 2026 году электронное издательство «М-Логос» опубликовало в свободном доступе книги**\n\n📕 [Представительство и исковая давность: комментарий к статьям 182–189 и 195–208 ГК РФ](https://m-lawbooks.ru/product/predstavitelstvo-i-iskovaya-davnost-kommentarij-k-sta-tyam-182-189-i-195-208-gk-rf-otv-red-a-g-karapetov-kopirovat/). Отв. ред. А.Г. Карапетов. Редакция 2.0.\n\n📕 [Реформа обязательственного и договорного права: десять лет спустя](https://m-lawbooks.ru/product/reforma-obyazatelstvennogo-i-dogovornogo-prava-desyat-let-spustya-otv-redaktory-a-a-pavlov-i-t-a-sargsyan/). Сост. и отв. ред. А.А. Павлов, Т.А. Саргсян.\n\n📕 [Е.Г. Комиссарова. Установление материнского и отцовского происхождения ребёнка: постатейный научно-практический комментарий к статьям 47–53 Семейного кодекса РФ](https://m-lawbooks.ru/product/ustanovlenie-materinskogo-i-otczovskogo-proishozhdeniya-reben-ka-postatejnyj-nauchno-prakticheskij-kommentarij-k-statyam-47-53-semejnogo-kodeksa-e-g-komissarova/).\n\nСохраните подборку для работы и поделитесь с коллегами.",
+    "views": 304,
+    "forwards": 4,
+    "has_media": true,
+    "classification": {
+      "signal": true,
+      "score": 0.62,
+      "category": "other",
+      "summary": "Издательство «М-Логос» открыло бесплатный доступ к трём научно-практическим юридическим книгам.",
+      "keywords": [
+        "М-Логос",
+        "бесплатный доступ",
+        "юридические книги",
+        "гражданское право",
+        "семейное право"
+      ]
+    }
+  },
+  {
+    "id": 1875,
+    "channel_id": "spb_civilist",
+    "date": "2026-12-29T07:42:01+00:00",
+    "text": "Нерусифицированный автомобиль: комментарий к определению ВС РФ от 08.09.2026 № 4-КГ26-66-К1 ([https://www.vsrf.ru/lk/practice/stor_pdf/2568184](https://www.vsrf.ru/lk/practice/stor_pdf/2568184))\n\n#заметки_ЗЗПП\n\nАвтор: Гантулга Соном-Янжмаа",
+    "views": 486,
+    "forwards": 10,
+    "has_media": true,
+    "classification": {
+      "signal": true,
+      "score": 0.68,
+      "category": "politics",
+      "summary": "Комментарий разбирает определение Верховного суда РФ по делу о нерусифицированном автомобиле и защите прав потребителей.",
+      "keywords": [
+        "Верховный суд РФ",
+        "автомобиль",
+        "русификация",
+        "защита прав потребителей"
+      ]
+    }
+  }
+]

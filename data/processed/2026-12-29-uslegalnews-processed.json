@@ -1,0 +1,44 @@
+[
+  {
+    "id": 10761,
+    "channel_id": "uslegalnews",
+    "date": "2026-12-29T18:38:50+00:00",
+    "text": "Начал я писать пост про то как работает нефтяная сделка США и Венесуэлы и понял, что без статьи на Substack не обойтись. \n\nhttps://igorslabykh.substack.com/p/701?r=1ub78v",
+    "views": 1580,
+    "forwards": 10,
+    "has_media": true,
+    "classification": {
+      "signal": true,
+      "score": 0.68,
+      "category": "politics",
+      "summary": "Автор анонсирует разбор механики нефтяной сделки между США и Венесуэлой.",
+      "keywords": [
+        "США",
+        "Венесуэла",
+        "нефть",
+        "сделка",
+        "Substack"
+      ]
+    }
+  },
+  {
+    "id": 10760,
+    "channel_id": "uslegalnews",
+    "date": "2026-12-28T22:42:15+00:00",
+    "text": "Пока все смотрят в сторону Кубы, я предлагаю посмотреть очередное [видео](https://youtu.be/CefxtJtXd0E) на моем канале об американских  налогах. Сегодня рассказываю про форму 1099/NEC. \n\nhttps://youtu.be/CefxtJtXd0E",
+    "views": 3324,
+    "forwards": 9,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.18,
+      "category": "finance",
+      "summary": "Автор рекламирует видео о налоговой форме США 1099-NEC.",
+      "keywords": [
+        "налоги США",
+        "форма 1099-NEC",
+        "видео"
+      ]
+    }
+  }
+]

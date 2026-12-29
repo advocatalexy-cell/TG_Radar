@@ -1,0 +1,24 @@
+[
+  {
+    "id": 323,
+    "channel_id": "gpt_for_lawyers",
+    "date": "2026-12-29T07:27:50+00:00",
+    "text": "Написал на Закон.ру, что за этот год изменилось в работе юристов с нейросетями, и заодно попробовал предугадать, что нас с вами ждет в 2027 году.\n\nКстати, прошлогодние [прогнозы](https://zakon.ru/blog/2025/12/29/ii_dlya_yuristov_itogi_2025_goda_i_trendy_kotorye_opredelyat_2026-j)⁠ почти полностью сбылись)\n\n[**ЧИТАТЬ СТАТЬЮ**](https://zakon.ru/blog/2026/12/23/ii_dlya_yuristov_itogi_2026_goda_i_prognozy_na_2027_god)\n\n[Канал](https://t.me/GPT_for_Lawyers) | [База знаний](https://ai-teka.ru/)",
+    "views": 1195,
+    "forwards": 24,
+    "has_media": false,
+    "classification": {
+      "signal": true,
+      "score": 0.78,
+      "category": "ai",
+      "summary": "Автор подводит итоги применения нейросетей в юридической работе за 2026 год и прогнозирует развитие этой сферы в 2027 году.",
+      "keywords": [
+        "нейросети",
+        "юристы",
+        "ИИ",
+        "итоги 2026",
+        "прогнозы 2027"
+      ]
+    }
+  }
+]

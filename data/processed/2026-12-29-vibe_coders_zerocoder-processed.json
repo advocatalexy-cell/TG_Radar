@@ -1,0 +1,1026 @@
+[
+  {
+    "id": 5058,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-29T20:59:32+00:00",
+    "text": "🪙 **8** GRAM = 🪙 **447.33** RUB",
+    "views": null,
+    "forwards": null,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.12,
+      "category": "finance",
+      "summary": "Указано соотношение 8 GRAM к 447,33 рубля без дополнительного контекста.",
+      "keywords": [
+        "GRAM",
+        "рубль",
+        "курс"
+      ]
+    }
+  },
+  {
+    "id": 5057,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-29T20:59:16+00:00",
+    "text": "8 грам ладно",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Короткая фраза без контекста и значимой информации.",
+      "keywords": [
+        "8 грамм",
+        "неясный контекст",
+        "короткое сообщение"
+      ]
+    }
+  },
+  {
+    "id": 5056,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-29T20:59:03+00:00",
+    "text": "ИИ сказал, 8 тон это 8000р наценка в 4 раза. Не хочу, спасибо",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.15,
+      "category": "other",
+      "summary": "Автор отказывается от предложения из-за наценки в четыре раза.",
+      "keywords": [
+        "ИИ",
+        "наценка",
+        "цена",
+        "отказ"
+      ]
+    }
+  },
+  {
+    "id": 5055,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-29T20:55:43+00:00",
+    "text": "он на телефоне доступен",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Вопрос о доступности на телефоне без дополнительного контекста.",
+      "keywords": [
+        "телефон",
+        "доступность",
+        "вопрос"
+      ]
+    }
+  },
+  {
+    "id": 5054,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-29T20:55:26+00:00",
+    "text": "антигравити есть там",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Короткий вопрос без контекста.",
+      "keywords": [
+        "антигравити",
+        "вопрос",
+        "контекст"
+      ]
+    }
+  },
+  {
+    "id": 5053,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-29T20:55:05+00:00",
+    "text": "я могу за 8тон вас в гугл ай про добавить в семью",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Предложение добавить пользователей в семейную подписку Google AI Pro за 8 тонн.",
+      "keywords": [
+        "Google AI Pro",
+        "семейная подписка",
+        "предложение"
+      ]
+    }
+  },
+  {
+    "id": 5052,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-29T20:54:53+00:00",
+    "text": "у меня все аккаунты на Беларусь заявзаны, но при этом через ВПН нормально АИ про оплачивается",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.15,
+      "category": "other",
+      "summary": "Автор сообщает, что аккаунты зарегистрированы в Беларуси, но AI Pro оплачивается через VPN.",
+      "keywords": [
+        "аккаунты",
+        "Беларусь",
+        "VPN",
+        "AI Pro"
+      ]
+    }
+  },
+  {
+    "id": 5051,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-29T20:54:37+00:00",
+    "text": "Я телефоном пользуюсь только",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Фраза не содержит новости, аналитики или другого значимого сообщения.",
+      "keywords": [
+        "телефон",
+        "личное",
+        "неполная фраза"
+      ]
+    }
+  },
+  {
+    "id": 5050,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-29T20:54:13+00:00",
+    "text": "Включаете нормальный ВПН, выключаете на компе в системе и в браузере определение местоположения, в браузере включает инкогнито и регистрируете чистый аккаунт, инструкций масса, но и без этого гугл нормально привязывается",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.12,
+      "category": "other",
+      "summary": "Даны советы по регистрации аккаунта Google с использованием VPN и режима инкогнито.",
+      "keywords": [
+        "VPN",
+        "Google",
+        "регистрация",
+        "инкогнито"
+      ]
+    }
+  },
+  {
+    "id": 5048,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-29T20:51:42+00:00",
+    "text": "Да, это ВПН",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Короткое уточнение: речь идёт о VPN.",
+      "keywords": [
+        "VPN",
+        "уточнение",
+        "аббревиатура"
+      ]
+    }
+  },
+  {
+    "id": 5047,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-29T20:51:34+00:00",
+    "text": "Я даже гугл без привязки к России не смогла создать 😅",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.1,
+      "category": "tech",
+      "summary": "Автор сообщает, что не смогла создать аккаунт Google без привязки к России.",
+      "keywords": [
+        "Google",
+        "аккаунт",
+        "Россия"
+      ]
+    }
+  },
+  {
+    "id": 5046,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-29T20:51:28+00:00",
+    "text": "брат почему ты так говоришь",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост содержит только вопрос без новостной или аналитической информации.",
+      "keywords": [
+        "вопрос",
+        "общение",
+        "без контекста"
+      ]
+    }
+  },
+  {
+    "id": 5045,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-29T20:51:24+00:00",
+    "text": "я вам ответил простой и безопасный способ",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.02,
+      "category": "other",
+      "summary": "Фраза не содержит новости, аналитики или значимой информации.",
+      "keywords": [
+        "способ",
+        "безопасность",
+        "ответ"
+      ]
+    }
+  },
+  {
+    "id": 5044,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-29T20:51:13+00:00",
+    "text": "впн имел ввиду",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Уточнение, что имелся в виду VPN.",
+      "keywords": [
+        "VPN",
+        "уточнение",
+        "контекст"
+      ]
+    }
+  },
+  {
+    "id": 5043,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-29T20:51:05+00:00",
+    "text": "😭",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост содержит только эмодзи и не передаёт значимой информации.",
+      "keywords": [
+        "эмодзи",
+        "нет информации",
+        "шум"
+      ]
+    }
+  },
+  {
+    "id": 5042,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-29T20:51:03+00:00",
+    "text": "Квн это что?",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Пользователь спрашивает, что означает аббревиатура «КВН».",
+      "keywords": [
+        "КВН",
+        "аббревиатура",
+        "вопрос"
+      ]
+    }
+  },
+  {
+    "id": 5041,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-29T20:50:33+00:00",
+    "text": "На митап айтишников ходила, тоже никто не сказал как",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Автор сообщает, что на митапе айтишников ей не дали ответа на какой-то вопрос.",
+      "keywords": [
+        "митап",
+        "айтишники",
+        "вопрос"
+      ]
+    }
+  },
+  {
+    "id": 5040,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-29T20:50:29+00:00",
+    "text": "увы его уже пару месяцев как нет",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Короткое замечание о том, что кого-то или чего-то уже несколько месяцев нет.",
+      "keywords": [
+        "отсутствие",
+        "несколько месяцев",
+        "замечание"
+      ]
+    }
+  },
+  {
+    "id": 5039,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-29T20:50:20+00:00",
+    "text": "Я не знаю как в России это безопасно сделать",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Автор не знает, как безопасно выполнить что-то в России.",
+      "keywords": [
+        "Россия",
+        "безопасность",
+        "неопределённость"
+      ]
+    }
+  },
+  {
+    "id": 5038,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-29T20:50:01+00:00",
+    "text": "😳 так в Гугл аи про должен быть Флэш... Как без него? Он самый очаровательный и харизматичный",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.1,
+      "category": "other",
+      "summary": "Эмоциональное замечание о том, что в Google AI Pro должен быть Flash.",
+      "keywords": [
+        "Google AI Pro",
+        "Flash",
+        "мнение"
+      ]
+    }
+  },
+  {
+    "id": 5037,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-29T20:50:00+00:00",
+    "text": "Включаем КВН, берем виртуальную карту оплачиваем и пользуемся АИ про",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.15,
+      "category": "other",
+      "summary": "Короткая рекомендация включить КВН и оплатить виртуальную карту для использования AI Pro.",
+      "keywords": [
+        "КВН",
+        "виртуальная карта",
+        "AI Pro"
+      ]
+    }
+  },
+  {
+    "id": 5036,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-29T20:49:30+00:00",
+    "text": "А в чем проблем купить обычную подписку, за 20 долларов?",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Короткий вопрос без контекста и содержательной новости.",
+      "keywords": [
+        "подписка",
+        "вопрос",
+        "цена"
+      ]
+    }
+  },
+  {
+    "id": 5035,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-29T20:48:55+00:00",
+    "text": "флэша уже нигде нет, у меня две подписки АИ про и самый низший в них это гидроген",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.2,
+      "category": "tech",
+      "summary": "Автор сообщает, что Flash больше нигде нет, а в его подписках AI Pro самый младший вариант — Hydrogen.",
+      "keywords": [
+        "Flash",
+        "AI Pro",
+        "Hydrogen"
+      ]
+    }
+  },
+  {
+    "id": 5034,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-29T20:47:48+00:00",
+    "text": "Расскажи как сделать) Я два месяца пытаюсь гемини Флэш вернуть и уже месяц без АИ Студио даже 😅 Пользуюсь гемини в Гугл поиске который 🙈",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Автор просит подсказать, как вернуть Gemini Flash, и жалуется на отсутствие доступа к AI Studio.",
+      "keywords": [
+        "Gemini Flash",
+        "AI Studio",
+        "Google",
+        "доступ",
+        "вопрос"
+      ]
+    }
+  },
+  {
+    "id": 5033,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-29T20:46:21+00:00",
+    "text": "потому что можно купить нормальную подписку и пользовать ее без танцев с бубнами, а за 8 долларов, можно купить и на несколько месяцев, на чистый аккаунт без прописки в семейную группу, где кроме вас еще 100 индусов будет тусоваться",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": true,
+      "score": 0.58,
+      "category": "business",
+      "summary": "Автор сравнивает способы покупки подписки и предупреждает о рисках дешёвого доступа через общий аккаунт или семейную группу.",
+      "keywords": [
+        "подписка",
+        "цена",
+        "аккаунт",
+        "семейная группа",
+        "риски"
+      ]
+    }
+  },
+  {
+    "id": 5032,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-29T20:44:22+00:00",
+    "text": "Почему? 🤭",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост содержит только вопрос без контекста и содержательной информации.",
+      "keywords": [
+        "вопрос",
+        "контекст",
+        "эмодзи"
+      ]
+    }
+  },
+  {
+    "id": 5031,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-29T20:43:31+00:00",
+    "text": "8 тон это сколько в рублях?",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Вопрос о переводе 8 тонн в рубли без указания товара или цены за тонну.",
+      "keywords": [
+        "тонна",
+        "рубли",
+        "цена"
+      ]
+    }
+  },
+  {
+    "id": 5030,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-29T20:31:10+00:00",
+    "text": "месяц",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост содержит только слово «месяц» и не передаёт значимой информации.",
+      "keywords": [
+        "месяц",
+        "нет данных",
+        "шум"
+      ]
+    }
+  },
+  {
+    "id": 5029,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-29T20:31:08+00:00",
+    "text": "8 тон",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост содержит только неясное сообщение «8 тон» без достаточного контекста.",
+      "keywords": [
+        "неясный текст",
+        "нет контекста",
+        "недостаточно данных"
+      ]
+    }
+  },
+  {
+    "id": 5028,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-29T20:31:00+00:00",
+    "text": "даром не надо",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Короткое разговорное выражение отказа без новостного содержания.",
+      "keywords": [
+        "отказ",
+        "разговорное выражение",
+        "без содержания"
+      ]
+    }
+  },
+  {
+    "id": 5027,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-29T20:30:41+00:00",
+    "text": "в семью добавлю",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Короткое сообщение без значимого новостного содержания.",
+      "keywords": [
+        "семья",
+        "добавлю",
+        "личное"
+      ]
+    }
+  },
+  {
+    "id": 5026,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-29T20:30:35+00:00",
+    "text": "не",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост содержит только отрицание и не передаёт новостного или аналитического содержания.",
+      "keywords": [
+        "нет"
+      ]
+    }
+  },
+  {
+    "id": 5025,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-29T20:30:16+00:00",
+    "text": "через сколько забанит гугл?",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Пользователь задаёт краткий вопрос о возможной блокировке Google, не сообщая новостей или фактов.",
+      "keywords": [
+        "Google",
+        "блокировка",
+        "вопрос"
+      ]
+    }
+  },
+  {
+    "id": 5024,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-29T20:30:02+00:00",
+    "text": "почти даром",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост не содержит содержательной информации.",
+      "keywords": [
+        "почти даром",
+        "неполный контекст",
+        "нет данных"
+      ]
+    }
+  },
+  {
+    "id": 5023,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-29T20:29:59+00:00",
+    "text": "не",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост не содержит значимой информации.",
+      "keywords": [
+        "нет содержания",
+        "шум"
+      ]
+    }
+  },
+  {
+    "id": 5022,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-29T20:29:23+00:00",
+    "text": "даром?",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост содержит только вопрос «даром?» без контекста.",
+      "keywords": [
+        "вопрос",
+        "без контекста",
+        "даром"
+      ]
+    }
+  },
+  {
+    "id": 5021,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-29T20:27:17+00:00",
+    "text": "google ai pro кому?",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.1,
+      "category": "other",
+      "summary": "Короткий вопрос о том, кому подходит Google AI Pro.",
+      "keywords": [
+        "Google AI Pro",
+        "вопрос",
+        "подписка"
+      ]
+    }
+  },
+  {
+    "id": 5015,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-29T18:25:36+00:00",
+    "text": "через клод",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Краткое упоминание Клода без содержательной новости или контекста.",
+      "keywords": [
+        "Клод",
+        "Claude",
+        "упоминание"
+      ]
+    }
+  },
+  {
+    "id": 5014,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-29T18:25:07+00:00",
+    "text": "А через что ты озвучку будешь делать?",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Короткий вопрос о том, какой сервис или инструмент будет использован для озвучки.",
+      "keywords": [
+        "озвучка",
+        "инструмент",
+        "вопрос"
+      ]
+    }
+  },
+  {
+    "id": 5011,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-29T17:54:59+00:00",
+    "text": "ну а там как пойдет",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Содержательной новости или аналитики нет.",
+      "keywords": [
+        "разговорная фраза",
+        "нет данных",
+        "нет события"
+      ]
+    }
+  },
+  {
+    "id": 5010,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-29T17:54:40+00:00",
+    "text": "ну думаю ии сериалы пилить, 50 долларов окуп за серии 2-3",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": true,
+      "score": 0.68,
+      "category": "ai",
+      "summary": "Автор предполагает, что ИИ-сериалы можно создавать с окупаемостью около 50 долларов за серию из 2–3 эпизодов.",
+      "keywords": [
+        "ИИ-сериалы",
+        "создание контента",
+        "окупаемость",
+        "50 долларов"
+      ]
+    }
+  },
+  {
+    "id": 5009,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-29T17:54:03+00:00",
+    "text": "Что будешь делать",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Вопрос о том, что я буду делать; значимого новостного содержания нет.",
+      "keywords": [
+        "вопрос",
+        "действия",
+        "общение"
+      ]
+    }
+  },
+  {
+    "id": 5008,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-29T17:45:13+00:00",
+    "text": "наконец-то купил",
+    "views": null,
+    "forwards": null,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Автор сообщает о покупке, не уточняя, что именно купил.",
+      "keywords": [
+        "покупка",
+        "личное"
+      ]
+    }
+  },
+  {
+    "id": 5000,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-29T14:55:11+00:00",
+    "text": "Шо",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост не содержит содержательной информации.",
+      "keywords": [
+        "нет данных",
+        "короткое сообщение",
+        "неопределённость"
+      ]
+    }
+  },
+  {
+    "id": 4999,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-29T14:50:11+00:00",
+    "text": "пацаны щас для линуха есть твикер вайбкод",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.2,
+      "category": "tech",
+      "summary": "Краткий вопрос о наличии твикера VibeCode для Linux.",
+      "keywords": [
+        "Linux",
+        "VibeCode",
+        "твикер"
+      ]
+    }
+  },
+  {
+    "id": 4987,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-29T06:58:26+00:00",
+    "text": "Так и не тебе ответичаю как видишь",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост не содержит новостей или значимой информации.",
+      "keywords": [
+        "личное",
+        "общение",
+        "ответ"
+      ]
+    }
+  },
+  {
+    "id": 4986,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-29T06:57:46+00:00",
+    "text": "Да пох",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Короткая неинформативная фраза без новостного содержания.",
+      "keywords": [
+        "неинформативно",
+        "без контекста",
+        "шум"
+      ]
+    }
+  },
+  {
+    "id": 4985,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-29T06:57:38+00:00",
+    "text": "Лох",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост не содержит содержательной информации.",
+      "keywords": [
+        "оскорбление",
+        "нет данных",
+        "нет новости"
+      ]
+    }
+  },
+  {
+    "id": 4984,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-29T06:57:21+00:00",
+    "text": "Ты про чат, а он про кодекс спрашивает",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Сообщение уточняет, что собеседник спрашивает о кодексе, а не о чате.",
+      "keywords": [
+        "чат",
+        "кодекс",
+        "уточнение"
+      ]
+    }
+  },
+  {
+    "id": 4982,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-29T06:56:28+00:00",
+    "text": "Зачем платить если он почти бесплатный",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Короткий вопрос без контекста и содержательной новости.",
+      "keywords": [
+        "вопрос",
+        "цена",
+        "контекст"
+      ]
+    }
+  },
+  {
+    "id": 4973,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-28T21:51:49+00:00",
+    "text": "Парни, посоветуйте пж нейросеть с маленькой цензурой",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Автор просит посоветовать нейросеть с минимальными ограничениями.",
+      "keywords": [
+        "нейросеть",
+        "цензура",
+        "рекомендация"
+      ]
+    }
+  }
+]

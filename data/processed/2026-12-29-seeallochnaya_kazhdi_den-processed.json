@@ -1,0 +1,46 @@
+[
+  {
+    "id": 136,
+    "channel_id": "seeallochnaya_kazhdi_den",
+    "date": "2026-12-29T14:43:03+00:00",
+    "text": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+    "views": 2170,
+    "forwards": 54,
+    "has_media": true,
+    "classification": {
+      "signal": true,
+      "score": 0.77,
+      "category": "ai",
+      "summary": "Google описывает новый подход к тестированию защиты от несанкционированной утечки данных в средах разработки ИИ.",
+      "keywords": [
+        "Google",
+        "безопасность ИИ",
+        "утечка данных",
+        "тестирование",
+        "защита"
+      ]
+    }
+  },
+  {
+    "id": 135,
+    "channel_id": "seeallochnaya_kazhdi_den",
+    "date": "2026-12-28T21:26:33+00:00",
+    "text": "Saudi Aramco, after many years, no longer a top ten company. The whole set is tech now.\n\nушла эпоха",
+    "views": 3026,
+    "forwards": 40,
+    "has_media": true,
+    "classification": {
+      "signal": true,
+      "score": 0.74,
+      "category": "business",
+      "summary": "Saudi Aramco впервые за много лет выпала из десятки крупнейших компаний, отражая доминирование технологического сектора.",
+      "keywords": [
+        "Saudi Aramco",
+        "капитализация",
+        "технологические компании",
+        "рейтинг компаний",
+        "рынок"
+      ]
+    }
+  }
+]
