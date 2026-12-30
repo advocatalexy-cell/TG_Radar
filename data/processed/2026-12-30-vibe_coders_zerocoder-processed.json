@@ -1,0 +1,364 @@
+[
+  {
+    "id": 5100,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-30T18:55:33+00:00",
+    "text": "Оцените плиз приложение для просмотра аниме",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Просьба оценить приложение для просмотра аниме без дополнительной информации.",
+      "keywords": [
+        "приложение",
+        "аниме",
+        "оценка"
+      ]
+    }
+  },
+  {
+    "id": 5099,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-30T18:55:23+00:00",
+    "text": "https://github.com/akiohron-lang/kosai-anime/releases/tag/v1.5.0",
+    "views": null,
+    "forwards": null,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.1,
+      "category": "other",
+      "summary": "Ссылка на релиз проекта Kosai Anime без описания изменений или другого содержательного контекста.",
+      "keywords": [
+        "Kosai Anime",
+        "релиз",
+        "GitHub"
+      ]
+    }
+  },
+  {
+    "id": 5095,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-30T17:15:09+00:00",
+    "text": "Соц опрос",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Упомянут социальный опрос без содержательной информации.",
+      "keywords": [
+        "опрос",
+        "социальный"
+      ]
+    }
+  },
+  {
+    "id": 5094,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-30T17:14:58+00:00",
+    "text": "Как вы относитесь к ии",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Автор спрашивает мнение об искусственном интеллекте.",
+      "keywords": [
+        "ИИ",
+        "мнение",
+        "вопрос"
+      ]
+    }
+  },
+  {
+    "id": 5093,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-30T17:00:21+00:00",
+    "text": "5 GRAM 💎 / 200 🌟",
+    "views": null,
+    "forwards": null,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.02,
+      "category": "other",
+      "summary": "Короткое сообщение с предложением обмена или продажи без дополнительного контекста.",
+      "keywords": [
+        "GRAM",
+        "звёзды",
+        "обмен"
+      ]
+    }
+  },
+  {
+    "id": 5087,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-30T10:23:32+00:00",
+    "text": "бля ванек ебать ты майнкрафтер",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.01,
+      "category": "other",
+      "summary": "Пост содержит неформальное обращение без новостной или аналитической информации.",
+      "keywords": [
+        "общение",
+        "неформальный стиль",
+        "без новостей"
+      ]
+    }
+  },
+  {
+    "id": 5086,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-30T10:23:31+00:00",
+    "text": "Каждый день кто то свои воздушные компании рассылает",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Пост не содержит конкретной новости или значимой информации.",
+      "keywords": [
+        "авиакомпании",
+        "рассылка",
+        "неясный текст"
+      ]
+    }
+  },
+  {
+    "id": 5085,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-30T10:23:14+00:00",
+    "text": "А то уже надоело",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост не содержит новостной или аналитической информации.",
+      "keywords": [
+        "жалоба",
+        "эмоция",
+        "нет контекста"
+      ]
+    }
+  },
+  {
+    "id": 5083,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-30T10:23:01+00:00",
+    "text": "✈️",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост содержит только эмодзи самолёта, без новостного содержания.",
+      "keywords": [
+        "самолёт",
+        "эмодзи",
+        "без контекста"
+      ]
+    }
+  },
+  {
+    "id": 5082,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-30T10:22:58+00:00",
+    "text": "вайбкодерство для богов",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Короткая фраза без конкретной новости или содержательного утверждения.",
+      "keywords": [
+        "вайбкодинг",
+        "разработка",
+        "без контекста"
+      ]
+    }
+  },
+  {
+    "id": 5081,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-30T10:22:40+00:00",
+    "text": "Это вроде не чат для компаний а просто вайб код чат",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.08,
+      "category": "other",
+      "summary": "Автор уточняет, что это не корпоративный чат, а чат для вайб-кодинга.",
+      "keywords": [
+        "чат",
+        "компании",
+        "вайб-кодинг"
+      ]
+    }
+  },
+  {
+    "id": 5080,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-30T10:22:13+00:00",
+    "text": "извини но нет",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Короткий отказ без новостного содержания.",
+      "keywords": [
+        "отказ",
+        "нет",
+        "разговорное"
+      ]
+    }
+  },
+  {
+    "id": 5079,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-30T10:22:08+00:00",
+    "text": "прости но нет",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост содержит только отказ без новостной или аналитической информации.",
+      "keywords": [
+        "отказ",
+        "нет",
+        "без контекста"
+      ]
+    }
+  },
+  {
+    "id": 5078,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-30T10:21:55+00:00",
+    "text": "Пока",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост содержит только слово «Пока» и не несёт значимой информации.",
+      "keywords": [
+        "пока",
+        "нет данных",
+        "шум"
+      ]
+    }
+  },
+  {
+    "id": 5077,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-30T10:12:18+00:00",
+    "text": "Привет! Вот интерактивное демо: [https://neo-assistant-demo-rc25.alivedormouse4096.chatgpt.site/](https://neo-assistant-demo-rc25.alivedormouse4096.chatgpt.site/) — без установки. Можно проверить подсказки при ошибках формы и предпросмотр статьи. Интересно, что кажется полезным, а чего не хватает?",
+    "views": null,
+    "forwards": null,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.12,
+      "category": "other",
+      "summary": "Пост приглашает протестировать интерактивное демо и поделиться мнением о его функциях.",
+      "keywords": [
+        "демо",
+        "тестирование",
+        "форма",
+        "предпросмотр"
+      ]
+    }
+  },
+  {
+    "id": 5076,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-30T10:09:17+00:00",
+    "text": "Привет,покажи",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост содержит только приветствие и просьбу показать что-то, без новостного содержания.",
+      "keywords": [
+        "приветствие",
+        "просьба",
+        "нет данных"
+      ]
+    }
+  },
+  {
+    "id": 5075,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-30T10:08:36+00:00",
+    "text": "Всем привет! #обомне Разрабатываю Neo Assistant для Windows с помощью Codex. Сейчас довожу автоматические подсказки в браузере. Ищу честную обратную связь: какие функции такого помощника вам реально пригодились бы? Если интересно, могу показать короткое демо.",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.2,
+      "category": "tech",
+      "summary": "Автор разрабатывает Neo Assistant для Windows и просит аудиторию предложить полезные функции.",
+      "keywords": [
+        "Neo Assistant",
+        "Windows",
+        "автоматические подсказки",
+        "обратная связь"
+      ]
+    }
+  },
+  {
+    "id": 5064,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-29T21:28:38+00:00",
+    "text": "Всем привет! 👋\n\nПодскажите, кто-нибудь использует нейросети для упрощения своей работы?\n\nЯ недавно запустил проект «Сам себе отдел», где собираю полезные инструменты для предпринимателей, фрилансеров и обычных пользователей.\n\nПоказываю, как:\n— Автоматизировать рутинные задачи.\n— Быстрее создавать тексты и презентации.\n— Организовать работу с клиентами.\n— Использовать ИИ в повседневных делах.\n\nБуду рад новым читателям! 🧑‍🎓",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.12,
+      "category": "ai",
+      "summary": "Автор рекламирует свой проект о применении нейросетей в работе и повседневных задачах.",
+      "keywords": [
+        "нейросети",
+        "ИИ",
+        "автоматизация",
+        "предпринимательство"
+      ]
+    }
+  }
+]

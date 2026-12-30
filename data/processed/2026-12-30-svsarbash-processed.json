@@ -1,0 +1,22 @@
+[
+  {
+    "id": 4377,
+    "channel_id": "svsarbash",
+    "date": "2026-12-30T11:22:07+00:00",
+    "text": "Пятый из Beatles.",
+    "views": 349,
+    "forwards": 9,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост не содержит значимой новости или аналитики.",
+      "keywords": [
+        "Beatles",
+        "музыка",
+        "фраза"
+      ]
+    }
+  }
+]

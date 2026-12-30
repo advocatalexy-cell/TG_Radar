@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1700,
+    "channel_id": "allthingslegal",
+    "date": "2026-12-30T15:14:50+00:00",
+    "text": "И не поспоришь...",
+    "views": 155,
+    "forwards": 1,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост не содержит новостной или аналитической информации.",
+      "keywords": [
+        "мнение",
+        "реакция",
+        "без контекста"
+      ]
+    }
+  }
+]

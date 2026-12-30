@@ -1,0 +1,142 @@
+[
+  {
+    "id": 24514,
+    "channel_id": "deepseek_community",
+    "date": "2026-12-30T15:59:32+00:00",
+    "text": "Не написано кому и зачем это надо. И почему им должно быть это интересно, что они получат с этого.",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "В сообщении указано, что не объяснены целевая аудитория, цель и ценность предложения.",
+      "keywords": [
+        "целевая аудитория",
+        "цель",
+        "ценность"
+      ]
+    }
+  },
+  {
+    "id": 24513,
+    "channel_id": "deepseek_community",
+    "date": "2026-12-30T15:58:09+00:00",
+    "text": "неа",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост не содержит содержательной информации.",
+      "keywords": [
+        "нет содержимого",
+        "шум",
+        "прочее"
+      ]
+    }
+  },
+  {
+    "id": 24512,
+    "channel_id": "deepseek_community",
+    "date": "2026-12-30T15:57:48+00:00",
+    "text": "Понятно почему?",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост содержит только вопрос без контекста или новостного содержания.",
+      "keywords": [
+        "вопрос",
+        "контекст",
+        "содержание"
+      ]
+    }
+  },
+  {
+    "id": 24511,
+    "channel_id": "deepseek_community",
+    "date": "2026-12-30T15:51:58+00:00",
+    "text": "неа",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Короткий ответ без содержательной новости или аналитики.",
+      "keywords": [
+        "ответ",
+        "нет содержательной информации",
+        "шум"
+      ]
+    }
+  },
+  {
+    "id": 24510,
+    "channel_id": "deepseek_community",
+    "date": "2026-12-30T15:46:09+00:00",
+    "text": "И таки набралась команда?",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Короткий вопрос без контекста и содержательной новости.",
+      "keywords": [
+        "вопрос",
+        "команда",
+        "контекст"
+      ]
+    }
+  },
+  {
+    "id": 24509,
+    "channel_id": "deepseek_community",
+    "date": "2026-12-30T09:37:36+00:00",
+    "text": "Ищу единомышленников в команду 16-19 лет,которые тоже набирают опыт или только начинают пользоваться нейросетями и т.д\nСтавьте реакцию или напишите.",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.08,
+      "category": "other",
+      "summary": "Автор ищет в команду единомышленников 16–19 лет, интересующихся нейросетями.",
+      "keywords": [
+        "поиск команды",
+        "единомышленники",
+        "нейросети"
+      ]
+    }
+  },
+  {
+    "id": 24508,
+    "channel_id": "deepseek_community",
+    "date": "2026-12-30T03:25:45+00:00",
+    "text": "Здесь писатели. Читатели в другом чате....",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.02,
+      "category": "other",
+      "summary": "Сообщается, что писатели находятся здесь, а читатели — в другом чате.",
+      "keywords": [
+        "писатели",
+        "читатели",
+        "чат"
+      ]
+    }
+  }
+]

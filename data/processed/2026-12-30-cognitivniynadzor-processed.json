@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1699,
+    "channel_id": "cognitivniynadzor",
+    "date": "2026-12-30T17:14:13+00:00",
+    "text": "Подвели итоги года с Лизой Аникиной. Если хотите новогоднего оптимизма, лучше не смотрите. \n\nhttps://www.youtube.com/live/ru4bd9upeWw?s",
+    "views": 2532,
+    "forwards": 8,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.08,
+      "category": "other",
+      "summary": "Анонсирована ссылка на видео с итогами года и Лизой Аникиной, без раскрытия содержания.",
+      "keywords": [
+        "итоги года",
+        "Лиза Аникина",
+        "видео"
+      ]
+    }
+  }
+]

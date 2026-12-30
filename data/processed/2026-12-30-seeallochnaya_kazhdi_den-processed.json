@@ -1,0 +1,42 @@
+[
+  {
+    "id": 138,
+    "channel_id": "seeallochnaya_kazhdi_den",
+    "date": "2026-12-30T16:57:38+00:00",
+    "text": "(колонка слева — это про один запуск старшипа)",
+    "views": 2173,
+    "forwards": 15,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост содержит только пояснение к изображению и не сообщает новостных фактов.",
+      "keywords": [
+        "Starship",
+        "запуск",
+        "изображение"
+      ]
+    }
+  },
+  {
+    "id": 137,
+    "channel_id": "seeallochnaya_kazhdi_den",
+    "date": "2026-12-30T13:25:26+00:00",
+    "text": "https://www.qwencloud.com/try-ai?models=qwen-image-3.5&service-site=international&region=ap-southeast-1&scene=image",
+    "views": 2478,
+    "forwards": 24,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.1,
+      "category": "ai",
+      "summary": "Ссылка на страницу для тестирования модели генерации изображений Qwen Image 3.5 без дополнительной информации.",
+      "keywords": [
+        "Qwen",
+        "генерация изображений",
+        "ИИ"
+      ]
+    }
+  }
+]
