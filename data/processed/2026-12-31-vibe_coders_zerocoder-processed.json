@@ -1,0 +1,182 @@
+[
+  {
+    "id": 5167,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-31T14:34:46+00:00",
+    "text": "Чтобы мне оценить функционал мне надо понимать для чего это приложение",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Автор просит объяснить назначение приложения, но новостной информации в посте нет.",
+      "keywords": [
+        "приложение",
+        "функционал",
+        "назначение"
+      ]
+    }
+  },
+  {
+    "id": 5166,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-31T14:33:07+00:00",
+    "text": "просто оценить функционал/дизайн",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Предлагается оценить функциональность и дизайн без дополнительных деталей.",
+      "keywords": [
+        "оценка",
+        "функционал",
+        "дизайн"
+      ]
+    }
+  },
+  {
+    "id": 5165,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-31T14:32:57+00:00",
+    "text": "это не столь важно",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.02,
+      "category": "other",
+      "summary": "Автор отмечает, что тема не особенно важна.",
+      "keywords": [
+        "оценка важности",
+        "мнение",
+        "прочее"
+      ]
+    }
+  },
+  {
+    "id": 5164,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-31T14:32:29+00:00",
+    "text": "Что за приложение",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "В сообщении нет информации о приложении — только вопрос.",
+      "keywords": [
+        "приложение",
+        "вопрос",
+        "информация"
+      ]
+    }
+  },
+  {
+    "id": 5162,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-31T14:29:28+00:00",
+    "text": "буду очень благодарен",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост содержит только выражение благодарности и не сообщает новостей или значимой информации.",
+      "keywords": [
+        "благодарность",
+        "нет новостей",
+        "нет данных"
+      ]
+    }
+  },
+  {
+    "id": 5161,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-31T14:29:24+00:00",
+    "text": "нужно объективное мнение",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост содержит просьбу высказать мнение, но не сообщает конкретной темы или фактов.",
+      "keywords": [
+        "мнение",
+        "оценка",
+        "запрос"
+      ]
+    }
+  },
+  {
+    "id": 5160,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-31T14:29:19+00:00",
+    "text": "кто может оценить приложения?",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.05,
+      "category": "other",
+      "summary": "Короткий вопрос о том, кто может оценить приложения; новостного содержания нет.",
+      "keywords": [
+        "оценка",
+        "приложения",
+        "вопрос"
+      ]
+    }
+  },
+  {
+    "id": 5136,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-31T06:18:03+00:00",
+    "text": "←←← 200",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Пост содержит только число «200» без контекста или значимой информации.",
+      "keywords": [
+        "200",
+        "число",
+        "без контекста"
+      ]
+    }
+  },
+  {
+    "id": 5102,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2026-12-30T21:00:28+00:00",
+    "text": "5 GRAM 💎 / 200 🌟",
+    "views": null,
+    "forwards": null,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.02,
+      "category": "other",
+      "summary": "Короткое сообщение с указанием количества граммов и звёзд без пояснений.",
+      "keywords": [
+        "граммы",
+        "звёзды",
+        "цена"
+      ]
+    }
+  }
+]
