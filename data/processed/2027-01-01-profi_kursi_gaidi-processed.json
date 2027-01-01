@@ -1,0 +1,23 @@
+[
+  {
+    "id": 4046,
+    "channel_id": "profi_kursi_gaidi",
+    "date": "2027-01-01T13:24:02+00:00",
+    "text": "**Книга готова, пора в магазины**\n\nВы написали книгу, но не знаете, как превратить её в товар на полках маркетплейсов. В статье разобрали весь путь: от подготовки файлов и метаданных для бумажной, электронной и аудиоверсий до договоров, ценообразования и логистики. Показали, как оформить карточку товара и на что смотреть в аналитике. [Разберите процесс размещения](https://expert-book.pro/journal/kak-razmestit-knigu-v-magazinah?utm_source=telegram&utm_medium=editorial&utm_campaign=kak_razmestit_knigu_v_magazinah&utm_content=profi_kursi_gaidi&utm_term=scheduler_pass_31).",
+    "views": 1599,
+    "forwards": 2,
+    "has_media": true,
+    "classification": {
+      "signal": false,
+      "score": 0.18,
+      "category": "business",
+      "summary": "Рекламная статья рассказывает, как разместить книгу на маркетплейсах и подготовить её к продаже.",
+      "keywords": [
+        "книги",
+        "маркетплейсы",
+        "продажи",
+        "логистика"
+      ]
+    }
+  }
+]

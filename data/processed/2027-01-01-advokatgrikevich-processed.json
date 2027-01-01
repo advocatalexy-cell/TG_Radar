@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1910,
+    "channel_id": "advokatgrikevich",
+    "date": "2027-01-01T09:11:52+00:00",
+    "text": "Новогодние салатики ждут вас в холодильнике)",
+    "views": 297,
+    "forwards": 0,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Бытовое сообщение о новогодних салатах в холодильнике.",
+      "keywords": [
+        "Новый год",
+        "салаты",
+        "холодильник"
+      ]
+    }
+  }
+]

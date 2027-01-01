@@ -1,0 +1,83 @@
+[
+  {
+    "id": 5232,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2027-01-01T18:24:53+00:00",
+    "text": "Привет народ. Кто на опыте сравнивал, какая модель Антропик, Опенов или Гугла самая послушная по ТЗ и не каверкает согласованные действия? Очень интересно. Я пока к Опус 4.8 склоняюсь. Пятёрки отбитые. Вообще невозможно от экрана отойти. И то даже по шагам отсебятину е.шат.\n\nМожет кто сравнивал в работе?",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.16,
+      "category": "ai",
+      "summary": "Автор спрашивает, какая модель Anthropic, OpenAI или Google лучше следует ТЗ и соблюдает согласованные действия.",
+      "keywords": [
+        "модели ИИ",
+        "Anthropic",
+        "OpenAI",
+        "Google"
+      ]
+    }
+  },
+  {
+    "id": 5223,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2027-01-01T16:11:31+00:00",
+    "text": "Че тут происходит",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "В сообщении нет содержательного поста для анализа.",
+      "keywords": [
+        "нет текста",
+        "неясный контекст",
+        "запрос"
+      ]
+    }
+  },
+  {
+    "id": 5220,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2027-01-01T14:46:55+00:00",
+    "text": "Кто может её забанить?",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.0,
+      "category": "other",
+      "summary": "Вопрос без контекста и новостной информации.",
+      "keywords": [
+        "вопрос",
+        "бан",
+        "контекст"
+      ]
+    }
+  },
+  {
+    "id": 5208,
+    "channel_id": "vibe_coders_zerocoder",
+    "date": "2027-01-01T12:31:21+00:00",
+    "text": "Кто где покупает api ключи кодекс/клод? \nРад буду обменятся \nЕсть пару вариантов ₽, которые беру, с оч дешевым кэшем",
+    "views": null,
+    "forwards": null,
+    "has_media": false,
+    "classification": {
+      "signal": false,
+      "score": 0.12,
+      "category": "other",
+      "summary": "Автор предлагает обменяться источниками покупки API-ключей для Codex и Claude.",
+      "keywords": [
+        "API-ключи",
+        "Codex",
+        "Claude"
+      ]
+    }
+  }
+]
