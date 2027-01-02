@@ -1,6 +1,6 @@
 {
   "version": "1.1",
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "channels": [
     {
       "id": "allthingslegal",
@@ -501,9 +501,9 @@
       "tags": [
         "lawyer"
       ],
-      "active": true,
+      "active": false,
       "signal_ratio": null,
-      "notes": "Импортирован из папки «Lawyer»",
+      "notes": "Импортирован из папки «Lawyer» [пропал из папки «Lawyer», деактивирован 2027-01-02]",
       "source_folder": "Lawyer"
     },
     {
